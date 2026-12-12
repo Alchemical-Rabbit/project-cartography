@@ -1,6 +1,6 @@
 # Cartography III — handoff
 
-**State.** Complete. All runs finished and the reports are written. Everything is committed on branch `weightspace-atlas` and pushed to `origin`. It is not merged into `main`. The branch is `weightspace-atlas` (project-cartography), and all work is under `weightspace_atlas/` plus two lines in the repo `.gitignore`.
+**State.** Complete. All runs finished and the reports are written. Everything is committed on branch `weightspace-atlas`, fast-forwarded into `main`, and pushed to `origin`. The branch is `weightspace-atlas` (project-cartography), and all work is under `weightspace_atlas/` plus two lines in the repo `.gitignore`.
 
 ## What exists
 
@@ -43,7 +43,7 @@ uv run --project . python -I scripts/<stage>.py      # always -I; WSA_THREADS ca
 
 ## Open items and cautions
 
-- **Not merged.** `weightspace-atlas` is pushed but not merged into `main`. The branch is based on the external-checkpoint commit `b370e8b`.
+- **Merged.** `main` was fast-forwarded to `weightspace-atlas`, which also brought in the external-checkpoint commit `b370e8b`.
 - **Permutation-pool CPU before Addendum A1.** The CPU time of the permutation-pool workers was not recorded before Addendum A1 (deviation 11). It is bounded by 16 single-threaded workers × wall time.
 - **Theta is position-sensitive.** Do not read Theta distances between experts as functional similarity: they move 0.5–0.7 × D_between under exact hidden-unit permutations (B4). Any cross-checkpoint expert comparison (Stage G) needs alignment first.
 - **The P3 strict increment is real but modest** (R² 0.20 → 0.27). It is a property of the learned code, not a mechanism claim.
