@@ -1,0 +1,4 @@
+/data/repos/qwen4-research/project-cartography/weightspace_atlas/scripts/features.py:165: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return float(sst.spearmanr(y, p).statistic)
+wrote temporal_coadaptation/results/stage_e_replication.json  {'wall_seconds': 220.39, 'cpu_user_seconds': 53.9, 'cpu_system_seconds': 2.9, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 1314.3, 'peak_rss_gib': 1.219, 'threads': 8}
+wrote temporal_coadaptation/results/stage_e_heads.json  {'wall_seconds': 220.41, 'cpu_user_seconds': 53.9, 'cpu_system_seconds': 2.9, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 1314.3, 'peak_rss_gib': 1.219, 'threads': 8}

@@ -1,0 +1,1 @@
+wrote temporal_coadaptation/results/stage_g_precision.json  {'wall_seconds': 74.31, 'cpu_user_seconds': 30.0, 'cpu_system_seconds': 1.2, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 776.8, 'peak_rss_gib': 1.268, 'threads': 16}

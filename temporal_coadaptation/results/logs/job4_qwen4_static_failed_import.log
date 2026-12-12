@@ -1,0 +1,12 @@
+qwen4 bf16 0 1.1
+Traceback (most recent call last):
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/encode_all.py", line 74, in <module>
+    static_cmd(a[1], *(a[2:4]))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/encode_all.py", line 47, in static_cmd
+    TD.static(subject, L, precision)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/tc_data.py", line 174, in static
+    geo = G.layer_geometry(ts)
+          ^^^^^^^^^^^^^^^^
+AttributeError: module 'geometry' has no attribute 'layer_geometry'

@@ -1,0 +1,48 @@
+{
+ "provenance": {
+  "script": "temporal_coadaptation/scripts/encode_all.py",
+  "script_sha256": "f5162afa24b18593dc8df1e13ef35775406793295c42b9139a85a87fc40f9951",
+  "repos": {
+   "project-cartography": "77c2a787a8760444af7463ae14bfa30ff3545e6d",
+   "project-vivisection": "ff125b1e8399d0c18747de5b8532a543d28e3a30",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T10:43:29+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 138.24,
+   "cpu_user_seconds": 2178.3,
+   "cpu_system_seconds": 10.3,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.987,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography IV (temporal_coadaptation)",
+  "protocol_sha256_at_run": "735d0f9cef3b76779d206bc2b07c1da06abfb4fe1775a432baf75d56d19a3e9e"
+ },
+ "subject": "qwen3next",
+ "precision": "rq_Q8_0",
+ "layers": [
+  0,
+  4,
+  8,
+  12,
+  16,
+  20,
+  24,
+  28,
+  32,
+  36,
+  40,
+  44
+ ],
+ "wall_seconds": 138.2248501777649
+}

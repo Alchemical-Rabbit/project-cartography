@@ -18,3 +18,6 @@ __pycache__/
 /weightspace_atlas/external/
 /weightspace_atlas/.venv/
 /weightspace_atlas/.venv-gpu/
+
+# Cartography IV: range-read third-party tensors (Qwen3-Next) and derived latent caches (untrusted / regenerable)
+/temporal_coadaptation/external/

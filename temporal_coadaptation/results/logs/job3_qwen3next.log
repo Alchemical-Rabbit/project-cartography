@@ -1,0 +1,101 @@
+qwen3next bf16 0 11.6
+qwen3next bf16 1 22.8
+qwen3next bf16 2 34.3
+qwen3next bf16 4 44.3
+qwen3next bf16 5 54.3
+qwen3next bf16 6 64.6
+qwen3next bf16 8 75.8
+qwen3next bf16 9 86.9
+qwen3next bf16 10 97.0
+qwen3next bf16 12 107.8
+qwen3next bf16 13 118.3
+qwen3next bf16 14 128.4
+qwen3next bf16 16 138.3
+qwen3next bf16 17 148.4
+qwen3next bf16 18 159.2
+qwen3next bf16 20 169.8
+qwen3next bf16 21 180.7
+qwen3next bf16 22 192.4
+qwen3next bf16 24 203.0
+qwen3next bf16 25 215.0
+qwen3next bf16 26 225.6
+qwen3next bf16 28 237.3
+qwen3next bf16 29 248.1
+qwen3next bf16 30 258.4
+qwen3next bf16 32 269.3
+qwen3next bf16 33 280.2
+qwen3next bf16 34 290.7
+qwen3next bf16 36 301.3
+qwen3next bf16 37 312.1
+qwen3next bf16 38 322.9
+qwen3next bf16 40 333.9
+qwen3next bf16 41 344.9
+qwen3next bf16 42 355.6
+qwen3next bf16 44 367.4
+qwen3next bf16 45 378.3
+qwen3next bf16 46 389.1
+wrote temporal_coadaptation/results/static_qwen3next_bf16.json  {'wall_seconds': 389.79, 'cpu_user_seconds': 6168.8, 'cpu_system_seconds': 32.9, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.951, 'threads': 16}
+qwen3next P bf16 0 {'encode_seconds': 28.56583023071289, 'windows': 48}
+qwen3next P bf16 1 {'encode_seconds': 29.86418604850769, 'windows': 48}
+qwen3next P bf16 2 {'encode_seconds': 30.849860668182373, 'windows': 48}
+qwen3next P bf16 4 {'encode_seconds': 26.90169620513916, 'windows': 48}
+qwen3next P bf16 5 {'encode_seconds': 28.412121534347534, 'windows': 48}
+qwen3next P bf16 6 {'encode_seconds': 31.559092044830322, 'windows': 48}
+qwen3next P bf16 8 {'encode_seconds': 29.969900131225586, 'windows': 48}
+qwen3next P bf16 9 {'encode_seconds': 29.45366930961609, 'windows': 48}
+qwen3next P bf16 10 {'encode_seconds': 26.75930905342102, 'windows': 48}
+qwen3next P bf16 12 {'encode_seconds': 28.403982639312744, 'windows': 48}
+qwen3next P bf16 13 {'encode_seconds': 30.393799304962158, 'windows': 48}
+qwen3next P bf16 14 {'encode_seconds': 29.6076340675354, 'windows': 48}
+qwen3next P bf16 16 {'encode_seconds': 30.211724519729614, 'windows': 48}
+qwen3next P bf16 17 {'encode_seconds': 32.22640872001648, 'windows': 48}
+qwen3next P bf16 18 {'encode_seconds': 28.731786727905273, 'windows': 48}
+qwen3next P bf16 20 {'encode_seconds': 31.54687738418579, 'windows': 48}
+qwen3next P bf16 21 {'encode_seconds': 29.344244241714478, 'windows': 48}
+qwen3next P bf16 22 {'encode_seconds': 30.348479986190796, 'windows': 48}
+qwen3next P bf16 24 {'encode_seconds': 29.472143411636353, 'windows': 48}
+qwen3next P bf16 25 {'encode_seconds': 29.98680019378662, 'windows': 48}
+qwen3next P bf16 26 {'encode_seconds': 29.738763570785522, 'windows': 48}
+qwen3next P bf16 28 {'encode_seconds': 29.551136255264282, 'windows': 48}
+qwen3next P bf16 29 {'encode_seconds': 28.019817113876343, 'windows': 48}
+qwen3next P bf16 30 {'encode_seconds': 28.27765965461731, 'windows': 48}
+qwen3next P bf16 32 {'encode_seconds': 26.959903717041016, 'windows': 48}
+qwen3next P bf16 33 {'encode_seconds': 27.965620040893555, 'windows': 48}
+qwen3next P bf16 34 {'encode_seconds': 32.61619782447815, 'windows': 48}
+qwen3next P bf16 36 {'encode_seconds': 32.16698932647705, 'windows': 48}
+qwen3next P bf16 37 {'encode_seconds': 32.51042151451111, 'windows': 48}
+qwen3next P bf16 38 {'encode_seconds': 28.326944589614868, 'windows': 48}
+qwen3next P bf16 40 {'encode_seconds': 29.898529291152954, 'windows': 48}
+qwen3next P bf16 41 {'encode_seconds': 32.197824478149414, 'windows': 48}
+qwen3next P bf16 42 {'encode_seconds': 30.979548692703247, 'windows': 48}
+qwen3next P bf16 44 {'encode_seconds': 29.41618251800537, 'windows': 48}
+qwen3next P bf16 45 {'encode_seconds': 30.368278980255127, 'windows': 48}
+qwen3next P bf16 46 {'encode_seconds': 28.920705795288086, 'windows': 48}
+wrote temporal_coadaptation/results/encode_qwen3next_P_bf16.json  {'wall_seconds': 1078.35, 'cpu_user_seconds': 14884.9, 'cpu_system_seconds': 566.4, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 2.676, 'threads': 16}
+qwen3next rq_Q8_0 0 12.4
+qwen3next rq_Q8_0 4 23.8
+qwen3next rq_Q8_0 8 34.3
+qwen3next rq_Q8_0 12 45.4
+qwen3next rq_Q8_0 16 57.1
+qwen3next rq_Q8_0 20 68.6
+qwen3next rq_Q8_0 24 80.4
+qwen3next rq_Q8_0 28 92.0
+qwen3next rq_Q8_0 32 103.3
+qwen3next rq_Q8_0 36 115.2
+qwen3next rq_Q8_0 40 126.4
+qwen3next rq_Q8_0 44 138.2
+wrote temporal_coadaptation/results/static_qwen3next_rq_Q8_0_roster.json  {'wall_seconds': 138.9, 'cpu_user_seconds': 2178.9, 'cpu_system_seconds': 10.4, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.987, 'threads': 16}
+qwen3next rq_Q4_K 0 13.8
+qwen3next rq_Q4_K 4 26.7
+qwen3next rq_Q4_K 8 39.9
+qwen3next rq_Q4_K 12 53.1
+qwen3next rq_Q4_K 16 66.6
+qwen3next rq_Q4_K 20 79.9
+qwen3next rq_Q4_K 24 92.5
+qwen3next rq_Q4_K 28 105.7
+qwen3next rq_Q4_K 32 117.8
+qwen3next rq_Q4_K 36 129.4
+qwen3next rq_Q4_K 40 141.7
+qwen3next rq_Q4_K 44 154.4
+wrote temporal_coadaptation/results/static_qwen3next_rq_Q4_K_roster.json  {'wall_seconds': 155.08, 'cpu_user_seconds': 2195.8, 'cpu_system_seconds': 11.8, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.988, 'threads': 16}
+JOB3_DONE

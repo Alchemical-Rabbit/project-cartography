@@ -1,0 +1,481 @@
+{
+ "schema": "mri.temporal_coadaptation/1",
+ "section": "role_encoding",
+ "atlas_class": "functional_correspondence_test",
+ "evidence_class": "descriptive_statistic",
+ "evidence_status": "registered_test",
+ "sources": [
+  {
+   "path": "temporal_coadaptation/results/stage_a_roles.json",
+   "sha256": "115a952ba5ab7ce91cd22bfbc54593cf9aa6115f56a35f3ed6424cd74413dd6e"
+  },
+  {
+   "path": "temporal_coadaptation/results/stage_a_reproducibility.json",
+   "sha256": "a007b481be770adafceca30f276370465d2c5f53eb09afd19084f9e2bd016082"
+  }
+ ],
+ "caveats": [
+  "Statistical correspondence only: no causal, semantic-memory or functional-necessity claim is made or implied.",
+  "Independent support is layers (Qwen4 30, Qwen3-Next 36) and checkpoints (2), not heads, pairs or tokens.",
+  "Target is the static half-life h0 = ln2 / (exp(A_log) softplus(dt_bias)) at alpha = 0, not realised or functional memory.",
+  "Theta-200M posterior-mean latents, mean-pooled per tensor; paired [q,k] / [v,z] windows unless the condition says otherwise.",
+  "Theta's training corpus probably contains architectural relatives of both subjects (Qwen3.5-family and a small Qwen3-Next-architecture model), but neither subject."
+ ],
+ "data": {
+  "conditions": [
+   "P",
+   "I",
+   "Z",
+   "S"
+  ],
+  "reproducibility": {
+   "condition": "I",
+   "subject": "qwen4",
+   "layers": [
+    8,
+    24
+   ],
+   "L8_max_abs_diff_repeat": 0.0,
+   "L24_max_abs_diff_repeat": 0.0,
+   "bit_identical": true
+  },
+  "subject": "qwen4",
+  "n_heads": 960,
+  "n_layers": 30,
+  "A_D_displacement_over_D_between": {
+   "q_I": {
+    "median": 1.5191504715731043,
+    "q90": 2.136158470602456,
+    "max": 3.1092572634765125,
+    "n": 480
+   },
+   "q_Z": {
+    "median": 1.9564619979784275,
+    "q90": 2.535409552802751,
+    "max": 3.5822372318896125,
+    "n": 480
+   },
+   "q_S": {
+    "median": 0.6704514381396944,
+    "q90": 1.2827528112950706,
+    "max": 3.927437623887304,
+    "n": 480
+   },
+   "k_I": {
+    "median": 1.4994774734723393,
+    "q90": 2.1643286782442663,
+    "max": 3.4859736552343907,
+    "n": 480
+   },
+   "k_Z": {
+    "median": 1.9506080794085712,
+    "q90": 2.5360220393297457,
+    "max": 3.8307521617301523,
+    "n": 480
+   },
+   "k_S": {
+    "median": 0.6536517384926198,
+    "q90": 1.3249667685998534,
+    "max": 2.7108139997175895,
+    "n": 480
+   },
+   "v_I": {
+    "median": 1.1286246896676757,
+    "q90": 1.6167565775492185,
+    "max": 2.7629972304898573,
+    "n": 960
+   },
+   "v_Z": {
+    "median": 1.3966373154640788,
+    "q90": 1.9363113905617788,
+    "max": 3.1143481716651817,
+    "n": 960
+   },
+   "v_S": {
+    "median": 0.788473911723939,
+    "q90": 1.1623701133677362,
+    "max": 2.538776111292641,
+    "n": 960
+   },
+   "z_I": {
+    "median": 1.1226447048341175,
+    "q90": 1.726687930726166,
+    "max": 2.907596763878476,
+    "n": 960
+   },
+   "z_Z": {
+    "median": 1.35801099971051,
+    "q90": 2.022792822635233,
+    "max": 3.2442684424150263,
+    "n": 960
+   },
+   "z_S": {
+    "median": 0.408355796502692,
+    "q90": 1.083630836712676,
+    "max": 2.6026214069758327,
+    "n": 960
+   }
+  },
+  "r2_conv": 0.202178019691578,
+  "A_R_single_role_delta_r2": {
+   "q_P": {
+    "r2": 0.20782886678477686,
+    "delta_r2_over_conv": {
+     "point": 0.005650847093198852,
+     "ci95_layer_bootstrap": [
+      -0.009516526659293912,
+      0.018719317029101023
+     ]
+    }
+   },
+   "q_I": {
+    "r2": 0.21582104231977295,
+    "delta_r2_over_conv": {
+     "point": 0.013643022628194945,
+     "ci95_layer_bootstrap": [
+      -0.004226699154857926,
+      0.03159456578763273
+     ]
+    }
+   },
+   "q_Z": {
+    "r2": 0.20465198946660823,
+    "delta_r2_over_conv": {
+     "point": 0.002473969775030227,
+     "ci95_layer_bootstrap": [
+      -0.010784368978909784,
+      0.01603062831413022
+     ]
+    }
+   },
+   "q_S": {
+    "r2": 0.19713448127310929,
+    "delta_r2_over_conv": {
+     "point": -0.005043538418468718,
+     "ci95_layer_bootstrap": [
+      -0.015572612088309611,
+      0.00460692309151693
+     ]
+    }
+   },
+   "k_P": {
+    "r2": 0.2027539411308188,
+    "delta_r2_over_conv": {
+     "point": 0.0005759214392407896,
+     "ci95_layer_bootstrap": [
+      -0.01148303062715145,
+      0.012544749607657845
+     ]
+    }
+   },
+   "k_I": {
+    "r2": 0.20586432569539825,
+    "delta_r2_over_conv": {
+     "point": 0.00368630600382025,
+     "ci95_layer_bootstrap": [
+      -0.010791796911920221,
+      0.01740435257038092
+     ]
+    }
+   },
+   "k_Z": {
+    "r2": 0.194229308014211,
+    "delta_r2_over_conv": {
+     "point": -0.007948711677366993,
+     "ci95_layer_bootstrap": [
+      -0.018622397162215462,
+      0.004054382066281348
+     ]
+    }
+   },
+   "k_S": {
+    "r2": 0.2008433422278173,
+    "delta_r2_over_conv": {
+     "point": -0.0013346774637607028,
+     "ci95_layer_bootstrap": [
+      -0.014626579034585295,
+      0.010317301888613432
+     ]
+    }
+   },
+   "v_P": {
+    "r2": 0.2611769752294335,
+    "delta_r2_over_conv": {
+     "point": 0.0589989555378555,
+     "ci95_layer_bootstrap": [
+      -0.02261481298271968,
+      0.13337604002337874
+     ]
+    }
+   },
+   "v_I": {
+    "r2": 0.221400068158078,
+    "delta_r2_over_conv": {
+     "point": 0.019222048466499997,
+     "ci95_layer_bootstrap": [
+      -0.011886544433649926,
+      0.04614967076131479
+     ]
+    }
+   },
+   "v_Z": {
+    "r2": 0.21887900797612692,
+    "delta_r2_over_conv": {
+     "point": 0.016700988284548912,
+     "ci95_layer_bootstrap": [
+      -0.018033315216207137,
+      0.04791387272095282
+     ]
+    }
+   },
+   "v_S": {
+    "r2": 0.2079049402027684,
+    "delta_r2_over_conv": {
+     "point": 0.005726920511190392,
+     "ci95_layer_bootstrap": [
+      -0.015119958070167843,
+      0.02449646941998784
+     ]
+    }
+   },
+   "z_P": {
+    "r2": 0.24941045246495464,
+    "delta_r2_over_conv": {
+     "point": 0.04723243277337663,
+     "ci95_layer_bootstrap": [
+      -0.03444621684453571,
+      0.11450672433635212
+     ]
+    }
+   },
+   "z_I": {
+    "r2": 0.2873291985132719,
+    "delta_r2_over_conv": {
+     "point": 0.08515117882169387,
+     "ci95_layer_bootstrap": [
+      0.030154425381049264,
+      0.1363097412757648
+     ]
+    }
+   },
+   "z_Z": {
+    "r2": 0.26435780056205316,
+    "delta_r2_over_conv": {
+     "point": 0.062179780870475154,
+     "ci95_layer_bootstrap": [
+      -0.03817437162479975,
+      0.1419745787766341
+     ]
+    }
+   },
+   "z_S": {
+    "r2": 0.24515379647202384,
+    "delta_r2_over_conv": {
+     "point": 0.04297577678044584,
+     "ci95_layer_bootstrap": [
+      -0.022894716083275504,
+      0.105127828906067
+     ]
+    }
+   }
+  },
+  "all_roles_delta_r2_over_conv": {
+   "P": {
+    "point": 0.06865382219221716,
+    "ci95_layer_bootstrap": [
+     -0.007438722917366919,
+     0.13552366099912513
+    ]
+   },
+   "I": {
+    "point": 0.0766195284263329,
+    "ci95_layer_bootstrap": [
+     0.019597009604154017,
+     0.13945968399714842
+    ]
+   },
+   "Z": {
+    "point": 0.059290830633494496,
+    "ci95_layer_bootstrap": [
+     -0.00012797583785541486,
+     0.11295960417283606
+    ]
+   },
+   "S": {
+    "point": 0.05307990052171707,
+    "ci95_layer_bootstrap": [
+     0.013964014884157072,
+     0.09216626539479962
+    ]
+   }
+  },
+  "check_P_all_roles_equals_cartography_III_P3_strict": 0.27083184188379517,
+  "registered_family_A": {
+   "A1_theta_v_I": {
+    "null": "N2",
+    "r2_base": 0.202178019691578,
+    "r2_full": 0.221400068158078,
+    "delta_r2": 0.019222048466499997,
+    "delta_r2_ci95_layer_bootstrap": [
+     -0.011886544433649926,
+     0.04614967076131479
+    ],
+    "null_median": -0.009517953808821755,
+    "null_q95": 0.0016837460906852972,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "at_permutation_floor": true,
+    "p_holm": 0.005988023952095808
+   },
+   "A2_theta_z_I": {
+    "null": "N2",
+    "r2_base": 0.202178019691578,
+    "r2_full": 0.2873291985132719,
+    "delta_r2": 0.08515117882169387,
+    "delta_r2_ci95_layer_bootstrap": [
+     0.030154425381049264,
+     0.1363097412757648
+    ],
+    "null_median": -0.010523528190641063,
+    "null_q95": 0.003979023184936148,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "at_permutation_floor": true,
+    "p_holm": 0.005988023952095808
+   },
+   "A3_all_roles_I": {
+    "null": "N2",
+    "r2_base": 0.202178019691578,
+    "r2_full": 0.2787975481179109,
+    "delta_r2": 0.0766195284263329,
+    "delta_r2_ci95_layer_bootstrap": [
+     0.019597009604154017,
+     0.13945968399714842
+    ],
+    "null_median": -0.010133135095450163,
+    "null_q95": 0.00407175298922235,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "at_permutation_floor": true,
+    "p_holm": 0.005988023952095808
+   }
+  },
+  "readings": {
+   "v": {
+    "delta_I": 0.019222048466499997,
+    "delta_P": 0.0589989555378555,
+    "ratio_I_over_P": 0.32580319924759604,
+    "reading": "partially preserves"
+   },
+   "z": {
+    "delta_I": 0.08515117882169387,
+    "delta_P": 0.04723243277337663,
+    "ratio_I_over_P": 1.8028116237470366,
+    "reading": "preserves"
+   },
+   "combined": {
+    "delta_I_all": 0.0766195284263329,
+    "delta_P_all": 0.06865382219221716,
+    "ratio": 1.1160271341020656,
+    "preserved": true,
+    "difference_I_minus_P": {
+     "point": 0.007965706234115744,
+     "ci95_layer_bootstrap": [
+      -0.07020360110137015,
+      0.08582769559696453
+     ]
+    }
+   }
+  },
+  "shared_window_conditioning": {
+   "v_I": {
+    "c_point": 0.674196800752404,
+    "ci95_layer_bootstrap": [
+     -1.4847900461316705,
+     1.9916735692801075
+    ]
+   },
+   "v_Z": {
+    "c_point": 0.7169273907936716,
+    "ci95_layer_bootstrap": [
+     -0.5387037593159701,
+     1.9254305177526592
+    ]
+   },
+   "z_I": {
+    "c_point": -0.8028116237470366,
+    "ci95_layer_bootstrap": [
+     -12.02939842993241,
+     10.173059038285997
+    ]
+   },
+   "z_Z": {
+    "c_point": -0.31646365049237635,
+    "ci95_layer_bootstrap": [
+     -2.3655783745173746,
+     1.8320548088578243
+    ]
+   }
+  },
+  "S_neighbour_leakage": {
+   "v": {
+    "neighbour_target_r2_S": 0.14472003606447903,
+    "neighbour_target_r2_P": -0.005752219059285579,
+    "leak_delta_r2_S_minus_P": {
+     "point": 0.1504722551237646,
+     "ci95_layer_bootstrap": [
+      0.1004514939152929,
+      0.21319464171348698
+     ]
+    },
+    "own_target_delta_r2_over_conv_S": {
+     "point": 0.005726920511190392,
+     "ci95_layer_bootstrap": [
+      -0.015119958070167843,
+      0.02449646941998784
+     ]
+    },
+    "own_target_delta_r2_over_conv_P": {
+     "point": 0.0589989555378555,
+     "ci95_layer_bootstrap": [
+      -0.02261481298271968,
+      0.13337604002337874
+     ]
+    },
+    "attributable_to_own_matrix": false
+   },
+   "z": {
+    "neighbour_target_r2_S": -0.004558930829906105,
+    "neighbour_target_r2_P": -0.007994355784157303,
+    "leak_delta_r2_S_minus_P": {
+     "point": 0.0034354249542511983,
+     "ci95_layer_bootstrap": [
+      -0.0031301054728414546,
+      0.010328448854880528
+     ]
+    },
+    "own_target_delta_r2_over_conv_S": {
+     "point": 0.04297577678044584,
+     "ci95_layer_bootstrap": [
+      -0.022894716083275504,
+      0.105127828906067
+     ]
+    },
+    "own_target_delta_r2_over_conv_P": {
+     "point": 0.04723243277337663,
+     "ci95_layer_bootstrap": [
+      -0.03444621684453571,
+      0.11450672433635212
+     ]
+    },
+    "attributable_to_own_matrix": false
+   }
+  },
+  "stop_rule_S2": {
+   "bit_identical_repeats": true,
+   "median_I_displacement_v": 1.1286246896676757,
+   "median_I_displacement_z": 1.1226447048341175,
+   "triggered": true
+  }
+ }
+}

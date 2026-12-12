@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/stage_g_precision.py", line 98, in <module>
+    main()
+    ~~~~^^
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/stage_g_precision.py", line 91, in main
+    res["qwen3next_roster"] = run("qwen3next", ("bf16", "rq_Q8_0", "rq_Q4_K"), Q.GDN_LAYERS[::3], with_theta,
+                              ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                  ("aug", "aug+theta") if with_theta else ("aug",))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/stage_g_precision.py", line 50, in run
+    ref = {s: transfer(blocks(Xs["bf16"], s), blocks(Xs["bf16"], s), y, outer, layer) for s in sets}
+                       ~~~~~~^^^^^^^^^^^^^^^
+  File "/data/repos/qwen4-research/project-cartography/temporal_coadaptation/scripts/stage_g_precision.py", line 40, in blocks
+    return {"aug": aug, "aug+theta": aug + [X["theta_P"]], "conv": [X["conv"]], "conv+theta": [X["conv"], X["theta_P"]]}[name]
+                                            ~^^^^^^^^^^^
+KeyError: 'theta_P'

@@ -1,0 +1,419 @@
+{
+ "schema": "mri.temporal_coadaptation/1",
+ "section": "baseline_comparison_qwen4",
+ "atlas_class": "functional_correspondence_test",
+ "evidence_class": "descriptive_statistic",
+ "evidence_status": "registered_test",
+ "sources": [
+  {
+   "path": "temporal_coadaptation/results/stage_c_baselines.json",
+   "sha256": "623a7392f3cde9a4532f0a8c61e08e7674b541dd9aa48031fb347143af08dd76"
+  },
+  {
+   "path": "temporal_coadaptation/scripts/geometry.py",
+   "sha256": "09d1150a76f6612ec0baa05fabcb80846f7778d64d2e4890b70a7c8096b2a794"
+  }
+ ],
+ "caveats": [
+  "Statistical correspondence only: no causal, semantic-memory or functional-necessity claim is made or implied.",
+  "Independent support is layers (Qwen4 30, Qwen3-Next 36) and checkpoints (2), not heads, pairs or tokens.",
+  "Target is the static half-life h0 = ln2 / (exp(A_log) softplus(dt_bias)) at alpha = 0, not realised or functional memory.",
+  "Theta-200M posterior-mean latents, mean-pooled per tensor; paired [q,k] / [v,z] windows unless the condition says otherwise.",
+  "Theta's training corpus probably contains architectural relatives of both subjects (Qwen3.5-family and a small Qwen3-Next-architecture model), but neither subject.",
+  "aug = Cartography III conventional without near_zero_frac + prespecified geometry (geometry.py); exact zeros are diagnostics only."
+ ],
+ "data": {
+  "subject": "qwen4",
+  "n_heads": 960,
+  "feature_counts": {
+   "conv": 148,
+   "conv_nonzf": 144,
+   "geo": 103,
+   "theta": 512,
+   "rp": 512
+  },
+  "C1_descriptive": {
+   "depth": {
+    "r2": 0.006594587919082517,
+    "spearman": 0.0946346719940874,
+    "within_layer_spearman_pooled": null,
+    "within_layer_spearman_median": null,
+    "r2_ci95_layer_bootstrap": [
+     -0.017463144995151992,
+     0.024784938613904867
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     null,
+     null
+    ]
+   },
+   "hidx": {
+    "r2": -0.006577616968693745,
+    "spearman": -0.03516444286896246,
+    "within_layer_spearman_pooled": -0.03769867342851804,
+    "within_layer_spearman_median": -0.06781524926686217,
+    "r2_ci95_layer_bootstrap": [
+     -0.020274786819821145,
+     -0.0006852925659260639
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     -0.0969104162966747,
+     0.023552554961853336
+    ]
+   },
+   "gidx": {
+    "r2": -0.012847882703781677,
+    "spearman": -0.11068481440544811,
+    "within_layer_spearman_pooled": -0.11164485086953946,
+    "within_layer_spearman_median": -0.07342151821903717,
+    "r2_ci95_layer_bootstrap": [
+     -0.025126177293681544,
+     -0.008373505788132441
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     -0.16738787052754125,
+     -0.05592390931213043
+    ]
+   },
+   "conv": {
+    "r2": 0.202178019691578,
+    "spearman": 0.46293919589756494,
+    "within_layer_spearman_pooled": 0.46148195961584154,
+    "within_layer_spearman_median": 0.38233137829912023,
+    "r2_ci95_layer_bootstrap": [
+     0.12153337498290477,
+     0.2793397542039497
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.368437361486262,
+     0.5533661338115192
+    ]
+   },
+   "aug": {
+    "r2": 0.19206756442388528,
+    "spearman": 0.49850648166935935,
+    "within_layer_spearman_pooled": 0.521948903481883,
+    "within_layer_spearman_median": 0.5271260997067448,
+    "r2_ci95_layer_bootstrap": [
+     0.06246187516587652,
+     0.29849149444494727
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.4331658498180901,
+     0.6046091328716846
+    ]
+   },
+   "theta": {
+    "r2": 0.20660401316488497,
+    "spearman": 0.5155814513687622,
+    "within_layer_spearman_pooled": 0.590601281034376,
+    "within_layer_spearman_median": 0.5868768328445748,
+    "r2_ci95_layer_bootstrap": [
+     0.15632860672690246,
+     0.2577922965687606
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.5430481615418434,
+     0.6371551945236821
+    ]
+   },
+   "rp": {
+    "r2": 0.05502481694240002,
+    "spearman": 0.28341384105234485,
+    "within_layer_spearman_pooled": 0.3678380591775815,
+    "within_layer_spearman_median": 0.35282258064516125,
+    "r2_ci95_layer_bootstrap": [
+     -0.008862149087418286,
+     0.10359600196378645
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.27426524100210536,
+     0.4555264130320851
+    ]
+   },
+   "conv+theta": {
+    "r2": 0.27083184188379517,
+    "spearman": 0.5663920805035595,
+    "within_layer_spearman_pooled": 0.6119151198080726,
+    "within_layer_spearman_median": 0.6649560117302052,
+    "r2_ci95_layer_bootstrap": [
+     0.16956372931302363,
+     0.3530818366733835
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.5433027952600766,
+     0.6715822412371498
+    ]
+   },
+   "aug+theta": {
+    "r2": 0.2368696330020984,
+    "spearman": 0.5556209099619247,
+    "within_layer_spearman_pooled": 0.6207917706073899,
+    "within_layer_spearman_median": 0.6933651026392962,
+    "r2_ci95_layer_bootstrap": [
+     0.05914051330290192,
+     0.36457579989197936
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.5399079159405572,
+     0.6894630244196395
+    ]
+   },
+   "aug+rp": {
+    "r2": 0.19527478820589605,
+    "spearman": 0.49445954802468306,
+    "within_layer_spearman_pooled": 0.5540526031386751,
+    "within_layer_spearman_median": 0.6092375366568915,
+    "r2_ci95_layer_bootstrap": [
+     0.022319366413458927,
+     0.31629418874772147
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.4694429890726867,
+     0.6280528424454479
+    ]
+   },
+   "aug+rp101": {
+    "r2": 0.1900757166498417,
+    "spearman": 0.49542432500469286,
+    "within_layer_spearman_pooled": 0.5358791079417403,
+    "within_layer_spearman_median": 0.5707478005865102,
+    "r2_ci95_layer_bootstrap": [
+     0.05762408417032306,
+     0.29650656019213956
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.45213786188089555,
+     0.6115865827052249
+    ]
+   },
+   "aug+rp102": {
+    "r2": 0.1738123734189041,
+    "spearman": 0.4891083323658119,
+    "within_layer_spearman_pooled": 0.5498143715433718,
+    "within_layer_spearman_median": 0.5934750733137829,
+    "r2_ci95_layer_bootstrap": [
+     -0.010926887189850958,
+     0.31299037285964787
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.45226214567044265,
+     0.6326686100475325
+    ]
+   },
+   "aug+rp103": {
+    "r2": 0.24158995994811605,
+    "spearman": 0.5379429393912101,
+    "within_layer_spearman_pooled": 0.5903372019717902,
+    "within_layer_spearman_median": 0.625733137829912,
+    "r2_ci95_layer_bootstrap": [
+     0.10300207368502479,
+     0.3451813772497728
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.5138852583829124,
+     0.660372303236058
+    ]
+   },
+   "aug+rp104": {
+    "r2": 0.213059225694595,
+    "spearman": 0.5171759355207632,
+    "within_layer_spearman_pooled": 0.5576415420372633,
+    "within_layer_spearman_median": 0.6061217008797654,
+    "r2_ci95_layer_bootstrap": [
+     0.08309223543893192,
+     0.3175156265622891
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.47645599316138626,
+     0.6328649740976784
+    ]
+   },
+   "aug+rp105": {
+    "r2": 0.20639558013914472,
+    "spearman": 0.5047158661196464,
+    "within_layer_spearman_pooled": 0.5366222049937118,
+    "within_layer_spearman_median": 0.5870601173020528,
+    "r2_ci95_layer_bootstrap": [
+     0.07057780369739515,
+     0.3186135260257179
+    ],
+    "within_spearman_ci95_layer_bootstrap": [
+     0.43545272444756217,
+     0.6235590580912864
+    ]
+   }
+  },
+  "C1_aug_minus_conv": {
+   "point": -0.01011045526769272,
+   "ci95_layer_bootstrap": [
+    -0.08539856581979126,
+    0.051393839887974
+   ]
+  },
+  "C1_aug_minus_conv_within_spearman": {
+   "point": 0.06046694386604151,
+   "ci95_layer_bootstrap": [
+    0.016380059026429368,
+    0.10597340176979086
+   ]
+  },
+  "C2_registered_theta_over_aug": {
+   "N2": {
+    "null": "N2",
+    "r2_base": 0.19206756442388528,
+    "r2_full": 0.2368696330020984,
+    "delta_r2": 0.04480206857821312,
+    "delta_r2_ci95_layer_bootstrap": [
+     -0.03781109587714948,
+     0.11163759681587448
+    ],
+    "null_median": 0.0016282263111069284,
+    "null_q95": 0.02000900837464803,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "at_permutation_floor": true
+   },
+   "N1_for_comparability": {
+    "null": "N1",
+    "r2_base": 0.19206756442388528,
+    "r2_full": 0.2368696330020984,
+    "delta_r2": 0.04480206857821312,
+    "delta_r2_ci95_layer_bootstrap": [
+     -0.03781109587714948,
+     0.11163759681587448
+    ],
+    "null_median": -0.010171422800801022,
+    "null_q95": 0.003594944760443534,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "at_permutation_floor": true
+   },
+   "random_controls_N2_200": {
+    "rp": {
+     "null": "N2",
+     "r2_base": 0.19206756442388528,
+     "r2_full": 0.19527478820589605,
+     "delta_r2": 0.0032072237820107707,
+     "delta_r2_ci95_layer_bootstrap": [
+      -0.0720262239657307,
+      0.05371619615050702
+     ],
+     "null_median": 0.00038703709641024764,
+     "null_q95": 0.01880594055722583,
+     "p_value": 0.40298507462686567,
+     "n_perm": 200,
+     "at_permutation_floor": false
+    },
+    "rp101": {
+     "null": "N2",
+     "r2_base": 0.19206756442388528,
+     "r2_full": 0.1900757166498417,
+     "delta_r2": -0.001991847774043598,
+     "delta_r2_ci95_layer_bootstrap": [
+      -0.03034635889366396,
+      0.020605515178242387
+     ],
+     "null_median": 0.004690628312795431,
+     "null_q95": 0.019352398984079682,
+     "p_value": 0.7761194029850746,
+     "n_perm": 200,
+     "at_permutation_floor": false
+    },
+    "rp102": {
+     "null": "N2",
+     "r2_base": 0.19206756442388528,
+     "r2_full": 0.1738123734189041,
+     "delta_r2": -0.018255191004981186,
+     "delta_r2_ci95_layer_bootstrap": [
+      -0.08904546140460645,
+      0.04193544553495167
+     ],
+     "null_median": 0.007606876146333097,
+     "null_q95": 0.023583726776054862,
+     "p_value": 1.0,
+     "n_perm": 200,
+     "at_permutation_floor": false
+    },
+    "rp103": {
+     "null": "N2",
+     "r2_base": 0.19206756442388528,
+     "r2_full": 0.24158995994811605,
+     "delta_r2": 0.04952239552423077,
+     "delta_r2_ci95_layer_bootstrap": [
+      0.0008766010039340467,
+      0.09436720823592278
+     ],
+     "null_median": 0.0022521153515060455,
+     "null_q95": 0.016236579668248312,
+     "p_value": 0.004975124378109453,
+     "n_perm": 200,
+     "at_permutation_floor": true
+    },
+    "rp104": {
+     "null": "N2",
+     "r2_base": 0.19206756442388528,
+     "r2_full": 0.213059225694595,
+     "delta_r2": 0.020991661270709727,
+     "delta_r2_ci95_layer_bootstrap": [
+      -0.002472932461477312,
+      0.04254125951318819
+     ],
+     "null_median": 0.005106403334843301,
+     "null_q95": 0.024078758519748125,
+     "p_value": 0.10945273631840796,
+     "n_perm": 200,
+     "at_permutation_floor": false
+    },
+    "rp105": {
+     "null": "N2",
+     "r2_base": 0.19206756442388528,
+     "r2_full": 0.20639558013914472,
+     "delta_r2": 0.014328015715259435,
+     "delta_r2_ci95_layer_bootstrap": [
+      -0.011674078221678375,
+      0.0428656414623493
+     ],
+     "null_median": 0.006892163965038278,
+     "null_q95": 0.02565589859070254,
+     "p_value": 0.23880597014925373,
+     "n_perm": 200,
+     "at_permutation_floor": false
+    }
+   },
+   "max_random_delta_r2": 0.04952239552423077
+  },
+  "C2_reading": {
+   "theta_retains_incremental_value": false,
+   "stop_rule_S4_triggered": true,
+   "text": "stronger conventional features account for the increment"
+  },
+  "R12_reanalysis_cartography_III_P3_strict": {
+   "original_cartography_III_N1": {
+    "delta_r2": 0.06865382219221716,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "null_q95": 0.0006919889540741461,
+    "null_median": -0.010630336531172901
+   },
+   "original_source": "weightspace_atlas/results/stage_d_gdn.json",
+   "N2_within_layer": {
+    "null": "N2",
+    "r2_base": 0.202178019691578,
+    "r2_full": 0.27083184188379517,
+    "delta_r2": 0.06865382219221716,
+    "delta_r2_ci95_layer_bootstrap": [
+     -0.007438722917366919,
+     0.13552366099912513
+    ],
+    "null_median": -0.00919309224469611,
+    "null_q95": 0.005615151996191397,
+    "p_value": 0.001996007984031936,
+    "n_perm": 500,
+    "at_permutation_floor": true
+   },
+   "reproduces_original_delta": true,
+   "stop_rule_S3_triggered": false
+  }
+ }
+}

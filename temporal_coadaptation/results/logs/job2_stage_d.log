@@ -1,0 +1,39 @@
+fetched layer 0 total tensor bytes 50593920
+fetched layer 1 total tensor bytes 101187840
+fetched layer 2 total tensor bytes 151781760
+fetched layer 4 total tensor bytes 202375680
+fetched layer 5 total tensor bytes 252969600
+fetched layer 6 total tensor bytes 303563520
+fetched layer 8 total tensor bytes 354157440
+fetched layer 9 total tensor bytes 404751360
+fetched layer 10 total tensor bytes 455345280
+fetched layer 12 total tensor bytes 505939200
+fetched layer 13 total tensor bytes 556533120
+fetched layer 14 total tensor bytes 607127040
+fetched layer 16 total tensor bytes 657720960
+fetched layer 17 total tensor bytes 708314880
+fetched layer 18 total tensor bytes 758908800
+fetched layer 20 total tensor bytes 809502720
+fetched layer 21 total tensor bytes 860096640
+fetched layer 22 total tensor bytes 910690560
+fetched layer 24 total tensor bytes 961284480
+fetched layer 25 total tensor bytes 1011878400
+fetched layer 26 total tensor bytes 1062472320
+fetched layer 28 total tensor bytes 1113066240
+fetched layer 29 total tensor bytes 1163660160
+fetched layer 30 total tensor bytes 1214254080
+fetched layer 32 total tensor bytes 1264848000
+fetched layer 33 total tensor bytes 1315441920
+fetched layer 34 total tensor bytes 1366035840
+fetched layer 36 total tensor bytes 1416629760
+fetched layer 37 total tensor bytes 1467223680
+fetched layer 38 total tensor bytes 1517817600
+fetched layer 40 total tensor bytes 1568411520
+fetched layer 41 total tensor bytes 1619005440
+fetched layer 42 total tensor bytes 1669599360
+fetched layer 44 total tensor bytes 1720193280
+fetched layer 45 total tensor bytes 1770787200
+fetched layer 46 total tensor bytes 1821381120
+wrote temporal_coadaptation/results/stage_d_subject.json  {'wall_seconds': 23.52, 'cpu_user_seconds': 66.4, 'cpu_system_seconds': 3.8, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 2.874, 'threads': 16}
+checks {'1_layout_hf_reshape_equals_adapter': True, '1_layout_converter_split_equals_adapter': True, '1_layout_ba_hf_reshape_equals_adapter': True, '2_native_value_head_reads_key_head_h_div_2': True, '3_shapes_dtypes': True, '3_A_log_dt_finite_and_positive_factors': True} independent initialization independent initialization
+JOB2_DONE

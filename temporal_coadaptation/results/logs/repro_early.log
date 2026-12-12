@@ -1,0 +1,1 @@
+wrote temporal_coadaptation/results/stage_a_reproducibility.json  {'wall_seconds': 160.23, 'cpu_user_seconds': 1144.5, 'cpu_system_seconds': 30.0, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 2.824, 'threads': 8}

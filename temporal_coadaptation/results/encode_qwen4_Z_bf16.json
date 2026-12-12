@@ -1,0 +1,193 @@
+{
+ "provenance": {
+  "script": "temporal_coadaptation/scripts/encode_all.py",
+  "script_sha256": "f5162afa24b18593dc8df1e13ef35775406793295c42b9139a85a87fc40f9951",
+  "repos": {
+   "project-cartography": "77c2a787a8760444af7463ae14bfa30ff3545e6d",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T11:00:44+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 2857.26,
+   "cpu_user_seconds": 40753.7,
+   "cpu_system_seconds": 1406.8,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 4.724,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography IV (temporal_coadaptation)",
+  "protocol_sha256_at_run": "7a3f0286e4eedc8424c2cd5ff4f69b7a9ecd0f73e782b9d96acd07d05d6095d8"
+ },
+ "subject": "qwen4",
+ "condition": "Z",
+ "precision": "bf16",
+ "layers": [
+  0,
+  1,
+  2,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  12,
+  13,
+  14,
+  16,
+  17,
+  18,
+  20,
+  21,
+  22,
+  24,
+  25,
+  26,
+  28,
+  29,
+  30,
+  32,
+  33,
+  34,
+  36,
+  37,
+  38
+ ],
+ "per_layer": {
+  "0": {
+   "encode_seconds": 42.315505266189575,
+   "windows": 96
+  },
+  "1": {
+   "encode_seconds": 61.07478046417236,
+   "windows": 96
+  },
+  "2": {
+   "encode_seconds": 62.084402322769165,
+   "windows": 96
+  },
+  "4": {
+   "encode_seconds": 59.201157331466675,
+   "windows": 96
+  },
+  "5": {
+   "encode_seconds": 58.412476778030396,
+   "windows": 96
+  },
+  "6": {
+   "encode_seconds": 49.74975275993347,
+   "windows": 96
+  },
+  "8": {
+   "encode_seconds": 65.47672915458679,
+   "windows": 96
+  },
+  "9": {
+   "encode_seconds": 60.43138241767883,
+   "windows": 96
+  },
+  "10": {
+   "encode_seconds": 58.12425994873047,
+   "windows": 96
+  },
+  "12": {
+   "encode_seconds": 43.91803598403931,
+   "windows": 96
+  },
+  "13": {
+   "encode_seconds": 43.30552411079407,
+   "windows": 96
+  },
+  "14": {
+   "encode_seconds": 42.40465807914734,
+   "windows": 96
+  },
+  "16": {
+   "encode_seconds": 44.2137656211853,
+   "windows": 96
+  },
+  "17": {
+   "encode_seconds": 44.729021310806274,
+   "windows": 96
+  },
+  "18": {
+   "encode_seconds": 42.34050464630127,
+   "windows": 96
+  },
+  "20": {
+   "encode_seconds": 42.046849489212036,
+   "windows": 96
+  },
+  "21": {
+   "encode_seconds": 40.40893006324768,
+   "windows": 96
+  },
+  "22": {
+   "encode_seconds": 42.862958669662476,
+   "windows": 96
+  },
+  "24": {
+   "encode_seconds": 39.79947543144226,
+   "windows": 96
+  },
+  "25": {
+   "encode_seconds": 38.95632982254028,
+   "windows": 96
+  },
+  "26": {
+   "encode_seconds": 41.79825210571289,
+   "windows": 96
+  },
+  "28": {
+   "encode_seconds": 54.728914976119995,
+   "windows": 96
+  },
+  "29": {
+   "encode_seconds": 63.39602494239807,
+   "windows": 96
+  },
+  "30": {
+   "encode_seconds": 58.41579246520996,
+   "windows": 96
+  },
+  "32": {
+   "encode_seconds": 51.198323488235474,
+   "windows": 96
+  },
+  "33": {
+   "encode_seconds": 42.63262963294983,
+   "windows": 96
+  },
+  "34": {
+   "encode_seconds": 39.26470398902893,
+   "windows": 96
+  },
+  "36": {
+   "encode_seconds": 39.90011787414551,
+   "windows": 96
+  },
+  "37": {
+   "encode_seconds": 40.25237035751343,
+   "windows": 96
+  },
+  "38": {
+   "encode_seconds": 39.015493869781494,
+   "windows": 96
+  }
+ },
+ "encode_seconds_total": 1452.4591233730316,
+ "windows_total": 2880,
+ "s_per_window": 0.5043260845045249,
+ "wall_seconds_this_condition": 1415.5582525730133,
+ "note": "seconds are from cache records when the layer was already encoded"
+}

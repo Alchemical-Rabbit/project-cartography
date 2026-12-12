@@ -1,0 +1,151 @@
+{
+ "schema": "mri.temporal_coadaptation/1",
+ "files": [
+  {
+   "file": "provenance_subjects.json",
+   "section": "provenance_subjects",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "provenance",
+   "sha256": "20c3d7b49a06b5afc91b49d060b62e78389f4ebd53e5c9e37041ba012b8d13c2",
+   "bytes": 54742
+  },
+  {
+   "file": "role_encoding.json",
+   "section": "role_encoding",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "2983bbdff831838230034dac4f52ddfcc3b3e8ef41b6f9f6434578aa9683fa59",
+   "bytes": 11426
+  },
+  {
+   "file": "pair_tests_qwen4.json",
+   "section": "pair_tests_qwen4",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "093a3300ff846f5d024ad64046888e6b2c7ada66589531b9528b87c55932c835",
+   "bytes": 105301
+  },
+  {
+   "file": "baseline_comparison_qwen4.json",
+   "section": "baseline_comparison_qwen4",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "2d2d2206fa42d97e20387fedd6ef3082c1818a62591b0a3cce59960a444a771f",
+   "bytes": 12225
+  },
+  {
+   "file": "heads_qwen4.json",
+   "section": "heads_qwen4",
+   "atlas_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "0751f2a4c41c985390083c2ef25d8b2e590bedd8a66de81598ebdde2a6b324cd",
+   "bytes": 391095
+  },
+  {
+   "file": "replication_qwen3next.json",
+   "section": "replication_qwen3next",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "281828818f3fb455fbfd8af831edf069f5e79c6e07dae64e1f10c2154d257797",
+   "bytes": 137763
+  },
+  {
+   "file": "heads_qwen3next.json",
+   "section": "heads_qwen3next",
+   "atlas_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "97eff7dfb6c08ed7a7e42ad9865afd233d4dd9a4f691c866e2897fe329a19fa3",
+   "bytes": 761826
+  },
+  {
+   "file": "frozen_transfer.json",
+   "section": "frozen_transfer",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "ada8dc5dc072b4c881eb38f7ee424d53c923b8c94d2abea6853b738a01389413",
+   "bytes": 28178
+  },
+  {
+   "file": "signal_location_exploratory.json",
+   "section": "signal_location_exploratory",
+   "atlas_class": "exploratory_geometric_interpretation",
+   "evidence_class": "exploratory_interpretation",
+   "evidence_status": "exploratory",
+   "sha256": "81839e47f7b8a67f65461c48813d51be583549f0c3ced9f3068c30027966f594",
+   "bytes": 75142
+  },
+  {
+   "file": "precision_robustness.json",
+   "section": "precision_robustness",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "1d167c58d5e1f20f9371fcd95df41aad12870d3dde453ec6fe944ceb7dbb7441",
+   "bytes": 9012
+  },
+  {
+   "file": "resources.json",
+   "section": "resources",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "instrument_qualification",
+   "sha256": "c8449650577fbdd33c7fd40ea655187d85dc24d84da4500cb0e7af028609ff4a",
+   "bytes": 9892
+  },
+  {
+   "file": "ar_prime_proposal.json",
+   "section": "ar_prime_proposal",
+   "atlas_class": "proposed_experiment",
+   "evidence_class": "proposed_experiment",
+   "evidence_status": "proposed_experiment",
+   "sha256": "db3f370b7370020ef4c0691388e4a0833489f18ada24881331e800c5a8470755",
+   "bytes": 15058
+  }
+ ],
+ "atlas_class_to_mri_evidence_class": {
+  "static_checkpoint_parameter": "static_checkpoint_parameter",
+  "reconstructed_static_value": "reconstructed_computation",
+  "learned_weight_space_embedding": "descriptive_statistic",
+  "conventional_numerical_feature": "descriptive_statistic",
+  "instrument_qualification": "descriptive_statistic",
+  "functional_correspondence_test": "descriptive_statistic",
+  "exploratory_geometric_interpretation": "exploratory_interpretation",
+  "proposed_experiment": "proposed_experiment"
+ },
+ "protocol_sha256": "181348382cdade0aba787a50ba6c8ab70b561480e0d4de3edc844a56f9f061d5",
+ "provenance": {
+  "script": "temporal_coadaptation/scripts/mri_export.py",
+  "script_sha256": "6d6523505416a5bcc294f9e487b4e62676ac8f29c726899cf9aa388ab1bea3b6",
+  "repos": {
+   "project-cartography": "2e1eb5b058ed89aec674e998c5b90c71bbc5d087",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T11:39:31+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 0.05,
+   "cpu_user_seconds": 0.1,
+   "cpu_system_seconds": 0.0,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.035,
+   "threads": 2
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 2
+ }
+}
