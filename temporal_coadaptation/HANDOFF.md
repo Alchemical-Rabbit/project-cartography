@@ -4,8 +4,7 @@
 proposal and the MRI export are written.
 
 - Branch `temporal-coadaptation` (project-cartography), based on `weightspace-atlas` / `main` @ 2e1eb5b.
-- **Nothing is committed or pushed yet.** Commit only on request, after the privacy grep in "Before
-  committing".
+- Committed (2c27132) and pushed to `origin/temporal-coadaptation`. Not merged into `main`.
 - All work is under `temporal_coadaptation/`, plus two lines in the repo `.gitignore`.
 
 ## What exists
