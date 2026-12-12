@@ -1,0 +1,2998 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/stage_b_controls.py",
+  "script_sha256": "f2361c7772651172a0fa560e1eab6ddbb4cbe06ddf0b5ae9989568d7f9092386",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T06:54:56+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 450.33,
+   "cpu_user_seconds": 6037.2,
+   "cpu_system_seconds": 264.9,
+   "peak_rss_gib": 3.739,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "protocol_sha256": "f5355d992f9c52db848b5b04f771fefc496a42e32eca3d3febde86c224a5bc94"
+ },
+ "layers": [
+  28,
+  34
+ ],
+ "precisions": [
+  "bf16",
+  "q4",
+  "rq_Q8_0",
+  "rq_Q4_K"
+ ],
+ "stock_q4_types": {
+  "28": {
+   "gate": "Q4_K",
+   "up": "Q4_K",
+   "down": "Q5_K"
+  },
+  "34": {
+   "gate": "Q5_K",
+   "up": "Q5_K",
+   "down": "Q6_K"
+  }
+ },
+ "by_precision": {
+  "q4": {
+   "theta_ratio_to_D_between": {
+    "5": 0.08195162933533917,
+    "50": 0.1319412547446786,
+    "95": 0.2060533388373147
+   },
+   "conv_ratio_to_D_between": {
+    "5": 0.018847952589800872,
+    "50": 0.034047531926334154,
+    "95": 0.06376014331099676
+   },
+   "weight_rel_err": {
+    "5": 0.017699523828923702,
+    "50": 0.037272851914167404,
+    "95": 0.07714906707406044
+   },
+   "spearman_theta_disp_vs_weight_rel_err": 0.8732365708084645,
+   "spearman_rp_disp_vs_weight_rel_err": 0.8394465545306564,
+   "mean_pairwise_cos_of_displacement_vectors": -0.0004038485938596336,
+   "rows": [
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "gate",
+     "theta_disp": 0.05548123595534432,
+     "theta_ratio": 0.21748343270039425,
+     "conv_ratio": 0.049807773242921814,
+     "rp_disp": 0.0004519409662786775,
+     "weight_rel_err": 0.07713501155376434
+    },
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "up",
+     "theta_disp": 0.04493456193368487,
+     "theta_ratio": 0.19911471911359876,
+     "conv_ratio": 0.06229618718870938,
+     "rp_disp": 0.00044611509707642266,
+     "weight_rel_err": 0.0767059326171875
+    },
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "down",
+     "theta_disp": 0.03181665490526078,
+     "theta_ratio": 0.1387354971773048,
+     "conv_ratio": 0.0266738645215478,
+     "rp_disp": 0.00021526955505567677,
+     "weight_rel_err": 0.03675835207104683
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "gate",
+     "theta_disp": 0.048164701520622834,
+     "theta_ratio": 0.188803014953129,
+     "conv_ratio": 0.05508823484417485,
+     "rp_disp": 0.00037606038391451254,
+     "weight_rel_err": 0.07726089656352997
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "up",
+     "theta_disp": 0.04578413092851039,
+     "theta_ratio": 0.20287934225651397,
+     "conv_ratio": 0.07144319398334807,
+     "rp_disp": 0.00043921592704032234,
+     "weight_rel_err": 0.0772065818309784
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "down",
+     "theta_disp": 0.029502633939521104,
+     "theta_ratio": 0.12864528341609888,
+     "conv_ratio": 0.020213713971870308,
+     "rp_disp": 0.00019824691455754074,
+     "weight_rel_err": 0.036829203367233276
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "gate",
+     "theta_disp": 0.04638172190231985,
+     "theta_ratio": 0.18181383165275194,
+     "conv_ratio": 0.045795354628964426,
+     "rp_disp": 0.0003351231437192489,
+     "weight_rel_err": 0.07606199383735657
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "up",
+     "theta_disp": 0.043572578967957874,
+     "theta_ratio": 0.19307947933406192,
+     "conv_ratio": 0.05937445524952485,
+     "rp_disp": 0.0003517778158851744,
+     "weight_rel_err": 0.07586251199245453
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "down",
+     "theta_disp": 0.026698014793518285,
+     "theta_ratio": 0.11641583211858512,
+     "conv_ratio": 0.022148797474104788,
+     "rp_disp": 0.00019189980111464333,
+     "weight_rel_err": 0.036750610917806625
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "gate",
+     "theta_disp": 0.04410139754829115,
+     "theta_ratio": 0.17287508399068405,
+     "conv_ratio": 0.04652215173874718,
+     "rp_disp": 0.0003611908408121451,
+     "weight_rel_err": 0.07549923658370972
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "up",
+     "theta_disp": 0.03845567921335179,
+     "theta_ratio": 0.1704053947647171,
+     "conv_ratio": 0.06310971871796349,
+     "rp_disp": 0.00038537747886709464,
+     "weight_rel_err": 0.07514312863349915
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "down",
+     "theta_disp": 0.033947742547171554,
+     "theta_ratio": 0.14802803608214155,
+     "conv_ratio": 0.0183354445431483,
+     "rp_disp": 0.0001775363187336826,
+     "weight_rel_err": 0.036236029118299484
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "gate",
+     "theta_disp": 0.035631247458981004,
+     "theta_ratio": 0.1396725555107237,
+     "conv_ratio": 0.04917506148928104,
+     "rp_disp": 0.00037490042003354316,
+     "weight_rel_err": 0.07439626753330231
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "up",
+     "theta_disp": 0.038685094822381215,
+     "theta_ratio": 0.17142198472546014,
+     "conv_ratio": 0.0595254601923337,
+     "rp_disp": 0.0003627394909272212,
+     "weight_rel_err": 0.07444586604833603
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "down",
+     "theta_disp": 0.024913130208734206,
+     "theta_ratio": 0.10863290047440458,
+     "conv_ratio": 0.019797958199902956,
+     "rp_disp": 0.00018329832540517642,
+     "weight_rel_err": 0.03555597737431526
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "gate",
+     "theta_disp": 0.04146539437596996,
+     "theta_ratio": 0.16254209467179132,
+     "conv_ratio": 0.04576894706247289,
+     "rp_disp": 0.0003689733352745972,
+     "weight_rel_err": 0.0749785304069519
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "up",
+     "theta_disp": 0.040958382414288425,
+     "theta_ratio": 0.18149541152319,
+     "conv_ratio": 0.0641843968540691,
+     "rp_disp": 0.0004295074502508691,
+     "weight_rel_err": 0.07480785995721817
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "down",
+     "theta_disp": 0.030183337773008603,
+     "theta_ratio": 0.1316134705196957,
+     "conv_ratio": 0.02073005033426655,
+     "rp_disp": 0.00018044216641098992,
+     "weight_rel_err": 0.03569669649004936
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "gate",
+     "theta_disp": 0.04463458012557665,
+     "theta_ratio": 0.17496513074554415,
+     "conv_ratio": 0.05214366882011969,
+     "rp_disp": 0.0003566242449467509,
+     "weight_rel_err": 0.07634714245796204
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "up",
+     "theta_disp": 0.04442500511443902,
+     "theta_ratio": 0.19685676313115716,
+     "conv_ratio": 0.060811830122819516,
+     "rp_disp": 0.0003939637424921446,
+     "weight_rel_err": 0.07617728412151337
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "down",
+     "theta_disp": 0.026250766684698088,
+     "theta_ratio": 0.11446562117015134,
+     "conv_ratio": 0.022776050318786056,
+     "rp_disp": 0.00022839903941482005,
+     "weight_rel_err": 0.03708212822675705
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "gate",
+     "theta_disp": 0.0524943370000438,
+     "theta_ratio": 0.20577495096341872,
+     "conv_ratio": 0.04382008692524218,
+     "rp_disp": 0.0003653100743753311,
+     "weight_rel_err": 0.07685521245002747
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "up",
+     "theta_disp": 0.04290094872039435,
+     "theta_ratio": 0.19010334109354293,
+     "conv_ratio": 0.061674109938568,
+     "rp_disp": 0.0004057658154272625,
+     "weight_rel_err": 0.0765192061662674
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "down",
+     "theta_disp": 0.030333681380547498,
+     "theta_ratio": 0.1322690389696615,
+     "conv_ratio": 0.020575851267555838,
+     "rp_disp": 0.00019734794038395707,
+     "weight_rel_err": 0.03640775755047798
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "gate",
+     "theta_disp": 0.052778410193609904,
+     "theta_ratio": 0.20688850245900267,
+     "conv_ratio": 0.07075298526968084,
+     "rp_disp": 0.00037309112379067756,
+     "weight_rel_err": 0.07863298058509827
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "up",
+     "theta_disp": 0.0514683041070559,
+     "theta_ratio": 0.2280671375110771,
+     "conv_ratio": 0.06716622017953969,
+     "rp_disp": 0.00037636845640843744,
+     "weight_rel_err": 0.07719123363494873
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "down",
+     "theta_disp": 0.03227615799017959,
+     "theta_ratio": 0.14073914555362027,
+     "conv_ratio": 0.027739300867125352,
+     "rp_disp": 0.00024402767089518816,
+     "weight_rel_err": 0.03741198778152466
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "gate",
+     "theta_disp": 0.03837154440416174,
+     "theta_ratio": 0.15041437075680064,
+     "conv_ratio": 0.05566589976757593,
+     "rp_disp": 0.0003974159814004282,
+     "weight_rel_err": 0.07514902204275131
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "up",
+     "theta_disp": 0.03928538886932255,
+     "theta_ratio": 0.174082016901109,
+     "conv_ratio": 0.06714767458432921,
+     "rp_disp": 0.0003430855274650851,
+     "weight_rel_err": 0.07511737197637558
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "down",
+     "theta_disp": 0.026552247911499648,
+     "theta_ratio": 0.1157802203325863,
+     "conv_ratio": 0.02713336597274733,
+     "rp_disp": 0.00020790407963360786,
+     "weight_rel_err": 0.035902053117752075
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "gate",
+     "theta_disp": 0.04364686183006717,
+     "theta_ratio": 0.17109332865336865,
+     "conv_ratio": 0.04635389280389087,
+     "rp_disp": 0.0003956748268606264,
+     "weight_rel_err": 0.07511312514543533
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "up",
+     "theta_disp": 0.04129196395623538,
+     "theta_ratio": 0.18297358316141077,
+     "conv_ratio": 0.05839440146587625,
+     "rp_disp": 0.00037144673633287797,
+     "weight_rel_err": 0.07477628439664841
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "down",
+     "theta_disp": 0.02702095098668163,
+     "theta_ratio": 0.11782398496961458,
+     "conv_ratio": 0.01754090215432327,
+     "rp_disp": 0.0002175772708692427,
+     "weight_rel_err": 0.03624848648905754
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "gate",
+     "theta_disp": 0.048549101048688835,
+     "theta_ratio": 0.1903098402329316,
+     "conv_ratio": 0.045417604164102364,
+     "rp_disp": 0.00045209711146647233,
+     "weight_rel_err": 0.07592681050300598
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "up",
+     "theta_disp": 0.04282574659792121,
+     "theta_ratio": 0.1897701042965517,
+     "conv_ratio": 0.06332649945517907,
+     "rp_disp": 0.00038125931042055683,
+     "weight_rel_err": 0.07579892128705978
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "down",
+     "theta_disp": 0.02820508749310909,
+     "theta_ratio": 0.12298737400074262,
+     "conv_ratio": 0.027113990243388415,
+     "rp_disp": 0.00020631405309847609,
+     "weight_rel_err": 0.037320081144571304
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "gate",
+     "theta_disp": 0.03840500568929841,
+     "theta_ratio": 0.15054553717782174,
+     "conv_ratio": 0.05081378436788326,
+     "rp_disp": 0.0004069145889828419,
+     "weight_rel_err": 0.07456737756729126
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "up",
+     "theta_disp": 0.04077874631815172,
+     "theta_ratio": 0.18069940530246148,
+     "conv_ratio": 0.06361872546330598,
+     "rp_disp": 0.00038060032858133644,
+     "weight_rel_err": 0.07426109910011292
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "down",
+     "theta_disp": 0.02742586322677802,
+     "theta_ratio": 0.1195895917284087,
+     "conv_ratio": 0.018849491994348423,
+     "rp_disp": 0.00020650093937131978,
+     "weight_rel_err": 0.0355648472905159
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "gate",
+     "theta_disp": 0.04722987909444331,
+     "theta_ratio": 0.1851385617968498,
+     "conv_ratio": 0.045613628087628186,
+     "rp_disp": 0.00034712797069992135,
+     "weight_rel_err": 0.07542824745178223
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "up",
+     "theta_disp": 0.04739722578090261,
+     "theta_ratio": 0.21002731287458046,
+     "conv_ratio": 0.061488924496422404,
+     "rp_disp": 0.0004732187170585124,
+     "weight_rel_err": 0.07512492686510086
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "down",
+     "theta_disp": 0.029032382902115995,
+     "theta_ratio": 0.12659476893974037,
+     "conv_ratio": 0.02714123555119235,
+     "rp_disp": 0.00018400657113436944,
+     "weight_rel_err": 0.03651921823620796
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "gate",
+     "theta_disp": 0.03662826025182038,
+     "theta_ratio": 0.14358079152780592,
+     "conv_ratio": 0.047078558384064106,
+     "rp_disp": 0.00036901074145880507,
+     "weight_rel_err": 0.07427188754081726
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "up",
+     "theta_disp": 0.029980770377747587,
+     "theta_ratio": 0.13285124892025343,
+     "conv_ratio": 0.05706747695164789,
+     "rp_disp": 0.0003483001637347452,
+     "weight_rel_err": 0.07419773191213608
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "down",
+     "theta_disp": 0.021868691290048262,
+     "theta_ratio": 0.09535772279568536,
+     "conv_ratio": 0.018577983407468263,
+     "rp_disp": 0.0002302155173485514,
+     "weight_rel_err": 0.035481005907058716
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "gate",
+     "theta_disp": 0.04580230288986762,
+     "theta_ratio": 0.17954254058235458,
+     "conv_ratio": 0.04956612638887537,
+     "rp_disp": 0.0003370213193265214,
+     "weight_rel_err": 0.07739283889532089
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "up",
+     "theta_disp": 0.04716036115540609,
+     "theta_ratio": 0.20897771471797014,
+     "conv_ratio": 0.0573312418993429,
+     "rp_disp": 0.00035781461393322763,
+     "weight_rel_err": 0.07677627354860306
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "down",
+     "theta_disp": 0.03172949635652653,
+     "theta_ratio": 0.13835544513764492,
+     "conv_ratio": 0.021576916696873463,
+     "rp_disp": 0.00020445717939195548,
+     "weight_rel_err": 0.03673255816102028
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "gate",
+     "theta_disp": 0.023940313269001427,
+     "theta_ratio": 0.11059621664886006,
+     "conv_ratio": 0.02206433899650032,
+     "rp_disp": 0.0002170031062277042,
+     "weight_rel_err": 0.03707190975546837
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "up",
+     "theta_disp": 0.02684227829456452,
+     "theta_ratio": 0.12713095376741565,
+     "conv_ratio": 0.020764135851381083,
+     "rp_disp": 0.00019341397730388707,
+     "weight_rel_err": 0.036967746913433075
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "down",
+     "theta_disp": 0.01774002885605383,
+     "theta_ratio": 0.08508214732389624,
+     "conv_ratio": 0.03978258309967987,
+     "rp_disp": 8.883155733849188e-05,
+     "weight_rel_err": 0.017921824008226395
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "gate",
+     "theta_disp": 0.02588968311085756,
+     "theta_ratio": 0.11960165141223178,
+     "conv_ratio": 0.020904437956890787,
+     "rp_disp": 0.00021127405804810233,
+     "weight_rel_err": 0.03715604916214943
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "up",
+     "theta_disp": 0.03330743714336827,
+     "theta_ratio": 0.1577513728572775,
+     "conv_ratio": 0.03169283692199352,
+     "rp_disp": 0.0002534711780942446,
+     "weight_rel_err": 0.03701877221465111
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "down",
+     "theta_disp": 0.017102057240934204,
+     "theta_ratio": 0.08202240061285586,
+     "conv_ratio": 0.04310379255344172,
+     "rp_disp": 8.952562929448805e-05,
+     "weight_rel_err": 0.017966676503419876
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "gate",
+     "theta_disp": 0.03354231344041004,
+     "theta_ratio": 0.15495423649960835,
+     "conv_ratio": 0.02069920682449575,
+     "rp_disp": 0.00021079415006594964,
+     "weight_rel_err": 0.037378475069999695
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "up",
+     "theta_disp": 0.02499453201421514,
+     "theta_ratio": 0.11837961960854959,
+     "conv_ratio": 0.026613084276191825,
+     "rp_disp": 0.00021662029932050254,
+     "weight_rel_err": 0.03741026669740677
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "down",
+     "theta_disp": 0.016368418782403645,
+     "theta_ratio": 0.07850383049565605,
+     "conv_ratio": 0.03833717849070172,
+     "rp_disp": 8.728986322567324e-05,
+     "weight_rel_err": 0.017672838643193245
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "gate",
+     "theta_disp": 0.025108839841703368,
+     "theta_ratio": 0.11599441743856444,
+     "conv_ratio": 0.020493974284672575,
+     "rp_disp": 0.00022221686690580757,
+     "weight_rel_err": 0.037263620644807816
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "up",
+     "theta_disp": 0.024074952691094977,
+     "theta_ratio": 0.11402428899428001,
+     "conv_ratio": 0.022333024051807683,
+     "rp_disp": 0.00019903292546980322,
+     "weight_rel_err": 0.037161316722631454
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "down",
+     "theta_disp": 0.02155391477266163,
+     "theta_ratio": 0.10337375248792186,
+     "conv_ratio": 0.03469685154644855,
+     "rp_disp": 9.760344553419035e-05,
+     "weight_rel_err": 0.017398212105035782
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "gate",
+     "theta_disp": 0.026228765915288662,
+     "theta_ratio": 0.12116810022513529,
+     "conv_ratio": 0.02042793258343616,
+     "rp_disp": 0.00019758427730055174,
+     "weight_rel_err": 0.037721529603004456
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "up",
+     "theta_disp": 0.03233863839600097,
+     "theta_ratio": 0.15316292818764515,
+     "conv_ratio": 0.025203223979935668,
+     "rp_disp": 0.00019785512315525946,
+     "weight_rel_err": 0.03785537928342819
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "down",
+     "theta_disp": 0.01795188821212664,
+     "theta_ratio": 0.08609823636701981,
+     "conv_ratio": 0.04138793527457246,
+     "rp_disp": 9.680820115162425e-05,
+     "weight_rel_err": 0.018590228632092476
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "gate",
+     "theta_disp": 0.030769606224394404,
+     "theta_ratio": 0.14214525925187188,
+     "conv_ratio": 0.02517666689281646,
+     "rp_disp": 0.00019867191447222433,
+     "weight_rel_err": 0.03856699541211128
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "up",
+     "theta_disp": 0.029797660914126493,
+     "theta_ratio": 0.1411282980706613,
+     "conv_ratio": 0.025708077886412203,
+     "rp_disp": 0.00021565137228690681,
+     "weight_rel_err": 0.038363438099622726
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "down",
+     "theta_disp": 0.018237997098303805,
+     "theta_ratio": 0.0874704302119072,
+     "conv_ratio": 0.04144103664716652,
+     "rp_disp": 8.318628591364901e-05,
+     "weight_rel_err": 0.018617434427142143
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "gate",
+     "theta_disp": 0.026204812882462694,
+     "theta_ratio": 0.12105744524839995,
+     "conv_ratio": 0.020365420055010044,
+     "rp_disp": 0.00020798194009690672,
+     "weight_rel_err": 0.0371151901781559
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "up",
+     "theta_disp": 0.027141608352429975,
+     "theta_ratio": 0.1285486469799697,
+     "conv_ratio": 0.023491765904445423,
+     "rp_disp": 0.00021391326032807332,
+     "weight_rel_err": 0.03705044090747833
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "down",
+     "theta_disp": 0.017043032660816523,
+     "theta_ratio": 0.0817393155027891,
+     "conv_ratio": 0.036998250680115204,
+     "rp_disp": 8.7949192462051e-05,
+     "weight_rel_err": 0.017450982704758644
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "gate",
+     "theta_disp": 0.031099692346006107,
+     "theta_ratio": 0.14367014640804035,
+     "conv_ratio": 0.017545769356289705,
+     "rp_disp": 0.00020755346166406513,
+     "weight_rel_err": 0.03747699037194252
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "up",
+     "theta_disp": 0.024944954792890536,
+     "theta_ratio": 0.11814481094726649,
+     "conv_ratio": 0.024583995816866287,
+     "rp_disp": 0.00021373406300151293,
+     "weight_rel_err": 0.03728208318352699
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "down",
+     "theta_disp": 0.016822395375334996,
+     "theta_ratio": 0.08068112703078568,
+     "conv_ratio": 0.037963934227429316,
+     "rp_disp": 9.391016638647727e-05,
+     "weight_rel_err": 0.0180552676320076
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "gate",
+     "theta_disp": 0.025209315724728888,
+     "theta_ratio": 0.11645858231402847,
+     "conv_ratio": 0.029231539064460545,
+     "rp_disp": 0.00018828305682881834,
+     "weight_rel_err": 0.037158217281103134
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "up",
+     "theta_disp": 0.027019018462952044,
+     "theta_ratio": 0.12796803420930455,
+     "conv_ratio": 0.022135960507865787,
+     "rp_disp": 0.00020490394029345664,
+     "weight_rel_err": 0.03707871586084366
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "down",
+     "theta_disp": 0.022407624288116622,
+     "theta_ratio": 0.10746818995220855,
+     "conv_ratio": 0.03466386919166012,
+     "rp_disp": 7.800115927872771e-05,
+     "weight_rel_err": 0.01739385724067688
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "gate",
+     "theta_disp": 0.03377521761054539,
+     "theta_ratio": 0.15603017563913768,
+     "conv_ratio": 0.018843334376158226,
+     "rp_disp": 0.00019119683816064907,
+     "weight_rel_err": 0.037117209285497665
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "up",
+     "theta_disp": 0.02610672824054302,
+     "theta_ratio": 0.12364722638461881,
+     "conv_ratio": 0.025119745684321237,
+     "rp_disp": 0.0002069418972843132,
+     "weight_rel_err": 0.03718262165784836
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "down",
+     "theta_disp": 0.018359174209467373,
+     "theta_ratio": 0.08805160225553578,
+     "conv_ratio": 0.04002175337701049,
+     "rp_disp": 8.461486642869835e-05,
+     "weight_rel_err": 0.018074268475174904
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "gate",
+     "theta_disp": 0.026557620331462597,
+     "theta_ratio": 0.12268729731535047,
+     "conv_ratio": 0.028257057911104697,
+     "rp_disp": 0.00021815309569116765,
+     "weight_rel_err": 0.037182193249464035
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "up",
+     "theta_disp": 0.025459301257142936,
+     "theta_ratio": 0.12058086931197493,
+     "conv_ratio": 0.023868580660933895,
+     "rp_disp": 0.00020020657168795845,
+     "weight_rel_err": 0.03721889108419418
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "down",
+     "theta_disp": 0.018794857017883363,
+     "theta_ratio": 0.09014116080095429,
+     "conv_ratio": 0.03491902241841241,
+     "rp_disp": 0.0001017282243329469,
+     "weight_rel_err": 0.017764393240213394
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "gate",
+     "theta_disp": 0.024955682209346138,
+     "theta_ratio": 0.1152868805530075,
+     "conv_ratio": 0.021416620970160234,
+     "rp_disp": 0.00020304841548902323,
+     "weight_rel_err": 0.03718428686261177
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "up",
+     "theta_disp": 0.027445799678559885,
+     "theta_ratio": 0.12998936423184698,
+     "conv_ratio": 0.03323316108313182,
+     "rp_disp": 0.0002099964126307591,
+     "weight_rel_err": 0.03706386685371399
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "down",
+     "theta_disp": 0.015355460239935864,
+     "theta_ratio": 0.07364562599990451,
+     "conv_ratio": 0.036647756166816335,
+     "rp_disp": 9.626276373743965e-05,
+     "weight_rel_err": 0.017708418890833855
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "gate",
+     "theta_disp": 0.026954980866137186,
+     "theta_ratio": 0.12452296969301652,
+     "conv_ratio": 0.02487344845760077,
+     "rp_disp": 0.00022562626173065314,
+     "weight_rel_err": 0.03694174438714981
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "up",
+     "theta_disp": 0.02556743399966662,
+     "theta_ratio": 0.12109300984414824,
+     "conv_ratio": 0.03343119466100818,
+     "rp_disp": 0.00023035299622296487,
+     "weight_rel_err": 0.03690763935446739
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "down",
+     "theta_disp": 0.01820884344450843,
+     "theta_ratio": 0.08733060769598149,
+     "conv_ratio": 0.03698818373653014,
+     "rp_disp": 8.133147895757691e-05,
+     "weight_rel_err": 0.01782863959670067
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "gate",
+     "theta_disp": 0.024935929801219003,
+     "theta_ratio": 0.11519563105330301,
+     "conv_ratio": 0.01984919338049665,
+     "rp_disp": 0.00019777538137846055,
+     "weight_rel_err": 0.03758266940712929
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "up",
+     "theta_disp": 0.025395474079079734,
+     "theta_ratio": 0.12027856971078568,
+     "conv_ratio": 0.022408186625567775,
+     "rp_disp": 0.00019475469418798558,
+     "weight_rel_err": 0.037501148879528046
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "down",
+     "theta_disp": 0.01808533498716623,
+     "theta_ratio": 0.08673825438874602,
+     "conv_ratio": 0.036003824476776906,
+     "rp_disp": 8.735362741262733e-05,
+     "weight_rel_err": 0.017664911225438118
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "gate",
+     "theta_disp": 0.03615827321753435,
+     "theta_ratio": 0.16703909315978235,
+     "conv_ratio": 0.02490516739055289,
+     "rp_disp": 0.00020529889358269907,
+     "weight_rel_err": 0.037550996989011765
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "up",
+     "theta_disp": 0.0322513138574474,
+     "theta_ratio": 0.15274933990159184,
+     "conv_ratio": 0.024649449335032464,
+     "rp_disp": 0.0002261041114189956,
+     "weight_rel_err": 0.037529513239860535
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "down",
+     "theta_disp": 0.016719539121964996,
+     "theta_ratio": 0.08018782282178921,
+     "conv_ratio": 0.038303279758300265,
+     "rp_disp": 8.188365002182571e-05,
+     "weight_rel_err": 0.017946986481547356
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "gate",
+     "theta_disp": 0.03375033988081179,
+     "theta_ratio": 0.1559152488728739,
+     "conv_ratio": 0.029150387285786557,
+     "rp_disp": 0.000199709379435387,
+     "weight_rel_err": 0.03888831287622452
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "up",
+     "theta_disp": 0.030087838135337348,
+     "theta_ratio": 0.14250264142889943,
+     "conv_ratio": 0.031055846740610092,
+     "rp_disp": 0.00018485533670810822,
+     "weight_rel_err": 0.038546156138181686
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "down",
+     "theta_disp": 0.01748003206050634,
+     "theta_ratio": 0.08383518849186684,
+     "conv_ratio": 0.040146168029614036,
+     "rp_disp": 9.105683338580121e-05,
+     "weight_rel_err": 0.01858072355389595
+    }
+   ]
+  },
+  "rq_Q8_0": {
+   "theta_ratio_to_D_between": {
+    "5": 0.02658465035859603,
+    "50": 0.03845025165502643,
+    "95": 0.04914678014548177
+   },
+   "conv_ratio_to_D_between": {
+    "5": 0.008998569640065306,
+    "50": 0.012034694887703788,
+    "95": 0.017918294150424476
+   },
+   "weight_rel_err": {
+    "5": 0.005366894183680415,
+    "50": 0.0054557970724999905,
+    "95": 0.005690509802661836
+   },
+   "spearman_theta_disp_vs_weight_rel_err": 0.29628323385784044,
+   "spearman_rp_disp_vs_weight_rel_err": 0.029354313619099293,
+   "mean_pairwise_cos_of_displacement_vectors": -6.031234073204354e-05,
+   "rows": [
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "gate",
+     "theta_disp": 0.010088784866422094,
+     "theta_ratio": 0.0395474889256484,
+     "conv_ratio": 0.008243770232878362,
+     "rp_disp": 2.522819201667103e-05,
+     "weight_rel_err": 0.0056720613501966
+    },
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "up",
+     "theta_disp": 0.008446566469753383,
+     "theta_ratio": 0.03742855471877896,
+     "conv_ratio": 0.015456351578975439,
+     "rp_disp": 2.602140698260177e-05,
+     "weight_rel_err": 0.005610825028270483
+    },
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "down",
+     "theta_disp": 0.009609055350464421,
+     "theta_ratio": 0.04189997582776986,
+     "conv_ratio": 0.013792505211554488,
+     "rp_disp": 2.890199225104404e-05,
+     "weight_rel_err": 0.00557246059179306
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "gate",
+     "theta_disp": 0.008163163016056744,
+     "theta_ratio": 0.03199915582006623,
+     "conv_ratio": 0.011457037104000494,
+     "rp_disp": 2.4958901700715035e-05,
+     "weight_rel_err": 0.005727281328290701
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "up",
+     "theta_disp": 0.01064294705837759,
+     "theta_ratio": 0.04716119002555887,
+     "conv_ratio": 0.010595850173907174,
+     "rp_disp": 2.8989239674587597e-05,
+     "weight_rel_err": 0.005721601657569408
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "down",
+     "theta_disp": 0.011069955358448335,
+     "theta_ratio": 0.04827018317789781,
+     "conv_ratio": 0.009078282762215955,
+     "rp_disp": 2.5916768701548155e-05,
+     "weight_rel_err": 0.005623816512525082
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "gate",
+     "theta_disp": 0.007716532802079384,
+     "theta_ratio": 0.030248389630183774,
+     "conv_ratio": 0.010814219853126361,
+     "rp_disp": 2.748629065139005e-05,
+     "weight_rel_err": 0.005553527269512415
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "up",
+     "theta_disp": 0.008720166731054564,
+     "theta_ratio": 0.038640936387455097,
+     "conv_ratio": 0.01094363443628051,
+     "rp_disp": 2.469136603506549e-05,
+     "weight_rel_err": 0.005530921276658773
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "down",
+     "theta_disp": 0.011235497982614178,
+     "theta_ratio": 0.04899202644948217,
+     "conv_ratio": 0.009459937675940255,
+     "rp_disp": 2.5282741093801526e-05,
+     "weight_rel_err": 0.005546680185943842
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "gate",
+     "theta_disp": 0.008656926666948552,
+     "theta_ratio": 0.0339346825236361,
+     "conv_ratio": 0.012094043760934807,
+     "rp_disp": 2.6954076139733068e-05,
+     "weight_rel_err": 0.0054624732583761215
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "up",
+     "theta_disp": 0.007576372001085386,
+     "theta_ratio": 0.03357253566024785,
+     "conv_ratio": 0.01510964705597431,
+     "rp_disp": 2.630557452031726e-05,
+     "weight_rel_err": 0.005434729624539614
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "down",
+     "theta_disp": 0.010212086951730105,
+     "theta_ratio": 0.04452947566879141,
+     "conv_ratio": 0.01420131233006079,
+     "rp_disp": 2.6979064662093842e-05,
+     "weight_rel_err": 0.0054514179937541485
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "gate",
+     "theta_disp": 0.009858834457995125,
+     "theta_ratio": 0.038646095809319714,
+     "conv_ratio": 0.012117004470055252,
+     "rp_disp": 2.7252258930176107e-05,
+     "weight_rel_err": 0.005387758370488882
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "up",
+     "theta_disp": 0.008650720409284607,
+     "theta_ratio": 0.038333204782702725,
+     "conv_ratio": 0.010671086473454383,
+     "rp_disp": 2.286451724203712e-05,
+     "weight_rel_err": 0.005394561216235161
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "down",
+     "theta_disp": 0.006106277059816122,
+     "theta_ratio": 0.02662622410553555,
+     "conv_ratio": 0.009563669703400593,
+     "rp_disp": 2.264903476208601e-05,
+     "weight_rel_err": 0.005362451542168856
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "gate",
+     "theta_disp": 0.0075419734794780905,
+     "theta_ratio": 0.029564126562941707,
+     "conv_ratio": 0.012088967383890387,
+     "rp_disp": 2.7341296669236084e-05,
+     "weight_rel_err": 0.005464897025376558
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "up",
+     "theta_disp": 0.007052632088162836,
+     "theta_ratio": 0.03125173133586034,
+     "conv_ratio": 0.013053063111605466,
+     "rp_disp": 2.7070244850363377e-05,
+     "weight_rel_err": 0.005440999288111925
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "down",
+     "theta_disp": 0.006889170930733058,
+     "theta_ratio": 0.03004000757026951,
+     "conv_ratio": 0.011995516184061883,
+     "rp_disp": 2.615313469608388e-05,
+     "weight_rel_err": 0.00538225844502449
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "gate",
+     "theta_disp": 0.00917676563644113,
+     "theta_ratio": 0.03597242306041286,
+     "conv_ratio": 0.012113479746150695,
+     "rp_disp": 2.4727066239133545e-05,
+     "weight_rel_err": 0.005594403017312288
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "up",
+     "theta_disp": 0.006537491216173605,
+     "theta_ratio": 0.02896903121337005,
+     "conv_ratio": 0.010461556173878917,
+     "rp_disp": 2.8281562297600848e-05,
+     "weight_rel_err": 0.005575668532401323
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "down",
+     "theta_disp": 0.008476204858321667,
+     "theta_ratio": 0.03696021780723099,
+     "conv_ratio": 0.010135802078147254,
+     "rp_disp": 2.4798713772977788e-05,
+     "weight_rel_err": 0.005588453263044357
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "gate",
+     "theta_disp": 0.009947281831165162,
+     "theta_ratio": 0.03899280471007014,
+     "conv_ratio": 0.0076902043076655935,
+     "rp_disp": 2.528023677553085e-05,
+     "weight_rel_err": 0.005639258306473494
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "up",
+     "theta_disp": 0.01085380023794463,
+     "theta_ratio": 0.048095525864543145,
+     "conv_ratio": 0.01083509492666624,
+     "rp_disp": 2.3020608287634662e-05,
+     "weight_rel_err": 0.005603045225143433
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "down",
+     "theta_disp": 0.005533035522542817,
+     "theta_ratio": 0.024126622877401895,
+     "conv_ratio": 0.009558741584750539,
+     "rp_disp": 2.751029150773165e-05,
+     "weight_rel_err": 0.005487204995006323
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "gate",
+     "theta_disp": 0.00629327244471689,
+     "theta_ratio": 0.024669286302443857,
+     "conv_ratio": 0.010537010716666968,
+     "rp_disp": 2.1631627341301554e-05,
+     "weight_rel_err": 0.005858936347067356
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "up",
+     "theta_disp": 0.008135003107424741,
+     "theta_ratio": 0.036047950375340365,
+     "conv_ratio": 0.012673337244677079,
+     "rp_disp": 2.7830277271892166e-05,
+     "weight_rel_err": 0.0056815678253769875
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "down",
+     "theta_disp": 0.010166843391583587,
+     "theta_ratio": 0.04433219258451719,
+     "conv_ratio": 0.014074510718455122,
+     "rp_disp": 2.532933255764351e-05,
+     "weight_rel_err": 0.005623288452625275
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "gate",
+     "theta_disp": 0.007096055977934762,
+     "theta_ratio": 0.027816154167105332,
+     "conv_ratio": 0.012685297763240374,
+     "rp_disp": 2.6504764464275586e-05,
+     "weight_rel_err": 0.005432032514363527
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "up",
+     "theta_disp": 0.010985430320304943,
+     "theta_ratio": 0.04867880710170651,
+     "conv_ratio": 0.009845558621098536,
+     "rp_disp": 2.194789543810461e-05,
+     "weight_rel_err": 0.005421014968305826
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "down",
+     "theta_disp": 0.009289339755830342,
+     "theta_ratio": 0.04050586629271743,
+     "conv_ratio": 0.009355129054550068,
+     "rp_disp": 2.8432036033810638e-05,
+     "weight_rel_err": 0.005360713228583336
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "gate",
+     "theta_disp": 0.009078320510287702,
+     "theta_ratio": 0.03558652351077587,
+     "conv_ratio": 0.007883788336028676,
+     "rp_disp": 2.8332030657272117e-05,
+     "weight_rel_err": 0.005487354937940836
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "up",
+     "theta_disp": 0.009007292727357513,
+     "theta_ratio": 0.03991325350024787,
+     "conv_ratio": 0.011757248152247565,
+     "rp_disp": 2.9039978476421616e-05,
+     "weight_rel_err": 0.00546323973685503
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "down",
+     "theta_disp": 0.007739483714009452,
+     "theta_ratio": 0.033747769027133494,
+     "conv_ratio": 0.008643910575657034,
+     "rp_disp": 2.442234602813904e-05,
+     "weight_rel_err": 0.005474851932376623
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "gate",
+     "theta_disp": 0.007580297068741419,
+     "theta_ratio": 0.02971435295215007,
+     "conv_ratio": 0.012787276853297001,
+     "rp_disp": 2.4454950170169904e-05,
+     "weight_rel_err": 0.005577083211392164
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "up",
+     "theta_disp": 0.010966591954088965,
+     "theta_ratio": 0.04859533024477867,
+     "conv_ratio": 0.01284889753158822,
+     "rp_disp": 2.801645500155098e-05,
+     "weight_rel_err": 0.005564783234149218
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "down",
+     "theta_disp": 0.008973018610919967,
+     "theta_ratio": 0.03912655814616621,
+     "conv_ratio": 0.01032896634545593,
+     "rp_disp": 2.6234030478719063e-05,
+     "weight_rel_err": 0.0056105428375303745
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "gate",
+     "theta_disp": 0.008972654062509772,
+     "theta_ratio": 0.03517231677243828,
+     "conv_ratio": 0.012341020285660418,
+     "rp_disp": 3.0267158488393487e-05,
+     "weight_rel_err": 0.005430788733065128
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "up",
+     "theta_disp": 0.008929076756641993,
+     "theta_ratio": 0.039566661692761185,
+     "conv_ratio": 0.01693719036790962,
+     "rp_disp": 2.7266036046890356e-05,
+     "weight_rel_err": 0.005401822738349438
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "down",
+     "theta_disp": 0.009623710256380598,
+     "theta_ratio": 0.041963878072189376,
+     "conv_ratio": 0.011492069507578273,
+     "rp_disp": 2.5058731323197746e-05,
+     "weight_rel_err": 0.005382891744375229
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "gate",
+     "theta_disp": 0.009838732832141091,
+     "theta_ratio": 0.038567298527350136,
+     "conv_ratio": 0.010645144546854793,
+     "rp_disp": 2.60805491089538e-05,
+     "weight_rel_err": 0.00553554855287075
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "up",
+     "theta_disp": 0.009352051529143972,
+     "theta_ratio": 0.041440953983474145,
+     "conv_ratio": 0.011727710738574756,
+     "rp_disp": 2.5785840380995815e-05,
+     "weight_rel_err": 0.005506119690835476
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "down",
+     "theta_disp": 0.008981106489009023,
+     "theta_ratio": 0.03916182507762509,
+     "conv_ratio": 0.009869517148921743,
+     "rp_disp": 2.5957495931237936e-05,
+     "weight_rel_err": 0.005555974785238504
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "gate",
+     "theta_disp": 0.010795129977010631,
+     "theta_ratio": 0.04231632340953731,
+     "conv_ratio": 0.012812851572665101,
+     "rp_disp": 2.6326676261739324e-05,
+     "weight_rel_err": 0.005411174613982439
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "up",
+     "theta_disp": 0.007620386550711182,
+     "theta_ratio": 0.03376757360673069,
+     "conv_ratio": 0.009921446360491054,
+     "rp_disp": 2.6116111210760777e-05,
+     "weight_rel_err": 0.005398969631642103
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "down",
+     "theta_disp": 0.006821082032953718,
+     "theta_ratio": 0.02974310812833259,
+     "conv_ratio": 0.00921345496609265,
+     "rp_disp": 2.2015195424393947e-05,
+     "weight_rel_err": 0.005357798654586077
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "gate",
+     "theta_disp": 0.00804408883858495,
+     "theta_ratio": 0.031532391509275004,
+     "conv_ratio": 0.0108876009049221,
+     "rp_disp": 2.5903415066403854e-05,
+     "weight_rel_err": 0.005682040937244892
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "up",
+     "theta_disp": 0.005729360930215147,
+     "theta_ratio": 0.025388031911912853,
+     "conv_ratio": 0.01220068557328882,
+     "rp_disp": 2.3145736134342217e-05,
+     "weight_rel_err": 0.005618142895400524
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "down",
+     "theta_disp": 0.00906272199391738,
+     "theta_ratio": 0.0395177068535237,
+     "conv_ratio": 0.011933189453193901,
+     "rp_disp": 2.3822409787622973e-05,
+     "weight_rel_err": 0.005569923669099808
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "gate",
+     "theta_disp": 0.0074574355322816486,
+     "theta_ratio": 0.034450850601067756,
+     "conv_ratio": 0.013194121251474402,
+     "rp_disp": 2.5526159387654533e-05,
+     "weight_rel_err": 0.005424299277365208
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "up",
+     "theta_disp": 0.007085101112740698,
+     "theta_ratio": 0.03355660246558501,
+     "conv_ratio": 0.012566014648726793,
+     "rp_disp": 2.6919249545097125e-05,
+     "weight_rel_err": 0.005402705166488886
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "down",
+     "theta_disp": 0.00738857317057291,
+     "theta_ratio": 0.035436000477392,
+     "conv_ratio": 0.0146817095574645,
+     "rp_disp": 2.1981229748474743e-05,
+     "weight_rel_err": 0.005406983196735382
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "gate",
+     "theta_disp": 0.007886421791998428,
+     "theta_ratio": 0.03643262321974327,
+     "conv_ratio": 0.011496815738915624,
+     "rp_disp": 2.4831734081844123e-05,
+     "weight_rel_err": 0.005433101672679186
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "up",
+     "theta_disp": 0.007967397321255041,
+     "theta_ratio": 0.03773535202115148,
+     "conv_ratio": 0.019373121126435234,
+     "rp_disp": 2.67498867260266e-05,
+     "weight_rel_err": 0.005410927813500166
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "down",
+     "theta_disp": 0.0064820956475771145,
+     "theta_ratio": 0.031088484766840625,
+     "conv_ratio": 0.012034650495014263,
+     "rp_disp": 2.792644772578479e-05,
+     "weight_rel_err": 0.005436606705188751
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "gate",
+     "theta_disp": 0.009619954766604771,
+     "theta_ratio": 0.04444096405777871,
+     "conv_ratio": 0.011009938823727307,
+     "rp_disp": 2.2535524767328174e-05,
+     "weight_rel_err": 0.005477888975292444
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "up",
+     "theta_disp": 0.008742163639816898,
+     "theta_ratio": 0.041404816287364074,
+     "conv_ratio": 0.012519391345305402,
+     "rp_disp": 2.3462500730434537e-05,
+     "weight_rel_err": 0.005480194464325905
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "down",
+     "theta_disp": 0.007413291631463501,
+     "theta_ratio": 0.035554551565903654,
+     "conv_ratio": 0.010516528115662631,
+     "rp_disp": 2.4187692969032228e-05,
+     "weight_rel_err": 0.005419957917183638
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "gate",
+     "theta_disp": 0.008143283350190272,
+     "theta_ratio": 0.03761923745571203,
+     "conv_ratio": 0.010980119159516024,
+     "rp_disp": 2.577151994404517e-05,
+     "weight_rel_err": 0.005409195087850094
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "up",
+     "theta_disp": 0.00846466649048646,
+     "theta_ratio": 0.040090528547889234,
+     "conv_ratio": 0.015164294268882715,
+     "rp_disp": 2.4901048061063997e-05,
+     "weight_rel_err": 0.005398700479418039
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "down",
+     "theta_disp": 0.00959680573072142,
+     "theta_ratio": 0.046026804445778176,
+     "conv_ratio": 0.008759430273613358,
+     "rp_disp": 2.4333357156966883e-05,
+     "weight_rel_err": 0.005363547708839178
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "gate",
+     "theta_disp": 0.009090898543016321,
+     "theta_ratio": 0.041996901773966484,
+     "conv_ratio": 0.010794096566568044,
+     "rp_disp": 3.1511616348658956e-05,
+     "weight_rel_err": 0.005509652197360992
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "up",
+     "theta_disp": 0.009163994416762786,
+     "theta_ratio": 0.04340269993990187,
+     "conv_ratio": 0.017433351825087557,
+     "rp_disp": 2.6745281391603926e-05,
+     "weight_rel_err": 0.005545500200241804
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "down",
+     "theta_disp": 0.011069571856657143,
+     "theta_ratio": 0.05309027122575165,
+     "conv_ratio": 0.010408138647379791,
+     "rp_disp": 2.4849097029394938e-05,
+     "weight_rel_err": 0.005572853609919548
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "gate",
+     "theta_disp": 0.011219829423166724,
+     "theta_ratio": 0.051831848301438686,
+     "conv_ratio": 0.012074280673012645,
+     "rp_disp": 2.433025178393344e-05,
+     "weight_rel_err": 0.005609867628663778
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "up",
+     "theta_disp": 0.010033554431465757,
+     "theta_ratio": 0.04752112807085462,
+     "conv_ratio": 0.017340569529058825,
+     "rp_disp": 2.7724382070560896e-05,
+     "weight_rel_err": 0.005570491310209036
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "down",
+     "theta_disp": 0.0088125947583913,
+     "theta_ratio": 0.04226568579021082,
+     "conv_ratio": 0.013939479148943067,
+     "rp_disp": 2.5893180233283546e-05,
+     "weight_rel_err": 0.005539944861084223
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "gate",
+     "theta_disp": 0.005727673254559694,
+     "theta_ratio": 0.026459929117777472,
+     "conv_ratio": 0.010999875209308327,
+     "rp_disp": 2.695330194739079e-05,
+     "weight_rel_err": 0.0053988294675946236
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "up",
+     "theta_disp": 0.007445935995991543,
+     "theta_ratio": 0.03526559610453119,
+     "conv_ratio": 0.014596360009863614,
+     "rp_disp": 2.47383180684234e-05,
+     "weight_rel_err": 0.005391674116253853
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "down",
+     "theta_disp": 0.007330105748424465,
+     "theta_ratio": 0.035155587527376714,
+     "conv_ratio": 0.010889650234032303,
+     "rp_disp": 2.4615463860672397e-05,
+     "weight_rel_err": 0.005370098631829023
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "gate",
+     "theta_disp": 0.007043396536474074,
+     "theta_ratio": 0.03253812932767061,
+     "conv_ratio": 0.010657835479324635,
+     "rp_disp": 2.9864739206137505e-05,
+     "weight_rel_err": 0.005495339632034302
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "up",
+     "theta_disp": 0.0076325329254967,
+     "theta_ratio": 0.03614936034234053,
+     "conv_ratio": 0.02048832726562021,
+     "rp_disp": 2.7907636638838492e-05,
+     "weight_rel_err": 0.005456151440739632
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "down",
+     "theta_disp": 0.009380806764462032,
+     "theta_ratio": 0.04499086160610127,
+     "conv_ratio": 0.011452054147302373,
+     "rp_disp": 2.726778686446861e-05,
+     "weight_rel_err": 0.005455442704260349
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "gate",
+     "theta_disp": 0.009232113448154977,
+     "theta_ratio": 0.04264926726589951,
+     "conv_ratio": 0.0166561941459072,
+     "rp_disp": 2.5229433510766345e-05,
+     "weight_rel_err": 0.0053840940818190575
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "up",
+     "theta_disp": 0.0053230083534167244,
+     "theta_ratio": 0.02521094228498564,
+     "conv_ratio": 0.020711093763835273,
+     "rp_disp": 2.571003748630664e-05,
+     "weight_rel_err": 0.005368009675294161
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "down",
+     "theta_disp": 0.009772663138420009,
+     "theta_ratio": 0.046870226178133696,
+     "conv_ratio": 0.013760743663816934,
+     "rp_disp": 2.6878704237826867e-05,
+     "weight_rel_err": 0.005356496665626764
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "gate",
+     "theta_disp": 0.009004537116980887,
+     "theta_ratio": 0.04159794095517525,
+     "conv_ratio": 0.010471860462963533,
+     "rp_disp": 2.707925545266996e-05,
+     "weight_rel_err": 0.0054082670249044895
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "up",
+     "theta_disp": 0.009013643560473955,
+     "theta_ratio": 0.042690605103912586,
+     "conv_ratio": 0.01203473928039331,
+     "rp_disp": 2.5712921311355498e-05,
+     "weight_rel_err": 0.005420570727437735
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "down",
+     "theta_disp": 0.007223148527021511,
+     "theta_ratio": 0.03464261485170628,
+     "conv_ratio": 0.01276145636035141,
+     "rp_disp": 2.4440790363008286e-05,
+     "weight_rel_err": 0.0054185050539672375
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "gate",
+     "theta_disp": 0.0074095297995053384,
+     "theta_ratio": 0.03422954218537082,
+     "conv_ratio": 0.01584906931649705,
+     "rp_disp": 2.384736589163516e-05,
+     "weight_rel_err": 0.005420424975454807
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "up",
+     "theta_disp": 0.010602680335744265,
+     "theta_ratio": 0.050216633952682874,
+     "conv_ratio": 0.013016805826402831,
+     "rp_disp": 2.6644165999876152e-05,
+     "weight_rel_err": 0.005434646271169186
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "down",
+     "theta_disp": 0.007062982875365797,
+     "theta_ratio": 0.03387445163838946,
+     "conv_ratio": 0.010138181215958202,
+     "rp_disp": 2.5836801063656412e-05,
+     "weight_rel_err": 0.005429294425994158
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "gate",
+     "theta_disp": 0.009166181714388499,
+     "theta_ratio": 0.04234468477235654,
+     "conv_ratio": 0.01298766826351967,
+     "rp_disp": 2.4975961518292223e-05,
+     "weight_rel_err": 0.005441852379590273
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "up",
+     "theta_disp": 0.007087561292536486,
+     "theta_ratio": 0.03356825442002963,
+     "conv_ratio": 0.020400718033347393,
+     "rp_disp": 2.638532219137431e-05,
+     "weight_rel_err": 0.005421000998467207
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "down",
+     "theta_disp": 0.007979195287792163,
+     "theta_ratio": 0.03826865641035299,
+     "conv_ratio": 0.012881633845159349,
+     "rp_disp": 2.8968651804930943e-05,
+     "weight_rel_err": 0.005403938237577677
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "gate",
+     "theta_disp": 0.006635743862968411,
+     "theta_ratio": 0.030654910721049602,
+     "conv_ratio": 0.012767244156275006,
+     "rp_disp": 2.614470136185114e-05,
+     "weight_rel_err": 0.005396067164838314
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "up",
+     "theta_disp": 0.007313802478749973,
+     "theta_ratio": 0.0346397826066149,
+     "conv_ratio": 0.0206034885538082,
+     "rp_disp": 2.673420547431692e-05,
+     "weight_rel_err": 0.00540441507473588
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "down",
+     "theta_disp": 0.00922153548576105,
+     "theta_ratio": 0.04422698785432449,
+     "conv_ratio": 0.010954348889635927,
+     "rp_disp": 2.8393914989269746e-05,
+     "weight_rel_err": 0.005393896251916885
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "gate",
+     "theta_disp": 0.00854198469265885,
+     "theta_ratio": 0.03946110391561928,
+     "conv_ratio": 0.012553011729240754,
+     "rp_disp": 2.2458015138821648e-05,
+     "weight_rel_err": 0.005422153975814581
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "up",
+     "theta_disp": 0.007252722201122867,
+     "theta_ratio": 0.03435049293209853,
+     "conv_ratio": 0.014373208620154981,
+     "rp_disp": 3.0200324495419042e-05,
+     "weight_rel_err": 0.005413674283772707
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "down",
+     "theta_disp": 0.009456651214070473,
+     "theta_ratio": 0.04535461572891845,
+     "conv_ratio": 0.011001503885001427,
+     "rp_disp": 3.099782388654296e-05,
+     "weight_rel_err": 0.0053984238766133785
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "gate",
+     "theta_disp": 0.011143550794991785,
+     "theta_ratio": 0.05147946662654069,
+     "conv_ratio": 0.011747551663228304,
+     "rp_disp": 2.355281933473659e-05,
+     "weight_rel_err": 0.005468360614031553
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "up",
+     "theta_disp": 0.008907389200640435,
+     "theta_ratio": 0.04218736100669611,
+     "conv_ratio": 0.015004855665122692,
+     "rp_disp": 2.7367851951542266e-05,
+     "weight_rel_err": 0.005473194643855095
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "down",
+     "theta_disp": 0.007402913565273676,
+     "theta_ratio": 0.03550477779362489,
+     "conv_ratio": 0.016782070912857494,
+     "rp_disp": 2.4589104919907805e-05,
+     "weight_rel_err": 0.005459681618958712
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "gate",
+     "theta_disp": 0.010739100348267779,
+     "theta_ratio": 0.04961104123348057,
+     "conv_ratio": 0.011055505267809851,
+     "rp_disp": 2.8662285443994736e-05,
+     "weight_rel_err": 0.005793075077235699
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "up",
+     "theta_disp": 0.008825641321611247,
+     "theta_ratio": 0.041800185010851205,
+     "conv_ratio": 0.014766709100490986,
+     "rp_disp": 3.0767297243311316e-05,
+     "weight_rel_err": 0.005715916398912668
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "down",
+     "theta_disp": 0.010066344385942134,
+     "theta_ratio": 0.048278737481621016,
+     "conv_ratio": 0.016740620347831855,
+     "rp_disp": 2.4092278746421645e-05,
+     "weight_rel_err": 0.0055534145794808865
+    }
+   ]
+  },
+  "rq_Q4_K": {
+   "theta_ratio_to_D_between": {
+    "5": 0.14854531515164415,
+    "50": 0.18295907051328653,
+    "95": 0.215764278556008
+   },
+   "conv_ratio_to_D_between": {
+    "5": 0.039832294925585064,
+    "50": 0.05012231083379222,
+    "95": 0.06464575201421133
+   },
+   "weight_rel_err": {
+    "5": 0.07148218341171741,
+    "50": 0.07218550145626068,
+    "95": 0.07418583706021309
+   },
+   "spearman_theta_disp_vs_weight_rel_err": 0.5992403689636463,
+   "spearman_rp_disp_vs_weight_rel_err": 0.046378187737384696,
+   "mean_pairwise_cos_of_displacement_vectors": -0.0012001013628852892,
+   "rows": [
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "gate",
+     "theta_disp": 0.05472733842346733,
+     "theta_ratio": 0.21452819530681977,
+     "conv_ratio": 0.04743945385216581,
+     "rp_disp": 0.00037103668757396753,
+     "weight_rel_err": 0.07398325949907303
+    },
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "up",
+     "theta_disp": 0.04377328080728528,
+     "theta_ratio": 0.1939688323986859,
+     "conv_ratio": 0.06038084457781404,
+     "rp_disp": 0.000401009140810077,
+     "weight_rel_err": 0.0735393539071083
+    },
+    {
+     "layer": 28,
+     "expert": 13,
+     "role": "down",
+     "theta_disp": 0.04090135268563059,
+     "theta_ratio": 0.17834902873862438,
+     "conv_ratio": 0.0514549119360609,
+     "rp_disp": 0.0003641914405077179,
+     "weight_rel_err": 0.07327423244714737
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "gate",
+     "theta_disp": 0.04392724149732311,
+     "theta_ratio": 0.1721924017263495,
+     "conv_ratio": 0.04969201695607168,
+     "rp_disp": 0.00032904543665536104,
+     "weight_rel_err": 0.07449518889188766
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "up",
+     "theta_disp": 0.044160606028978776,
+     "theta_ratio": 0.19568515385380394,
+     "conv_ratio": 0.06491270747611558,
+     "rp_disp": 0.00043102633585345577,
+     "weight_rel_err": 0.0743967741727829
+    },
+    {
+     "layer": 28,
+     "expert": 23,
+     "role": "down",
+     "theta_disp": 0.04494695201094353,
+     "theta_ratio": 0.1959897340688587,
+     "conv_ratio": 0.05341275915638244,
+     "rp_disp": 0.0003348628970570329,
+     "weight_rel_err": 0.07381029427051544
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "gate",
+     "theta_disp": 0.04588425285438797,
+     "theta_ratio": 0.17986377999396225,
+     "conv_ratio": 0.04269589982516434,
+     "rp_disp": 0.0003463214595015689,
+     "weight_rel_err": 0.07306046783924103
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "up",
+     "theta_disp": 0.04337690588894362,
+     "theta_ratio": 0.19221240978916426,
+     "conv_ratio": 0.05434769289719764,
+     "rp_disp": 0.00032176061250241883,
+     "weight_rel_err": 0.07285711914300919
+    },
+    {
+     "layer": 28,
+     "expert": 28,
+     "role": "down",
+     "theta_disp": 0.04442443807498019,
+     "theta_ratio": 0.19371132890955461,
+     "conv_ratio": 0.04963966542501919,
+     "rp_disp": 0.0003812793891552023,
+     "weight_rel_err": 0.07305474579334259
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "gate",
+     "theta_disp": 0.038886489266897445,
+     "theta_ratio": 0.15243292666080635,
+     "conv_ratio": 0.04195857864295685,
+     "rp_disp": 0.00030508755024394156,
+     "weight_rel_err": 0.0724068358540535
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "up",
+     "theta_disp": 0.03832913735935994,
+     "theta_ratio": 0.16984466056303762,
+     "conv_ratio": 0.05584100616291624,
+     "rp_disp": 0.00037737356566750076,
+     "weight_rel_err": 0.07198681682348251
+    },
+    {
+     "layer": 28,
+     "expert": 31,
+     "role": "down",
+     "theta_disp": 0.04278748026264046,
+     "theta_ratio": 0.1865734271838872,
+     "conv_ratio": 0.04100470227586101,
+     "rp_disp": 0.0003733606682559732,
+     "weight_rel_err": 0.07218056917190552
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "gate",
+     "theta_disp": 0.03426972314008196,
+     "theta_ratio": 0.13433545410192374,
+     "conv_ratio": 0.04265394738519866,
+     "rp_disp": 0.0003494763702019389,
+     "weight_rel_err": 0.0716622993350029
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "up",
+     "theta_disp": 0.03345684672709596,
+     "theta_ratio": 0.14825449168334953,
+     "conv_ratio": 0.04977029248721952,
+     "rp_disp": 0.00034422948406353615,
+     "weight_rel_err": 0.07168086618185043
+    },
+    {
+     "layer": 28,
+     "expert": 67,
+     "role": "down",
+     "theta_disp": 0.035231060323856624,
+     "theta_ratio": 0.15362390184222927,
+     "conv_ratio": 0.04338393926462891,
+     "rp_disp": 0.000358811226067566,
+     "weight_rel_err": 0.07150915265083313
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "gate",
+     "theta_disp": 0.04028510909434826,
+     "theta_ratio": 0.15791544044910158,
+     "conv_ratio": 0.03642569150978168,
+     "rp_disp": 0.00041137693871266546,
+     "weight_rel_err": 0.07227959483861923
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "up",
+     "theta_disp": 0.037473281540094695,
+     "theta_ratio": 0.16605217914736842,
+     "conv_ratio": 0.049658616381017026,
+     "rp_disp": 0.0003931490751215554,
+     "weight_rel_err": 0.0720544308423996
+    },
+    {
+     "layer": 28,
+     "expert": 68,
+     "role": "down",
+     "theta_disp": 0.03736189560563161,
+     "theta_ratio": 0.16291534033883615,
+     "conv_ratio": 0.03928900106504711,
+     "rp_disp": 0.0003526485769399448,
+     "weight_rel_err": 0.0716504380106926
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "gate",
+     "theta_disp": 0.054379808891961964,
+     "theta_ratio": 0.21316589841175093,
+     "conv_ratio": 0.05095521200904729,
+     "rp_disp": 0.000339880532601483,
+     "weight_rel_err": 0.07320404052734375
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "up",
+     "theta_disp": 0.04114474481024576,
+     "theta_ratio": 0.18232122342671198,
+     "conv_ratio": 0.058365440560236626,
+     "rp_disp": 0.0003742749946476955,
+     "weight_rel_err": 0.07307760417461395
+    },
+    {
+     "layer": 28,
+     "expert": 73,
+     "role": "down",
+     "theta_disp": 0.041977435078005346,
+     "theta_ratio": 0.18304125129169896,
+     "conv_ratio": 0.05092056179779679,
+     "rp_disp": 0.0003825588520834464,
+     "weight_rel_err": 0.0734248012304306
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "gate",
+     "theta_disp": 0.038177323804194176,
+     "theta_ratio": 0.14965303654975318,
+     "conv_ratio": 0.0442465076430992,
+     "rp_disp": 0.00032931612013942284,
+     "weight_rel_err": 0.0737762451171875
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "up",
+     "theta_disp": 0.04060997244056955,
+     "theta_ratio": 0.17995153191097094,
+     "conv_ratio": 0.057151071402450425,
+     "rp_disp": 0.0003194019261004065,
+     "weight_rel_err": 0.07349571585655212
+    },
+    {
+     "layer": 28,
+     "expert": 127,
+     "role": "down",
+     "theta_disp": 0.03880466033248111,
+     "theta_ratio": 0.16920646938069675,
+     "conv_ratio": 0.049513997669179764,
+     "rp_disp": 0.0003912380296701822,
+     "weight_rel_err": 0.07243388146162033
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "gate",
+     "theta_disp": 0.05479148512601885,
+     "theta_ratio": 0.2147796468981027,
+     "conv_ratio": 0.07110113610868671,
+     "rp_disp": 0.00039204565504274394,
+     "weight_rel_err": 0.07555509358644485
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "up",
+     "theta_disp": 0.04363611088835787,
+     "theta_ratio": 0.19336100295287148,
+     "conv_ratio": 0.059838127109456844,
+     "rp_disp": 0.00034925573859874697,
+     "weight_rel_err": 0.07411923259496689
+    },
+    {
+     "layer": 28,
+     "expert": 210,
+     "role": "down",
+     "theta_disp": 0.04304336952711001,
+     "theta_ratio": 0.187689224065559,
+     "conv_ratio": 0.0546936556371019,
+     "rp_disp": 0.000431744609214293,
+     "weight_rel_err": 0.07387261837720871
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "gate",
+     "theta_disp": 0.03464962743097522,
+     "theta_ratio": 0.13582465829606927,
+     "conv_ratio": 0.04290446467842888,
+     "rp_disp": 0.00035409651196046884,
+     "weight_rel_err": 0.07195009291172028
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "up",
+     "theta_disp": 0.03817585781627704,
+     "theta_ratio": 0.16916544590391056,
+     "conv_ratio": 0.04884980699870532,
+     "rp_disp": 0.0003583040775083251,
+     "weight_rel_err": 0.07194455713033676
+    },
+    {
+     "layer": 28,
+     "expert": 216,
+     "role": "down",
+     "theta_disp": 0.03337918717867647,
+     "theta_ratio": 0.1455488687417701,
+     "conv_ratio": 0.042516322813429895,
+     "rp_disp": 0.0003093349501485896,
+     "weight_rel_err": 0.07141295075416565
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "gate",
+     "theta_disp": 0.04393424073953409,
+     "theta_ratio": 0.17221983837580648,
+     "conv_ratio": 0.04153581254446857,
+     "rp_disp": 0.0003894257143938252,
+     "weight_rel_err": 0.0724552571773529
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "up",
+     "theta_disp": 0.04194423290463838,
+     "theta_ratio": 0.18586392731652818,
+     "conv_ratio": 0.05064425984661141,
+     "rp_disp": 0.00035656678539417504,
+     "weight_rel_err": 0.07219043374061584
+    },
+    {
+     "layer": 28,
+     "expert": 228,
+     "role": "down",
+     "theta_disp": 0.03849112261963913,
+     "theta_ratio": 0.1678392982998747,
+     "conv_ratio": 0.04066696769778208,
+     "rp_disp": 0.0003829254424233933,
+     "weight_rel_err": 0.0723942294716835
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "gate",
+     "theta_disp": 0.04493447094121441,
+     "theta_ratio": 0.1761406864608623,
+     "conv_ratio": 0.040791303870812874,
+     "rp_disp": 0.0003475026186746365,
+     "weight_rel_err": 0.07323317974805832
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "up",
+     "theta_disp": 0.04294237469504039,
+     "theta_ratio": 0.1902869085069257,
+     "conv_ratio": 0.05442060547315835,
+     "rp_disp": 0.00032279526898015804,
+     "weight_rel_err": 0.07308809459209442
+    },
+    {
+     "layer": 28,
+     "expert": 232,
+     "role": "down",
+     "theta_disp": 0.03582953593951958,
+     "theta_ratio": 0.1562335354550251,
+     "conv_ratio": 0.050726047189782665,
+     "rp_disp": 0.00036990460253895525,
+     "weight_rel_err": 0.07352904975414276
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "gate",
+     "theta_disp": 0.03817546755036624,
+     "theta_ratio": 0.14964576013552933,
+     "conv_ratio": 0.04006758392067695,
+     "rp_disp": 0.00035459587712207254,
+     "weight_rel_err": 0.07204848527908325
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "up",
+     "theta_disp": 0.04080247008540949,
+     "theta_ratio": 0.18080453042331654,
+     "conv_ratio": 0.051840527457599136,
+     "rp_disp": 0.0003701609936756297,
+     "weight_rel_err": 0.07176624983549118
+    },
+    {
+     "layer": 28,
+     "expert": 233,
+     "role": "down",
+     "theta_disp": 0.043114710579456594,
+     "theta_ratio": 0.18800030442255838,
+     "conv_ratio": 0.03982099050397807,
+     "rp_disp": 0.0003513493040457975,
+     "weight_rel_err": 0.07159465551376343
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "gate",
+     "theta_disp": 0.04789882010069023,
+     "theta_ratio": 0.18776077422250181,
+     "conv_ratio": 0.04120600286925506,
+     "rp_disp": 0.0003997749329002811,
+     "weight_rel_err": 0.07293785363435745
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "up",
+     "theta_disp": 0.04334706106731931,
+     "theta_ratio": 0.1920801609584426,
+     "conv_ratio": 0.05411205104453961,
+     "rp_disp": 0.000381000688220128,
+     "weight_rel_err": 0.07259407639503479
+    },
+    {
+     "layer": 28,
+     "expert": 238,
+     "role": "down",
+     "theta_disp": 0.04991548451241163,
+     "theta_ratio": 0.21765485973607016,
+     "conv_ratio": 0.04779229378402797,
+     "rp_disp": 0.00033155061729766146,
+     "weight_rel_err": 0.07316149771213531
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "gate",
+     "theta_disp": 0.04134737256125043,
+     "theta_ratio": 0.162079455565853,
+     "conv_ratio": 0.03807500845142638,
+     "rp_disp": 0.0003894812658599709,
+     "weight_rel_err": 0.07180368155241013
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "up",
+     "theta_disp": 0.0337389022319602,
+     "theta_ratio": 0.14950434035681323,
+     "conv_ratio": 0.04486908750918538,
+     "rp_disp": 0.00032756927838919575,
+     "weight_rel_err": 0.07177215069532394
+    },
+    {
+     "layer": 28,
+     "expert": 252,
+     "role": "down",
+     "theta_disp": 0.047100687534146674,
+     "theta_ratio": 0.20538102832935637,
+     "conv_ratio": 0.03983606306612073,
+     "rp_disp": 0.00037831535829156016,
+     "weight_rel_err": 0.07134326547384262
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "gate",
+     "theta_disp": 0.050941201959813574,
+     "theta_ratio": 0.1996867459301277,
+     "conv_ratio": 0.04532886334978657,
+     "rp_disp": 0.0003362292141791816,
+     "weight_rel_err": 0.07409924268722534
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "up",
+     "theta_disp": 0.045165545551656486,
+     "theta_ratio": 0.20013825725958398,
+     "conv_ratio": 0.05531766154952813,
+     "rp_disp": 0.00038603601293905345,
+     "weight_rel_err": 0.07350943982601166
+    },
+    {
+     "layer": 28,
+     "expert": 255,
+     "role": "down",
+     "theta_disp": 0.040298415587406426,
+     "theta_ratio": 0.17571994097506632,
+     "conv_ratio": 0.0493022039523733,
+     "rp_disp": 0.0003415122581110287,
+     "weight_rel_err": 0.07326193153858185
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "gate",
+     "theta_disp": 0.038507103603667485,
+     "theta_ratio": 0.17788990164074595,
+     "conv_ratio": 0.04743637671277379,
+     "rp_disp": 0.0003516377623493479,
+     "weight_rel_err": 0.0719841793179512
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "up",
+     "theta_disp": 0.032391249947819355,
+     "theta_ratio": 0.15341210810778663,
+     "conv_ratio": 0.05415595312642137,
+     "rp_disp": 0.0003564925517976852,
+     "weight_rel_err": 0.07173803448677063
+    },
+    {
+     "layer": 34,
+     "expert": 13,
+     "role": "down",
+     "theta_disp": 0.034687917922672916,
+     "theta_ratio": 0.16636514895233281,
+     "conv_ratio": 0.05024878567059885,
+     "rp_disp": 0.00043778473908049264,
+     "weight_rel_err": 0.07185377180576324
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "gate",
+     "theta_disp": 0.04352303716111021,
+     "theta_ratio": 0.2010618321072332,
+     "conv_ratio": 0.04761076872935437,
+     "rp_disp": 0.00034892578306959884,
+     "weight_rel_err": 0.07203088700771332
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "up",
+     "theta_disp": 0.038649836772670136,
+     "theta_ratio": 0.1830541565042739,
+     "conv_ratio": 0.06455676686024325,
+     "rp_disp": 0.00039795000253997815,
+     "weight_rel_err": 0.07186512649059296
+    },
+    {
+     "layer": 34,
+     "expert": 23,
+     "role": "down",
+     "theta_disp": 0.03429003141499826,
+     "theta_ratio": 0.1644568635296395,
+     "conv_ratio": 0.05577628129473187,
+     "rp_disp": 0.00034453775225601975,
+     "weight_rel_err": 0.07199374586343765
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "gate",
+     "theta_disp": 0.04376586970978101,
+     "theta_ratio": 0.20218363702517322,
+     "conv_ratio": 0.04991664961867672,
+     "rp_disp": 0.0003733373219089668,
+     "weight_rel_err": 0.07227578014135361
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "up",
+     "theta_disp": 0.040569290359062635,
+     "theta_ratio": 0.1921451122894905,
+     "conv_ratio": 0.05573363093613847,
+     "rp_disp": 0.0003365315866859135,
+     "weight_rel_err": 0.07241077721118927
+    },
+    {
+     "layer": 34,
+     "expert": 28,
+     "role": "down",
+     "theta_disp": 0.04099206914476865,
+     "theta_ratio": 0.19660020253554228,
+     "conv_ratio": 0.049475124000206316,
+     "rp_disp": 0.00034081413107237923,
+     "weight_rel_err": 0.07183863967657089
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "gate",
+     "theta_disp": 0.03747420206614379,
+     "theta_ratio": 0.1731182430188504,
+     "conv_ratio": 0.04562398471505109,
+     "rp_disp": 0.000348618282205038,
+     "weight_rel_err": 0.07183589786291122
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "up",
+     "theta_disp": 0.03436485614829399,
+     "theta_ratio": 0.1627595426241195,
+     "conv_ratio": 0.052981698761504,
+     "rp_disp": 0.0003594837887654071,
+     "weight_rel_err": 0.07173367589712143
+    },
+    {
+     "layer": 34,
+     "expert": 31,
+     "role": "down",
+     "theta_disp": 0.04509472540867683,
+     "theta_ratio": 0.2162767660573667,
+     "conv_ratio": 0.04003524538434344,
+     "rp_disp": 0.0003566877302141362,
+     "weight_rel_err": 0.07143424451351166
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "gate",
+     "theta_disp": 0.046668637260005155,
+     "theta_ratio": 0.21559344938888841,
+     "conv_ratio": 0.048401766074029934,
+     "rp_disp": 0.0003219250983356348,
+     "weight_rel_err": 0.07271341979503632
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "up",
+     "theta_disp": 0.04442458206670895,
+     "theta_ratio": 0.21040462463289442,
+     "conv_ratio": 0.06055905865640205,
+     "rp_disp": 0.00038479467218070844,
+     "weight_rel_err": 0.07286475598812103
+    },
+    {
+     "layer": 34,
+     "expert": 67,
+     "role": "down",
+     "theta_disp": 0.043680995427990074,
+     "theta_ratio": 0.2094964398544613,
+     "conv_ratio": 0.052793529497795116,
+     "rp_disp": 0.00038670646226503507,
+     "weight_rel_err": 0.073255255818367
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "gate",
+     "theta_disp": 0.050347876213709154,
+     "theta_ratio": 0.2325902991733752,
+     "conv_ratio": 0.05760778134144111,
+     "rp_disp": 0.0004059778124708387,
+     "weight_rel_err": 0.07345198094844818
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "up",
+     "theta_disp": 0.04294241611568023,
+     "theta_ratio": 0.20338475959282346,
+     "conv_ratio": 0.06311025180569102,
+     "rp_disp": 0.00033801912572022395,
+     "weight_rel_err": 0.07305243611335754
+    },
+    {
+     "layer": 34,
+     "expert": 68,
+     "role": "down",
+     "theta_disp": 0.03813069372416816,
+     "theta_ratio": 0.18287688973487412,
+     "conv_ratio": 0.05526277223983347,
+     "rp_disp": 0.0003662378463433056,
+     "weight_rel_err": 0.07305334508419037
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "gate",
+     "theta_disp": 0.03726110039270429,
+     "theta_ratio": 0.17213378477141109,
+     "conv_ratio": 0.04590820352680688,
+     "rp_disp": 0.00032274233348669236,
+     "weight_rel_err": 0.07172846794128418
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "up",
+     "theta_disp": 0.03839218143427937,
+     "theta_ratio": 0.1818338439602557,
+     "conv_ratio": 0.054928203193269555,
+     "rp_disp": 0.0003699149931797158,
+     "weight_rel_err": 0.0716153010725975
+    },
+    {
+     "layer": 34,
+     "expert": 73,
+     "role": "down",
+     "theta_disp": 0.037218308059182865,
+     "theta_ratio": 0.1785010382526484,
+     "conv_ratio": 0.04851426076921088,
+     "rp_disp": 0.00036630211475672793,
+     "weight_rel_err": 0.07138270884752274
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "gate",
+     "theta_disp": 0.0451186194527709,
+     "theta_ratio": 0.2084328870649009,
+     "conv_ratio": 0.052173163047582814,
+     "rp_disp": 0.0003583936361675783,
+     "weight_rel_err": 0.07244031131267548
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "up",
+     "theta_disp": 0.03848901641869306,
+     "theta_ratio": 0.1822924758167423,
+     "conv_ratio": 0.05703057685158454,
+     "rp_disp": 0.0003574558108090413,
+     "weight_rel_err": 0.07208842039108276
+    },
+    {
+     "layer": 34,
+     "expert": 127,
+     "role": "down",
+     "theta_disp": 0.03717067015677103,
+     "theta_ratio": 0.17827256427077987,
+     "conv_ratio": 0.05162737673990223,
+     "rp_disp": 0.0003911608735161891,
+     "weight_rel_err": 0.07223343104124069
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "gate",
+     "theta_disp": 0.031181634336655963,
+     "theta_ratio": 0.1440486909178269,
+     "conv_ratio": 0.054153094417278995,
+     "rp_disp": 0.00031945702427507754,
+     "weight_rel_err": 0.07163979113101959
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "up",
+     "theta_disp": 0.031384149114808586,
+     "theta_ratio": 0.14864225630774236,
+     "conv_ratio": 0.050704549848720006,
+     "rp_disp": 0.00040296259915240383,
+     "weight_rel_err": 0.07149816304445267
+    },
+    {
+     "layer": 34,
+     "expert": 210,
+     "role": "down",
+     "theta_disp": 0.03742128681406851,
+     "theta_ratio": 0.179474535447435,
+     "conv_ratio": 0.037717046891545904,
+     "rp_disp": 0.0003733944880043236,
+     "weight_rel_err": 0.07141847908496857
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "gate",
+     "theta_disp": 0.04047732023358528,
+     "theta_ratio": 0.18699164157201562,
+     "conv_ratio": 0.0451086287607787,
+     "rp_disp": 0.0003962032466980846,
+     "weight_rel_err": 0.07179637253284454
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "up",
+     "theta_disp": 0.03879881896354147,
+     "theta_ratio": 0.1837597690387981,
+     "conv_ratio": 0.06096969881657067,
+     "rp_disp": 0.00038989356420764023,
+     "weight_rel_err": 0.07192187011241913
+    },
+    {
+     "layer": 34,
+     "expert": 216,
+     "role": "down",
+     "theta_disp": 0.038723874581372816,
+     "theta_ratio": 0.1857218175245591,
+     "conv_ratio": 0.049995835996985594,
+     "rp_disp": 0.0003150286340184364,
+     "weight_rel_err": 0.07185182720422745
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "gate",
+     "theta_disp": 0.04116118208094426,
+     "theta_ratio": 0.19015085390890407,
+     "conv_ratio": 0.05067955420558461,
+     "rp_disp": 0.0003183206131597289,
+     "weight_rel_err": 0.07194263488054276
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "up",
+     "theta_disp": 0.035884879714633555,
+     "theta_ratio": 0.16995870968501794,
+     "conv_ratio": 0.05355967487744916,
+     "rp_disp": 0.0003788316444839328,
+     "weight_rel_err": 0.07198025286197662
+    },
+    {
+     "layer": 34,
+     "expert": 228,
+     "role": "down",
+     "theta_disp": 0.039670383415254605,
+     "theta_ratio": 0.19026132558856196,
+     "conv_ratio": 0.04860167051497214,
+     "rp_disp": 0.00047416255710516965,
+     "weight_rel_err": 0.07196567207574844
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "gate",
+     "theta_disp": 0.04288138327741402,
+     "theta_ratio": 0.19809760640402432,
+     "conv_ratio": 0.048429015574589125,
+     "rp_disp": 0.00040712527291026827,
+     "weight_rel_err": 0.07192038744688034
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "up",
+     "theta_disp": 0.03733182240535639,
+     "theta_ratio": 0.1768117495909351,
+     "conv_ratio": 0.06882148009698562,
+     "rp_disp": 0.0003818316127859108,
+     "weight_rel_err": 0.07185383141040802
+    },
+    {
+     "layer": 34,
+     "expert": 232,
+     "role": "down",
+     "theta_disp": 0.03994131233168273,
+     "theta_ratio": 0.19156071546942877,
+     "conv_ratio": 0.04664018753438196,
+     "rp_disp": 0.00039802197896178764,
+     "weight_rel_err": 0.07186201959848404
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "gate",
+     "theta_disp": 0.037278561092099614,
+     "theta_ratio": 0.1722144473455164,
+     "conv_ratio": 0.05296789538271251,
+     "rp_disp": 0.00035936051943935793,
+     "weight_rel_err": 0.07173560559749603
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "up",
+     "theta_disp": 0.0381807452849113,
+     "theta_ratio": 0.1808324356954619,
+     "conv_ratio": 0.061516286701841935,
+     "rp_disp": 0.0003999393655858181,
+     "weight_rel_err": 0.07172659784555435
+    },
+    {
+     "layer": 34,
+     "expert": 233,
+     "role": "down",
+     "theta_disp": 0.039384319082178376,
+     "theta_ratio": 0.1888893454227801,
+     "conv_ratio": 0.04352771808606683,
+     "rp_disp": 0.00035578276799539874,
+     "weight_rel_err": 0.07171383500099182
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "gate",
+     "theta_disp": 0.033910285262608295,
+     "theta_ratio": 0.15665414288392493,
+     "conv_ratio": 0.04519607825556679,
+     "rp_disp": 0.00038252586903085345,
+     "weight_rel_err": 0.07191650569438934
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "up",
+     "theta_disp": 0.034741600757411055,
+     "theta_ratio": 0.16454388823585114,
+     "conv_ratio": 0.054706016492201984,
+     "rp_disp": 0.00036377743217025235,
+     "weight_rel_err": 0.0718434676527977
+    },
+    {
+     "layer": 34,
+     "expert": 238,
+     "role": "down",
+     "theta_disp": 0.04632765760763576,
+     "theta_ratio": 0.22218997622423753,
+     "conv_ratio": 0.04856012883785297,
+     "rp_disp": 0.00036698647083684166,
+     "weight_rel_err": 0.07166587561368942
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "gate",
+     "theta_disp": 0.04193138257095428,
+     "theta_ratio": 0.1937089218129904,
+     "conv_ratio": 0.052314154365373816,
+     "rp_disp": 0.00032779370883020595,
+     "weight_rel_err": 0.07235123217105865
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "up",
+     "theta_disp": 0.040163211960767116,
+     "theta_ratio": 0.1902218353785992,
+     "conv_ratio": 0.057948715540508296,
+     "rp_disp": 0.00034034305070108136,
+     "weight_rel_err": 0.07228612899780273
+    },
+    {
+     "layer": 34,
+     "expert": 252,
+     "role": "down",
+     "theta_disp": 0.043624000811996286,
+     "theta_ratio": 0.20922309056320593,
+     "conv_ratio": 0.05043820737945315,
+     "rp_disp": 0.0003588064829601698,
+     "weight_rel_err": 0.07228735089302063
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "gate",
+     "theta_disp": 0.051429528755656005,
+     "theta_ratio": 0.23758717108243413,
+     "conv_ratio": 0.06829364868815709,
+     "rp_disp": 0.00037856785940844226,
+     "weight_rel_err": 0.07510431855916977
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "up",
+     "theta_disp": 0.04029431680157131,
+     "theta_ratio": 0.19084277683789175,
+     "conv_ratio": 0.07796665632624755,
+     "rp_disp": 0.00038175591786925955,
+     "weight_rel_err": 0.07438565045595169
+    },
+    {
+     "layer": 34,
+     "expert": 255,
+     "role": "down",
+     "theta_disp": 0.044924636802398804,
+     "theta_ratio": 0.21546101181170635,
+     "conv_ratio": 0.04750943918345652,
+     "rp_disp": 0.0003915929124188913,
+     "weight_rel_err": 0.07311079651117325
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/size_gdn.py",
+  "script_sha256": "cfafdc94f25e28ed0ae0c23d90afe6a416ccceb7336f70e24b88ba9d7c9596ee",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T07:56:52+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 1244.89,
+   "cpu_user_seconds": 16079.8,
+   "cpu_system_seconds": 691.9,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 7.308,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "protocol_sha256": "f5355d992f9c52db848b5b04f771fefc496a42e32eca3d3febde86c224a5bc94",
+  "addendum_sha256": "6bd8b16e31a3ad7d95a1511b3cef6187d9a059a86f77721c8c273f82368ad375"
+ },
+ "size": "1B",
+ "layers": [
+  8,
+  24
+ ],
+ "n_params": 942475904,
+ "Q4_timing_gate_s_per_window": 2.3578628301620483,
+ "Q1_repeat_max_abs_diff_over_token_sd": 0.0,
+ "Q4_encode_s_per_window": 2.5630146483985747,
+ "Q2_symmetry": {
+  "8": {
+   "D_between_strict": 1.0469524538520307,
+   "perm_k": {
+    "median_ratio": 0.20154263949634504,
+    "max_ratio": 0.2889057791118244,
+    "conv_max_abs_change": 3.552713678800501e-15
+   },
+   "perm_v": {
+    "median_ratio": 0.19280804386992573,
+    "max_ratio": 0.267815128572401,
+    "conv_max_abs_change": 1.0658141036401503e-14
+   }
+  },
+  "24": {
+   "D_between_strict": 1.55194586712084,
+   "perm_k": {
+    "median_ratio": 0.1287763772481349,
+    "max_ratio": 0.1602683454981266,
+    "conv_max_abs_change": 1.4210854715202004e-14
+   },
+   "perm_v": {
+    "median_ratio": 0.1352861304274603,
+    "max_ratio": 0.16725547064011928,
+    "conv_max_abs_change": 7.105427357601002e-15
+   }
+  }
+ },
+ "Q3_metadata_zero_vs_vproj": {
+  "8": {
+   "zero_lape_median_ratio": 0.2006905599393755,
+   "max_ratio": 0.2053038583252476
+  },
+  "24": {
+   "zero_lape_median_ratio": 0.13591655288581672,
+   "max_ratio": 0.13903850152912156
+  }
+ }
+}

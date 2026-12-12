@@ -1,0 +1,146 @@
+{
+ "schema": "cartography.weightspace_atlas.proposals/1",
+ "status": "proposals only; nothing here was executed. Priorities below follow from the measured qualification (REPORT.md §11, §15).",
+ "routing_acquisition_spec": {
+  "version": "routing_acquisition/1",
+  "why": "PROTOCOL §7 failed on released captures: 95 independent groups at layers 28/34, but the median expert is selected in only 3 groups (needs >= 5). Phase V raises it to exactly 5 (post hoc, not used). MRI temporal tier-1 captures cover all 40 layers but are 6 independent prompts.",
+  "target": "per-expert selection statistics with >= 50 independent prompt groups and median expert selected in >= 10 groups, at the 8 atlas layers [1, 7, 13, 19, 24, 28, 34, 39] (or all 40)",
+  "unit": "prompt origin (one independent source); frames within an origin are dependent and are aggregated, never pooled as samples",
+  "fields_per_position": [
+   "origin_id",
+   "token_position",
+   "token_id",
+   "stage/region label",
+   "layer",
+   "expert_ids[8]",
+   "expert_weights[8]",
+   "router_logits[256] (optional, for probability rather than selection)",
+   "correct/incorrect label where the task defines one"
+  ],
+  "design": [
+   "Distribute origins over task families (assays list_state / variable_tracing / kv_lookup / induction / bracket_closure; reference prose / python / javascript) so that task-family dependence is estimable with held-out origins.",
+   "Capture every position (not only answer positions) at tier-1 cost; MRI temporal tier-1 already records expert_ids for all 40 layers with exact logit identity, so the instrument exists.",
+   "Size: ~120 origins x ~200 positions = 24k positions per layer; with 8 experts selected per position this gives ~190k selections over 256 experts (~750 per expert) and >= 50 origins per expert for all but the rarest experts (estimated from the Phase III/IV selection Gini ~0.8)."
+  ],
+  "owner": "future Vivisection/MRI acquisition (not this assignment); no routing observation was generated here"
+ },
+ "stage_G_cross_checkpoint": {
+  "subjects": [
+   "Official Qwen4 BF16 (reference)",
+   "plain requantizations (Q8_0, Q6_K, Q4_K, IQ4_NL ... of BF16, no imatrix): negative controls with established provenance",
+   "stock UD-Q4_K_M",
+   "DavidAU Heavy Deckard fine-tunes (and their byte-identical-to-requant tensors as internal controls)",
+   "DASLab GSQ quantizations",
+   "Looped Qwen4 bridge adapters",
+   "Inkling Base and post-trained",
+   "historical AR-Prime training checkpoints"
+  ],
+  "what_must_be_controlled": {
+   "quantization_error": "Encode plain requantizations of the reference at the same types as the subject; a fine-tuning displacement must exceed the matched-type requant displacement distribution (B5 gives the 200M scale: see stage_b5_quantization.json).",
+   "checkpoint_revision": "Pin HF revisions and per-tensor sha256 for every subject; compare tensors byte-wise first: identical tensors need no encoding and are exact negative controls (the external-checkpoint study found many).",
+   "tensor_layout": "Map every subject through one adapter to the same logical slices (GGUF/HF head order, fused gate_up, value-head interleave) and verify against the reference with exact equality on untouched tensors.",
+   "metadata": "Use identical LAPE strings for corresponding slices in every subject (B2 shows named metadata moves pooled embeddings by 0.15-0.25 x D_between).",
+   "architectural_incompatibility": "Only compare slices with identical logical shape and role; adapters (LoRA, bridges) are compared as deltas, never against base tensors.",
+   "parameter_permutation": "Fine-tuning preserves unit order, so displacement under fine-tuning is not confounded by permutation; but any cross-model comparison (independently trained models) needs alignment first (B4: an exact permutation moves Theta embeddings 0.5-1.0 x D_between).",
+   "normalization": "Theta applies no normalization; report displacement both raw and after per-tensor RMS normalisation, and always next to the relative weight error."
+  },
+  "minimal_design": "Per subject, the 136-unit expert roster + 16 GDN layers + HC inject: ~1,500 windows (~13 min at Theta-200M on 16 CPU threads). Displacements reported per unit relative to (a) matched requant displacement and (b) between-unit distance, with the conventional-statistic displacement and the exact relative weight error as baselines.",
+  "data_policy": "Byte-range reads only for remote subjects (as in the external-checkpoint addendum); no full downloads without a separate authorization; no attempt to infer training data or examples."
+ },
+ "section_18_latent_perturbation": {
+  "upstream_implementation": "notebooks/train.ipynb: weights = w0 + decode(shell(z)) - decode(shell(z0)), shell(z) = sqrt(128) * normalize(z) per token; latents are projected back to the shell for the first 1500 Adam steps; one window, padding tokens trimmed (126 tokens for the demo CNN).",
+  "limitations": [
+   "The anchor base absorbs the reconstruction residual w0 - decode(shell(z0)); for Qwen4 expert tensors the residual is ~68% of the weight norm (R2 ~0.54), so a latent move changes weights only through the decoder Jacobian at a poorly reconstructed point.",
+   "shell() replaces each token's posterior mean by a fixed-norm vector, so the starting latent is not the encoder's output.",
+   "The demo trims padding; Qwen4 tensors span full windows, and padding/neighbour context changes latents (Stage A/B3).",
+   "Decoded deltas are tied to token layout (row slices of 256 values); a latent direction is not a function-space direction, and B4 shows unit permutations move latents.",
+   "Cost: decode ~0.6-1.0 s per window on 16 CPU threads for 200M; Jacobian-vector products per window are ~3x that."
+  ],
+  "proposed_study": {
+   "subjects": "small synthetic SwiGLU / 3-layer MLP networks (as in B4) and AR-Prime research models; not Qwen4",
+   "arms": [
+    "isotropic random weight perturbation",
+    "matched-norm low-rank perturbation",
+    "Theta anchored latent perturbation (random latent direction, matched decoded-delta norm)",
+    "conventional principal-subspace perturbation (top singular directions)"
+   ],
+   "measures": "function change (output KL / loss change) per unit ||delta W||, decoded-delta rank and spectrum, decoder local Jacobian singular values, float32 vs float64 delta agreement, wall cost",
+   "question": "Is a Theta-decoded perturbation more function-relevant per unit norm than matched random, low-rank or principal-subspace perturbations?"
+  }
+ },
+ "section_19_ar_prime": {
+  "questions": [
+   "Do successful vs unsuccessful memory-utilization architectures occupy distinguishable latent regions, beyond conventional statistics and matched random projections?",
+   "Does weight-space organization change when utilization emerges (longitudinal checkpoints)?",
+   "Can learned geometry separate retention from state-transition competence?",
+   "Do optimizer choices leave distinguishable parameter organization?",
+   "Does Theta's manifold act as a useful prior when training small recurrent processors (latent-space training as in train.ipynb)?"
+  ],
+  "prerequisites": [
+   "Qualify Theta on AR-Prime tensor shapes first (Stage A/B equivalents: reproducibility, metadata, permutation, reconstruction).",
+   "Use permutation-invariant summaries or explicit unit alignment across independently trained models (B4).",
+   "Labels from behaviour measured independently (retention vs computation assays), with independent training runs as units."
+  ],
+  "caveat": "Theta's training distribution (~50k HF models, mostly <= 3B, standard architectures) is not shown to cover novel event-based recurrent architectures; treat any separation as hypothesis-generating."
+ },
+ "priorities": [
+  {
+   "rank": 1,
+   "id": "stage_G_cross_checkpoint",
+   "scope": "GDN heads only",
+   "what": "Does the v/z GDN timescale signal transfer to other hybrid-recurrent checkpoints?",
+   "why": "Only positive primary result; replicated at 1B; robust to GDN head permutations and to quantization (A2).",
+   "constraints": "Requires downloads (separate authorization); freeze a protocol first; exclude exact-zero statistics from the conventional baseline; Theta-200M."
+  },
+  {
+   "rank": 2,
+   "id": "routing_acquisition_spec",
+   "why": "P2 untestable with existing captures (95 groups; median expert in 3 groups)."
+  },
+  {
+   "rank": 3,
+   "id": "section_19_ar_prime",
+   "why": "Controlled testbed for the symmetry failure (B4) that blocks expert applications."
+  }
+ ],
+ "deprioritized": [
+  {
+   "id": "stage_G_cross_checkpoint (experts)",
+   "why": "Position sensitivity 0.53-0.74 × D_between under exact permutations."
+  },
+  {
+   "id": "section_18_latent_perturbation (Qwen4 tensors)",
+   "why": "Latent edits are not symmetry-aware; synthetic/AR-Prime only."
+  },
+  {
+   "id": "theta_3B",
+   "why": "Theta-1B did not improve P3; symmetry/metadata unchanged."
+  }
+ ],
+ "abandoned": [
+  {
+   "id": "theta_expert_atlas",
+   "why": "P1 negative (Theta R² 0.51 vs conventional 0.75; increment p = 0.39)."
+  },
+  {
+   "id": "engram_row_atlas_7x64",
+   "why": "Stage F: Theta distances do not track raw or projected-value row geometry; isolated reconstruction median R² 0.64."
+  },
+  {
+   "id": "theta_hc_sensitivity_predictor",
+   "why": "P4: ties angular error (ΔR² -0.01 [-0.11, 0.08]); orientation information is in activations, not weights."
+  }
+ ],
+ "completed_followups": [
+  {
+   "id": "gdn_timescale_followup",
+   "addendum": "PROTOCOL_ADDENDUM_A2_GDN_FOLLOWUP.md",
+   "result": "Increment sits in v (+0.059) and z (+0.047); q/k <= 0.006. Theta signal stable under Q8_0 and Q4_K (within-precision increment +0.063/+0.071; latents move <= 0.14 x D_between). Frozen stock-q4 transfer check failed via the conventional near_zero_frac (exact zeros under symmetric Q8_0); post-hoc diagnostic shows no loss without it.",
+   "results": [
+    "results/gdn_followup_roles.json",
+    "results/gdn_followup_quant.json",
+    "results/gdn_followup_quant_diagnostic.json"
+   ]
+  }
+ ]
+}

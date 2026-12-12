@@ -1,0 +1,115 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/gdn_followup.py",
+  "script_sha256": "892ad9ec4915730637e101aad9be92e6400300b7d032ae2d6a2e1e502c1d3194",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T09:31:42+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 14.38,
+   "cpu_user_seconds": 18.0,
+   "cpu_system_seconds": 1.6,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 1.164,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "protocol_sha256_at_run": "baeacf09c410b145cec3754de805cd22abf1964e097dedcd89436bfaf98900cb",
+  "addendum_a2_sha256": "411d2138974575fbb204ce863822dab9dee9e8aa705ba94fabb9164b97684e19"
+ },
+ "label": "post-hoc diagnostic; not a pre-registered test",
+ "removed_features": [
+  "q.near_zero_frac",
+  "k.near_zero_frac",
+  "v.near_zero_frac",
+  "z.near_zero_frac"
+ ],
+ "bf16_reference_r2": {
+  "theta": 0.20660401316488497,
+  "conv_no_nzf+theta": 0.26983033105686305,
+  "conv_no_nzf": 0.20116283201459628
+ },
+ "q4": {
+  "conv_feature_median_shift_in_bf16_sd_top6": {
+   "z.near_zero_frac": 82.76708030068981,
+   "v.near_zero_frac": 58.92305469484158,
+   "k.near_zero_frac": 49.146998567067556,
+   "q.near_zero_frac": 44.820570330381486,
+   "k.q50_over_std": 0.6824635025856595,
+   "v.q50_over_std": 0.6807808083141089
+  },
+  "transfer_bf16_to_quantized": {
+   "theta": {
+    "r2": 0.2066935746041887,
+    "delta_vs_bf16_reference": 8.956143930372029e-05,
+    "ci95_layer_bootstrap": [
+     -0.0005327951653450486,
+     0.000758814189202859
+    ]
+   },
+   "conv_no_nzf+theta": {
+    "r2": 0.27193474647485383,
+    "delta_vs_bf16_reference": 0.0021044154179907792,
+    "ci95_layer_bootstrap": [
+     -0.0015153958666461048,
+     0.005768027131347253
+    ]
+   },
+   "conv_no_nzf": {
+    "r2": 0.20274714322561316,
+    "delta_vs_bf16_reference": 0.0015843112110168756,
+    "ci95_layer_bootstrap": [
+     -0.0011697444082994584,
+     0.004885219294258971
+    ]
+   }
+  }
+ },
+ "rq_Q4_K": {
+  "conv_feature_median_shift_in_bf16_sd_top6": {
+   "z.near_zero_frac": 1.039460977088726,
+   "v.near_zero_frac": 0.7241669974785938,
+   "k.near_zero_frac": 0.5214535656983295,
+   "q.near_zero_frac": 0.476615739543256,
+   "q.q50_over_std": 0.4195630227535352,
+   "v.q50_over_std": 0.4032009079057308
+  },
+  "transfer_bf16_to_quantized": {
+   "theta": {
+    "r2": 0.20755703598588526,
+    "delta_vs_bf16_reference": 0.0009530228210002933,
+    "ci95_layer_bootstrap": [
+     -0.002949853707117661,
+     0.004659733828547084
+    ]
+   },
+   "conv_no_nzf+theta": {
+    "r2": 0.2723390536748097,
+    "delta_vs_bf16_reference": 0.002508722617946657,
+    "ci95_layer_bootstrap": [
+     -0.00218074721365307,
+     0.007249377109488271
+    ]
+   },
+   "conv_no_nzf": {
+    "r2": 0.20153843992848064,
+    "delta_vs_bf16_reference": 0.0003756079138843571,
+    "ci95_layer_bootstrap": [
+     -0.0014396784524379313,
+     0.0020339390898888856
+    ]
+   }
+  }
+ }
+}

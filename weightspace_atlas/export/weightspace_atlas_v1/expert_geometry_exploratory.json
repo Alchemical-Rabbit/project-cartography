@@ -1,0 +1,459 @@
+{
+ "schema": "mri.weightspace_atlas/1",
+ "section": "expert_geometry_exploratory",
+ "atlas_class": "exploratory_geometric_interpretation",
+ "evidence_class": "exploratory_interpretation",
+ "sources": [
+  {
+   "path": "weightspace_atlas/results/stage_c_expert_atlas.json",
+   "sha256": "e2ca6a8dff53e2172bf81e38b15c54a906090de3597e3fdc1a31a9a7579eeb85"
+  }
+ ],
+ "caveats": [
+  "Theta-200M latents (posterior mean); embedding = mean of valid token latents per tensor (upstream rule).",
+  "Theta was not trained on Qwen4; Qwen names are absent from its metadata store; metadata are fixed store strings (PROTOCOL \u00a73).",
+  "Pooled embeddings are not invariant to function-preserving permutations (B4 'narrow'): interpret only alongside permutation-invariant summaries.",
+  "Reconstruction R2 ~0.54 on Qwen4 expert tensors, close to a random 128-d linear code (~0.50).",
+  "Exploratory: no clustering or labelling is confirmatory; no semantic expert classes are provided."
+ ],
+ "data": {
+  "silhouette_by_layer": {
+   "theta": -0.04742146277251738,
+   "conv": 0.046653504907995594,
+   "rp": -0.019899623183961247,
+   "raw": 0.006655050198224762
+  },
+  "silhouette_by_expert_index(negative control)": {
+   "theta": -0.139594489120099,
+   "conv": -0.1608943912913183,
+   "rp": -0.1164514360708816
+  },
+  "layer_distance_matrix_theta": [
+   [
+    23.846,
+    24.39,
+    25.194,
+    24.709,
+    25.162,
+    26.57,
+    25.844,
+    30.469
+   ],
+   [
+    24.39,
+    24.01,
+    25.448,
+    25.661,
+    25.78,
+    26.896,
+    25.167,
+    30.834
+   ],
+   [
+    25.194,
+    25.448,
+    26.094,
+    25.98,
+    26.383,
+    27.648,
+    26.955,
+    30.673
+   ],
+   [
+    24.709,
+    25.661,
+    25.98,
+    24.762,
+    25.403,
+    27.115,
+    26.243,
+    30.771
+   ],
+   [
+    25.162,
+    25.78,
+    26.383,
+    25.403,
+    25.576,
+    26.973,
+    26.468,
+    30.007
+   ],
+   [
+    26.57,
+    26.896,
+    27.648,
+    27.115,
+    26.973,
+    27.776,
+    27.048,
+    30.648
+   ],
+   [
+    25.844,
+    25.167,
+    26.955,
+    26.243,
+    26.468,
+    27.048,
+    26.166,
+    30.066
+   ],
+   [
+    30.469,
+    30.834,
+    30.673,
+    30.771,
+    30.007,
+    30.648,
+    30.066,
+    29.632
+   ]
+  ],
+  "within_over_between_layer_theta": 0.9566326144184921,
+  "layer_distance_matrix_conv": [
+   [
+    8.341,
+    11.172,
+    12.518,
+    13.012,
+    13.74,
+    14.011,
+    15.689,
+    19.423
+   ],
+   [
+    11.172,
+    7.832,
+    10.716,
+    9.236,
+    11.084,
+    12.372,
+    12.707,
+    18.1
+   ],
+   [
+    12.518,
+    10.716,
+    10.503,
+    10.643,
+    11.545,
+    12.019,
+    12.822,
+    18.247
+   ],
+   [
+    13.012,
+    9.236,
+    10.643,
+    7.884,
+    10.672,
+    11.803,
+    12.641,
+    18.388
+   ],
+   [
+    13.74,
+    11.084,
+    11.545,
+    10.672,
+    10.358,
+    11.563,
+    10.917,
+    16.596
+   ],
+   [
+    14.011,
+    12.372,
+    12.019,
+    11.803,
+    11.563,
+    12.818,
+    12.693,
+    17.145
+   ],
+   [
+    15.689,
+    12.707,
+    12.822,
+    12.641,
+    10.917,
+    12.693,
+    9.244,
+    16.249
+   ],
+   [
+    19.423,
+    18.1,
+    18.247,
+    18.388,
+    16.596,
+    17.145,
+    16.249,
+    18.105
+   ]
+  ],
+  "within_over_between_layer_conv": 0.7884052247060863,
+  "layer_distance_matrix_rp": [
+   [
+    23.478,
+    24.299,
+    24.291,
+    24.807,
+    26.69,
+    26.016,
+    27.198,
+    30.071
+   ],
+   [
+    24.299,
+    23.768,
+    25.164,
+    25.058,
+    27.095,
+    26.918,
+    27.593,
+    30.42
+   ],
+   [
+    24.291,
+    25.164,
+    24.571,
+    25.03,
+    27.304,
+    26.555,
+    27.619,
+    30.758
+   ],
+   [
+    24.807,
+    25.058,
+    25.03,
+    24.538,
+    26.921,
+    26.725,
+    27.684,
+    30.716
+   ],
+   [
+    26.69,
+    27.095,
+    27.304,
+    26.921,
+    28.392,
+    28.012,
+    29.518,
+    32.279
+   ],
+   [
+    26.016,
+    26.918,
+    26.555,
+    26.725,
+    28.012,
+    27.281,
+    28.305,
+    31.308
+   ],
+   [
+    27.198,
+    27.593,
+    27.619,
+    27.684,
+    29.518,
+    28.305,
+    28.79,
+    32.258
+   ],
+   [
+    30.071,
+    30.42,
+    30.758,
+    30.716,
+    32.279,
+    31.308,
+    32.258,
+    33.438
+   ]
+  ],
+  "within_over_between_layer_rp": 0.9655960990338495,
+  "role_pairing_accuracy_16way(chance 0.0625)": {
+   "gate->up": {
+    "theta": 0.2421875,
+    "conv": 0.484375,
+    "rp": 0.0859375,
+    "row_aligned_cosine_baseline": 1.0
+   },
+   "gate->down": {
+    "theta": 0.0625,
+    "conv": 0.2265625,
+    "rp": 0.046875
+   },
+   "up->down": {
+    "theta": 0.09375,
+    "conv": 0.234375,
+    "rp": 0.109375
+   }
+  },
+  "shared_vs_routed": {
+   "1": {
+    "shared_to_routed_centroid_over_median_routed": 2.2497795869169335,
+    "conv_shared_to_routed_centroid_over_median_routed": 18.883491567291404
+   },
+   "7": {
+    "shared_to_routed_centroid_over_median_routed": 3.120748244821084,
+    "conv_shared_to_routed_centroid_over_median_routed": 16.066754143988994
+   },
+   "13": {
+    "shared_to_routed_centroid_over_median_routed": 1.5621064466779837,
+    "conv_shared_to_routed_centroid_over_median_routed": 6.7246331027995225
+   },
+   "19": {
+    "shared_to_routed_centroid_over_median_routed": 3.235329780317156,
+    "conv_shared_to_routed_centroid_over_median_routed": 22.354467003943714
+   },
+   "24": {
+    "shared_to_routed_centroid_over_median_routed": 2.854910753599243,
+    "conv_shared_to_routed_centroid_over_median_routed": 23.77617900882404
+   },
+   "28": {
+    "shared_to_routed_centroid_over_median_routed": 2.534984595430717,
+    "conv_shared_to_routed_centroid_over_median_routed": 8.105011671096964
+   },
+   "34": {
+    "shared_to_routed_centroid_over_median_routed": 3.740630857738942,
+    "conv_shared_to_routed_centroid_over_median_routed": 33.64684277856992
+   },
+   "39": {
+    "shared_to_routed_centroid_over_median_routed": 2.973184934482175,
+    "conv_shared_to_routed_centroid_over_median_routed": 8.697720288032189
+   }
+  },
+  "outlier_score_spearman_theta_vs_conv": 0.7089475370811207,
+  "top_theta_outliers": [
+   {
+    "layer": 19,
+    "expert": 13,
+    "z_theta": 3.7922523693443324,
+    "z_conv": 3.644205974617569
+   },
+   {
+    "layer": 7,
+    "expert": 28,
+    "z_theta": 3.405169320928769,
+    "z_conv": 1.7701967674553034
+   },
+   {
+    "layer": 24,
+    "expert": 67,
+    "z_theta": 3.3046007253396326,
+    "z_conv": 2.5157827815975016
+   },
+   {
+    "layer": 28,
+    "expert": 210,
+    "z_theta": 2.5049797339557265,
+    "z_conv": 2.4740677213773212
+   },
+   {
+    "layer": 34,
+    "expert": 68,
+    "z_theta": 2.0809438366012727,
+    "z_conv": 1.6857615428434147
+   }
+  ],
+  "theta_pc_top_conventional_correlates": [
+   {
+    "pc": 1,
+    "var_share": 0.1986380088918308,
+    "top": [
+     [
+      "gate.rownorm_cv",
+      0.922
+     ],
+     [
+      "up.rownorm_cv",
+      0.888
+     ],
+     [
+      "gate.rownorm_q95_rel",
+      0.885
+     ],
+     [
+      "gate.rownorm_q05_rel",
+      0.884
+     ],
+     [
+      "down.frac_gt3sd",
+      0.868
+     ]
+    ],
+    "abs_spearman_with_layer_rank": 0.38914180325868414
+   },
+   {
+    "pc": 2,
+    "var_share": 0.08398691427211571,
+    "top": [
+     [
+      "down.rownorm_q95_rel",
+      0.571
+     ],
+     [
+      "down.rownorm_cv",
+      0.52
+     ],
+     [
+      "down.absmean_log",
+      0.509
+     ],
+     [
+      "down.rownorm_mean_log",
+      0.503
+     ],
+     [
+      "up.colnorm_q05_rel",
+      0.463
+     ]
+    ],
+    "abs_spearman_with_layer_rank": 0.3498308219477523
+   },
+   {
+    "pc": 3,
+    "var_share": 0.06694753496280488,
+    "top": [
+     [
+      "up.rownorm_mean_log",
+      0.778
+     ],
+     [
+      "up.std_log",
+      0.767
+     ],
+     [
+      "up.fro_log",
+      0.767
+     ],
+     [
+      "up.absmean_log",
+      0.767
+     ],
+     [
+      "gate.rownorm_mean_log",
+      0.764
+     ]
+    ],
+    "abs_spearman_with_layer_rank": 0.31734850875186504
+   }
+  ],
+  "theta_top8pc_r2_from_conventional_cv": [
+   0.9193355886029999,
+   0.7417509365592134,
+   0.9130274319651956,
+   -0.15426589532496782,
+   -0.04611368258372206,
+   0.426634994386456,
+   0.15470167234597354,
+   0.0012748900293847454
+  ]
+ }
+}

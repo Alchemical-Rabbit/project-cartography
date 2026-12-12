@@ -1,0 +1,87 @@
+{
+ "manifest": "theta_source/1",
+ "upstream": "github.com/weightspacelabs/theta",
+ "commit": "c9470aa79ac184383f16e84f5997c61d884c8668",
+ "license": "MIT (vendor/theta_core/LICENSE)",
+ "vendored": [
+  {
+   "path": "vendor/theta_core/__init__.py",
+   "sha256": "47086443d4bc31e2f01ded085f544589d5359b16fec3c38d7a621fe9785dfd1d"
+  },
+  {
+   "path": "vendor/theta_core/lape.py",
+   "sha256": "46190bc89de48f5652969455ed5576fb031ead733664bc0e9166223e9c2a51d0"
+  },
+  {
+   "path": "vendor/theta_core/model/__init__.py",
+   "sha256": "00cbda81e2df28894918421c6d61c36af73fb40e51253586ba754040d2707fbd"
+  },
+  {
+   "path": "vendor/theta_core/model/autoencoder.py",
+   "sha256": "55f8262f37725b5412fa5795e23dd84abf8e0c2f24b0c0db5c537668599394bd"
+  },
+  {
+   "path": "vendor/theta_core/model/conditioning.py",
+   "sha256": "3e40a8fca2abc74da1608191af6dc8ad94921b0f910db02ff44c48b8ecefee64"
+  },
+  {
+   "path": "vendor/theta_core/model/gpt_transformer.py",
+   "sha256": "bee71c3f4b1e4b602816536414740eea12ed8ea6618f8977f06988e4d77cbb7a"
+  },
+  {
+   "path": "vendor/theta_core/model/position.py",
+   "sha256": "87cc72d87f6e72da4937c8d4e6243dbfb48c128e977beb9add3e73c26f50335e"
+  },
+  {
+   "path": "vendor/theta_core/model/sampler.py",
+   "sha256": "447422afc1a3282e753db99b85a8b13957ecb219677c779b247752f04b60802b"
+  },
+  {
+   "path": "vendor/theta_core/model/transformer.py",
+   "sha256": "f00d10d840eb21b2145c32c99cf99059d88371afb3b229b1160a46cd0b32030a"
+  },
+  {
+   "path": "vendor/theta_core/prompt.py",
+   "sha256": "dd540a024f46761b64a4282e516c9009d73b02b031ff29dc86ee598a336fcf2d"
+  },
+  {
+   "path": "vendor/theta_core/tokenizer.py",
+   "sha256": "b5500466502eb8691ea34357bafb6da3812c78a5ddf9b2fae00ec4c1bfaa998c"
+  },
+  {
+   "path": "vendor/theta_core/windowing.py",
+   "sha256": "547384dec00fb947a4b6be29392089b7db239323e1729ebca9430d69e44be07d"
+  }
+ ],
+ "not_vendored": {
+  "configuration.py / modeling.py / pipeline_weight_space.py": "transformers / diffusers / hf_hub_download wrappers; not needed for offline encode/decode"
+ },
+ "vendored_md_sha256": "a05a999e0f0f06871967b11602a4f1b53fc81409164ccca9dfe89c8ba80a5bc9",
+ "provenance": {
+  "script": "weightspace_atlas/scripts/manifests.py",
+  "script_sha256": "2707953317847c239571903c2cebb670db51fa0e1479668cff11ccfbadd67664",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T09:33:26+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 3.33,
+   "cpu_user_seconds": 3.8,
+   "cpu_system_seconds": 0.5,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.227,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16
+ }
+}

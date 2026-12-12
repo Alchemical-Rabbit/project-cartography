@@ -1,0 +1,34 @@
+{
+ "schema": "mri.weightspace_atlas/1",
+ "section": "gdn_taxonomy_exploratory",
+ "atlas_class": "exploratory_geometric_interpretation",
+ "evidence_class": "exploratory_interpretation",
+ "sources": [
+  {
+   "path": "weightspace_atlas/results/stage_d_gdn.json",
+   "sha256": "110eab26d23729067ebfd3334cf90683c8fa4bb5d216ab5a004c4bf960cacfe7"
+  }
+ ],
+ "caveats": [
+  "k-means k=4 fixed in advance; no cluster is a semantic class."
+ ],
+ "data": {
+  "exploratory_taxonomy_kmeans4_strict": {
+   "theta": {
+    "ami_with_h0_quartile": 0.018138146705496374,
+    "ami_with_layer": 0.1811969422901537,
+    "ami_with_key_head_parity(j<16)": -0.0011652294151035954
+   },
+   "conv": {
+    "ami_with_h0_quartile": 0.03815694936711288,
+    "ami_with_layer": 0.18725983981667935,
+    "ami_with_key_head_parity(j<16)": -0.0015698015995041158
+   },
+   "rp": {
+    "ami_with_h0_quartile": 0.013747928570335483,
+    "ami_with_layer": 0.30968259774213575,
+    "ami_with_key_head_parity(j<16)": -0.0009106952511959455
+   }
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/gguf_adapter.py",
+  "script_sha256": "2d4606c092383c7cfcc3ff70b53fe6748369dbce9effba3f2f3862e315b981f1",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T06:25:47+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 15.17,
+   "cpu_user_seconds": 18.2,
+   "cpu_system_seconds": 1.6,
+   "peak_rss_gib": 6.615,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 32,
+  "protocol_sha256": "f5355d992f9c52db848b5b04f771fefc496a42e32eca3d3febde86c224a5bc94"
+ },
+ "checks": {
+  "expert_vs_carto_bf16_gate": true,
+  "expert_vs_carto_bf16_up": true,
+  "expert_vs_carto_bf16_down": true,
+  "expert_vs_carto_q4_gate": true,
+  "expert_vs_carto_q4_up": true,
+  "expert_vs_carto_q4_down": true,
+  "expert_vs_hf_gate": true,
+  "expert_vs_hf_up": true,
+  "expert_vs_hf_down": true,
+  "shared_vs_hf_gate": true,
+  "shared_vs_hf_up": true,
+  "shared_vs_hf_down": true,
+  "gdn_v_rows_hf_interleave": true,
+  "gdn_z_rows_hf_interleave": true,
+  "gdn_alpha_rows_hf_interleave": true,
+  "gdn_beta_rows_hf_interleave": true,
+  "gdn_qk_rows_identity": true,
+  "gdn_ssm_a_vs_minus_exp_A_log_interleaved_max_rel": 4.92580416903814e-08,
+  "gdn_native_key_head_rule": "value head j uses key head j % 16 (ggml-cpu ops.cpp gated_delta_net: iq1 = iv1 % neq1)",
+  "gdn_hf_semantics": "HF value head h uses key head h // 2 (repeat_interleave); hf_value_head(j) // 2 == j % 16 for all j: True",
+  "gdn_beta_alpha_vs_carto": true,
+  "hc_inject_vs_hf": true,
+  "hc_inject_vs_carto_hc_weights": true,
+  "hc_inject_rq_Q8_0_equals_stock_q4": true,
+  "expert_native_compute_equal_hf_chunk_order": true,
+  "byte_provenance_example": [
+   {
+    "unit": "L19.E1",
+    "component": "routed_expert",
+    "role": "gate",
+    "layer": 19,
+    "gguf_name": "blk.19.ffn_gate_exps.weight",
+    "hf_name": "model.language_model.layers.19.mlp.experts.gate_up_proj[1][:512]",
+    "rows": [
+     512,
+     1024
+    ],
+    "logical_shape": [
+     512,
+     2048
+    ],
+    "precision": "q4",
+    "ggml_type": "Q4_K",
+    "file": "Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    "byte_range": [
+     5964039264,
+     5964629088
+    ],
+    "expert": 1,
+    "value_head": null,
+    "key_head": null,
+    "normalization": "none (raw dequantized values; Theta applies none)",
+    "notes": {}
+   },
+   {
+    "unit": "L19.E1",
+    "component": "routed_expert",
+    "role": "up",
+    "layer": 19,
+    "gguf_name": "blk.19.ffn_up_exps.weight",
+    "hf_name": "model.language_model.layers.19.mlp.experts.gate_up_proj[1][512:]",
+    "rows": [
+     512,
+     1024
+    ],
+    "logical_shape": [
+     512,
+     2048
+    ],
+    "precision": "q4",
+    "ggml_type": "Q4_K",
+    "file": "Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    "byte_range": [
+     6115034208,
+     6115624032
+    ],
+    "expert": 1,
+    "value_head": null,
+    "key_head": null,
+    "normalization": "none (raw dequantized values; Theta applies none)",
+    "notes": {}
+   },
+   {
+    "unit": "L19.E1",
+    "component": "routed_expert",
+    "role": "down",
+    "layer": 19,
+    "gguf_name": "blk.19.ffn_down_exps.weight",
+    "hf_name": "model.language_model.layers.19.mlp.experts.down_proj[1]",
+    "rows": [
+     2048,
+     4096
+    ],
+    "logical_shape": [
+     2048,
+     512
+    ],
+    "precision": "q4",
+    "ggml_type": "Q5_K",
+    "file": "Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    "byte_range": [
+     16349267040,
+     16349987936
+    ],
+    "expert": 1,
+    "value_head": null,
+    "key_head": null,
+    "normalization": "none (raw dequantized values; Theta applies none)",
+    "notes": {}
+   }
+  ]
+ },
+ "all_boolean_checks_pass": true,
+ "failed": []
+}

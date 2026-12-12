@@ -1,0 +1,195 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/gpu_benchmark.py",
+  "script_sha256": "173357db1f82d8be9b4559cc0e50b600b558b4bad9671650362cc22c51a7c33e",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T08:36:45+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 351.0,
+   "cpu_user_seconds": 996.1,
+   "cpu_system_seconds": 8.6,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 7.857,
+   "threads": 4,
+   "device": "cuda",
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "gpu_peak_allocated_gib": 4.819
+  },
+  "torch": "2.15.0+cu132",
+  "torch_threads": 4,
+  "protocol_sha256": "f5355d992f9c52db848b5b04f771fefc496a42e32eca3d3febde86c224a5bc94",
+  "addendum_sha256": "6bd8b16e31a3ad7d95a1511b3cef6187d9a059a86f77721c8c273f82368ad375"
+ },
+ "device": "NVIDIA GeForce RTX 4090",
+ "torch": "2.15.0+cu132",
+ "cuda_runtime": "13.2",
+ "float32_matmul_precision": "highest",
+ "deterministic_algorithms": true,
+ "model_load_seconds": 8.386047124862671,
+ "batch_size": 1,
+ "layers": {
+  "0": {
+   "seconds": 3.3821887969970703,
+   "windows": 49
+  },
+  "1": {
+   "seconds": 3.371345043182373,
+   "windows": 49
+  },
+  "2": {
+   "seconds": 3.375478982925415,
+   "windows": 49
+  },
+  "4": {
+   "seconds": 3.3864479064941406,
+   "windows": 49
+  },
+  "5": {
+   "seconds": 3.383355140686035,
+   "windows": 49
+  },
+  "6": {
+   "seconds": 3.388859748840332,
+   "windows": 49
+  },
+  "8": {
+   "seconds": 3.37003231048584,
+   "windows": 49
+  },
+  "9": {
+   "seconds": 3.3871121406555176,
+   "windows": 49
+  },
+  "10": {
+   "seconds": 3.385558843612671,
+   "windows": 49
+  },
+  "12": {
+   "seconds": 3.394357442855835,
+   "windows": 49
+  },
+  "13": {
+   "seconds": 3.3869545459747314,
+   "windows": 49
+  },
+  "14": {
+   "seconds": 3.3802804946899414,
+   "windows": 49
+  },
+  "16": {
+   "seconds": 3.388491153717041,
+   "windows": 49
+  },
+  "17": {
+   "seconds": 3.3740408420562744,
+   "windows": 49
+  },
+  "18": {
+   "seconds": 3.3885655403137207,
+   "windows": 49
+  },
+  "20": {
+   "seconds": 3.3715643882751465,
+   "windows": 49
+  },
+  "21": {
+   "seconds": 3.3901593685150146,
+   "windows": 49
+  },
+  "22": {
+   "seconds": 3.391942262649536,
+   "windows": 49
+  },
+  "24": {
+   "seconds": 3.3888180255889893,
+   "windows": 49
+  },
+  "25": {
+   "seconds": 3.3881120681762695,
+   "windows": 49
+  },
+  "26": {
+   "seconds": 3.376535415649414,
+   "windows": 49
+  },
+  "28": {
+   "seconds": 3.373446464538574,
+   "windows": 49
+  },
+  "29": {
+   "seconds": 3.3422186374664307,
+   "windows": 49
+  },
+  "30": {
+   "seconds": 3.367884874343872,
+   "windows": 49
+  },
+  "32": {
+   "seconds": 3.3687386512756348,
+   "windows": 49
+  },
+  "33": {
+   "seconds": 3.3708107471466064,
+   "windows": 49
+  },
+  "34": {
+   "seconds": 3.3652243614196777,
+   "windows": 49
+  },
+  "36": {
+   "seconds": 3.3950819969177246,
+   "windows": 49
+  },
+  "37": {
+   "seconds": 3.3564579486846924,
+   "windows": 49
+  },
+  "38": {
+   "seconds": 3.3826467990875244,
+   "windows": 49
+  },
+  "8_permk": {
+   "seconds": 3.405721426010132,
+   "windows": 49
+  },
+  "8_permv": {
+   "seconds": 3.385556221008301,
+   "windows": 49
+  },
+  "8_zerolape": {
+   "seconds": 3.402209758758545,
+   "windows": 49
+  },
+  "24_permk": {
+   "seconds": 3.4148247241973877,
+   "windows": 49
+  },
+  "24_permv": {
+   "seconds": 3.401567220687866,
+   "windows": 49
+  },
+  "24_zerolape": {
+   "seconds": 3.389742374420166,
+   "windows": 49
+  }
+ },
+ "warmup_seconds_2_windows": 0.27776026725769043,
+ "Q1_gpu_repeat_max_abs_diff": 0.0,
+ "Q1_gpu_s_per_window": 0.0687125994234669,
+ "layer8_batch8_s_per_window": 0.06537725000965353,
+ "layer8_batch8_vs_batch1_max_abs_diff": 0.03071129322052002,
+ "total_encode_seconds": 121.77233266830444,
+ "total_windows": 1764,
+ "s_per_window": 0.0690319346192202
+}

@@ -1,0 +1,288 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/stage_a_contract.py",
+  "script_sha256": "987dfb1384eaf21206ab9d87342c4c4a6a268d8d95d0ca75b0451521ddccce82",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T06:29:24+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 79.3,
+   "cpu_user_seconds": 740.5,
+   "cpu_system_seconds": 80.4,
+   "peak_rss_gib": 3.99,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "protocol_sha256": "f5355d992f9c52db848b5b04f771fefc496a42e32eca3d3febde86c224a5bc94"
+ },
+ "theta": {
+  "size": "200M",
+  "repo": "weightspacelabs/theta-200M",
+  "revision": "1ca50ef01360affdefa2f704371f9d51ba7291d8",
+  "d_model": 1024,
+  "num_layers": 8,
+  "model_sha256": "b0cf54a408762e83673edb3308c3c2f752a840911eecf8090d5d78cdd1c12bbc",
+  "n_params": 216198784,
+  "lape_store_strings": 1589944,
+  "preprocessing/lape.safetensors": "cec11468762c75ee42fb50ecc1a275e3705b546671613ec472113d44dc173178",
+  "preprocessing/lape_index.json": "b654ac413a57ae8324119bc1677ed066efb83c6dc8bc9f43325d25a91784d535"
+ },
+ "A1_tokenization": {
+  "(5,)": {
+   "n_tokens": 1,
+   "mode": "wide",
+   "valid_values_per_token": [
+    5
+   ],
+   "rows": 1,
+   "col_chunks": 1,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 1
+  },
+  "(7, 2)": {
+   "n_tokens": 1,
+   "mode": "packed",
+   "valid_values_per_token": [
+    14
+   ],
+   "rows": 1,
+   "col_chunks": 1,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 1
+  },
+  "(3, 300)": {
+   "n_tokens": 6,
+   "mode": "wide",
+   "valid_values_per_token": [
+    44,
+    256
+   ],
+   "rows": 3,
+   "col_chunks": 2,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 1
+  },
+  "(2, 3, 4, 4)": {
+   "n_tokens": 2,
+   "mode": "wide",
+   "valid_values_per_token": [
+    48
+   ],
+   "rows": 2,
+   "col_chunks": 1,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 1
+  },
+  "(2, 256)": {
+   "n_tokens": 2,
+   "mode": "wide",
+   "valid_values_per_token": [
+    256
+   ],
+   "rows": 2,
+   "col_chunks": 1,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 1
+  },
+  "(1, 128)": {
+   "n_tokens": 1,
+   "mode": "wide",
+   "valid_values_per_token": [
+    128
+   ],
+   "rows": 1,
+   "col_chunks": 1,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 1
+  },
+  "(512, 2048)": {
+   "n_tokens": 4096,
+   "mode": "wide",
+   "valid_values_per_token": [
+    256
+   ],
+   "rows": 512,
+   "col_chunks": 8,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 2
+  },
+  "(2048, 512)": {
+   "n_tokens": 4096,
+   "mode": "wide",
+   "valid_values_per_token": [
+    256
+   ],
+   "rows": 2048,
+   "col_chunks": 2,
+   "baseline_tokenizer_identical": true,
+   "n_windows": 2
+  }
+ },
+ "A2_windows": {
+  "tensor_a_tokens": 1500,
+  "tensor_b_tokens": 1500,
+  "n_windows": 2,
+  "window0_contains_tensors": [
+   0,
+   1
+  ],
+  "a_latents_change_when_b_changes_rel": 0.2130531059829972,
+  "window1_b_tokens_rows_ge": 274,
+  "window0_unchanged_when_only_window1_content_changes": true
+ },
+ "A3_positions": {
+  "tensor_index_column_ignored": true,
+  "row_shift_100_rel_change": 0.39946327620216393,
+  "col_shift_3_rel_change": 0.23075279632423606,
+  "pos_columns_used": [
+   1,
+   2
+  ]
+ },
+ "A5_padding": {
+  "half_padded_row_equals_explicit_zero_columns": true,
+  "attention_mask_in_encoder": false,
+  "note": "SelfAttention calls scaled_dot_product_attention without a mask; window padding tokens (zeros, positions continuing the last row) are attended to by real tokens.",
+  "same_tokens_padded_window_vs_filled_window_rel_change": 0.46934889227610443
+ },
+ "A4_lape": {
+  "generic_vs_zero_rel_token_latent_change": 0.17193490594360375,
+  "generic_vs_wrong_role_string_rel": 0.11792446231425109,
+  "pooled_generic_vs_zero_dist": 0.13509434461593628,
+  "pooled_norm_generic": 0.3743520677089691,
+  "lape_dropout_in_training": 0.0,
+  "learned_null_for_lape": false,
+  "zero_vector_accepted_by_normalizer": true
+ },
+ "A6_normalization": {
+  "scale2_rel_token_latent_change": 0.3584136584374597,
+  "shift_0.01_rel_token_latent_change": 0.19912437360347895,
+  "recon_gate": {
+   "rel_err": 0.6787362368509774,
+   "cos": 0.7348368586659373,
+   "r2": 0.5393149050695472,
+   "rms_orig": 0.026885157105727347,
+   "rms_rec": 0.019061292991957732
+  },
+  "recon_2x_gate_vs_2x": {
+   "rel_err": 0.6765713344249399,
+   "cos": 0.7364795599274276,
+   "r2": 0.5422490278306167,
+   "rms_orig": 0.053770314211454694,
+   "rms_rec": 0.03894018757083509
+  }
+ },
+ "A7_determinism": {
+  "repeat_bitwise_equal_bs8_vs_bs1": true,
+  "max_abs_diff": 0.0,
+  "sampler": "posterior mean (sampler.fc_mean); fc_std loaded, never evaluated"
+ },
+ "A10_reconstruction_real_expert_L19_E1": {
+  "gate": {
+   "rel_err": 0.6787362368509774,
+   "cos": 0.7348368586659373,
+   "r2": 0.5393149050695472,
+   "rms_orig": 0.026885157105727347,
+   "rms_rec": 0.019061292991957732
+  },
+  "up": {
+   "rel_err": 0.6790537504750769,
+   "cos": 0.7345950750283111,
+   "r2": 0.5388858777347434,
+   "rms_orig": 0.026977116653500974,
+   "rms_rec": 0.019081458813715146
+  },
+  "down": {
+   "rel_err": 0.6817588575283112,
+   "cos": 0.7322335741580045,
+   "r2": 0.535203930450578,
+   "rms_orig": 0.02648275798361164,
+   "rms_rec": 0.01857053627159831
+  }
+ },
+ "A9_cost": {
+  "grid": [
+   {
+    "threads": 8,
+    "batch": 1,
+    "encode_s_per_window": 0.686,
+    "encode_wall_incl_windowing_s_per_window": 0.687
+   },
+   {
+    "threads": 8,
+    "batch": 4,
+    "encode_s_per_window": 0.859,
+    "encode_wall_incl_windowing_s_per_window": 0.859
+   },
+   {
+    "threads": 8,
+    "batch": 8,
+    "encode_s_per_window": 0.852,
+    "encode_wall_incl_windowing_s_per_window": 0.852,
+    "decode_s_per_window": 1.018
+   },
+   {
+    "threads": 16,
+    "batch": 1,
+    "encode_s_per_window": 0.411,
+    "encode_wall_incl_windowing_s_per_window": 0.412
+   },
+   {
+    "threads": 16,
+    "batch": 4,
+    "encode_s_per_window": 0.544,
+    "encode_wall_incl_windowing_s_per_window": 0.545
+   },
+   {
+    "threads": 16,
+    "batch": 8,
+    "encode_s_per_window": 0.56,
+    "encode_wall_incl_windowing_s_per_window": 0.56,
+    "decode_s_per_window": 0.687
+   }
+  ],
+  "encoder_gflop_per_window_200M": 549.8,
+  "projection_by_size": {
+   "200M": {
+    "encoder_gflop_per_window": 549.8,
+    "projected_s_per_window_at_16_threads": 0.56,
+    "model_bytes": 864820232
+   },
+   "1B": {
+    "encoder_gflop_per_window": 2267.7,
+    "projected_s_per_window_at_16_threads": 2.31,
+    "model_bytes": 3769948720
+   },
+   "3B": {
+    "encoder_gflop_per_window": 7215.5,
+    "projected_s_per_window_at_16_threads": 7.35,
+    "model_bytes": 13069345312
+   }
+  },
+  "peak_rss_gib": 3.99
+ },
+ "summary": {
+  "token": "256 consecutive values of one row (row = shape[0] slice); rows > 2 wide are split into ceil(width/256) tokens with zero padding; tensors <= 2 wide are flattened and packed",
+  "latent_per_token": 128,
+  "window_tokens": 2048,
+  "window_scalars": 524288,
+  "window_crosses_tensor_boundaries": true,
+  "windows_independent": true,
+  "positional_code": "projected sinusoid of (row, column-chunk) within the tensor; tensor index unused",
+  "tensor_name_and_shape": "only via the per-tensor LAPE vector (Qwen3-Embedding-8B of 'name: <key>, shape: <shape>')",
+  "normalization": "none before encoding",
+  "attention_mask": "none (padding and padded columns are attended to as zeros)",
+  "posterior": "mean (deterministic)",
+  "architectures": "any state dict of floating tensors is tokenizable; LAPE is mandatory (dropout 0, no learned null). Qwen4 names are absent from the 1.59M-string bundled store, so Qwen4 needs custom metadata (here: fixed store strings, PROTOCOL.md \u00a73)."
+ }
+}

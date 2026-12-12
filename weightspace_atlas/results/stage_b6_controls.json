@@ -1,0 +1,117 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/stage_b_controls.py",
+  "script_sha256": "f2361c7772651172a0fa560e1eab6ddbb4cbe06ddf0b5ae9989568d7f9092386",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T06:57:49+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 170.4,
+   "cpu_user_seconds": 2321.9,
+   "cpu_system_seconds": 70.1,
+   "peak_rss_gib": 2.83,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "protocol_sha256": "f5355d992f9c52db848b5b04f771fefc496a42e32eca3d3febde86c224a5bc94"
+ },
+ "kinds": [
+  "gaussian",
+  "entry_shuffled",
+  "row_shuffled",
+  "col_shuffled",
+  "spectrum_preserving"
+ ],
+ "units": [
+  "L19.E13",
+  "L19.E23",
+  "L19.E28",
+  "L19.E31",
+  "L34.E13",
+  "L34.E23",
+  "L34.E28",
+  "L34.E31"
+ ],
+ "by_kind": {
+  "gaussian": {
+   "theta": {
+    "displacement_ratio_to_D_between": 1.2168952275185956,
+    "loo_real_vs_control_acc": 0.9375
+   },
+   "conv": {
+    "displacement_ratio_to_D_between": 1.7320989826477247,
+    "loo_real_vs_control_acc": 0.9375
+   },
+   "rp": {
+    "displacement_ratio_to_D_between": 0.9037780359932928,
+    "loo_real_vs_control_acc": 0.6875
+   }
+  },
+  "entry_shuffled": {
+   "theta": {
+    "displacement_ratio_to_D_between": 1.1395660634714584,
+    "loo_real_vs_control_acc": 0.9375
+   },
+   "conv": {
+    "displacement_ratio_to_D_between": 1.4047373695960204,
+    "loo_real_vs_control_acc": 0.9375
+   },
+   "rp": {
+    "displacement_ratio_to_D_between": 0.8969643525189306,
+    "loo_real_vs_control_acc": 0.8125
+   }
+  },
+  "row_shuffled": {
+   "theta": {
+    "displacement_ratio_to_D_between": 0.443217383473232,
+    "loo_real_vs_control_acc": 0.5625
+   },
+   "conv": {
+    "displacement_ratio_to_D_between": 4.928560809893633e-15,
+    "loo_real_vs_control_acc": 0.5625
+   },
+   "rp": {
+    "displacement_ratio_to_D_between": 2.0301922123447675e-15,
+    "loo_real_vs_control_acc": 0.625
+   }
+  },
+  "col_shuffled": {
+   "theta": {
+    "displacement_ratio_to_D_between": 0.7987733235102695,
+    "loo_real_vs_control_acc": 0.5
+   },
+   "conv": {
+    "displacement_ratio_to_D_between": 4.191810659175305e-15,
+    "loo_real_vs_control_acc": 0.4375
+   },
+   "rp": {
+    "displacement_ratio_to_D_between": 1.13262617183904,
+    "loo_real_vs_control_acc": 0.625
+   }
+  },
+  "spectrum_preserving": {
+   "theta": {
+    "displacement_ratio_to_D_between": 1.165590482949174,
+    "loo_real_vs_control_acc": 0.9375
+   },
+   "conv": {
+    "displacement_ratio_to_D_between": 0.9630610915595439,
+    "loo_real_vs_control_acc": 0.9375
+   },
+   "rp": {
+    "displacement_ratio_to_D_between": 0.8838142406044069,
+    "loo_real_vs_control_acc": 0.8125
+   }
+  }
+ }
+}

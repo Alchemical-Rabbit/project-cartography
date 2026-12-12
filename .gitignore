@@ -13,3 +13,8 @@ __pycache__/
 
 # External-checkpoint addendum: downloaded third-party bytes (untrusted, re-fetchable)
 /external_checkpoint/external/
+
+# Cartography III: third-party Theta source/weights and derived latent caches (untrusted / regenerable)
+/weightspace_atlas/external/
+/weightspace_atlas/.venv/
+/weightspace_atlas/.venv-gpu/

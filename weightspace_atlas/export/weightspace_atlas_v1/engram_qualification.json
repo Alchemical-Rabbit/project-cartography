@@ -1,0 +1,321 @@
+{
+ "schema": "mri.weightspace_atlas/1",
+ "section": "engram_qualification",
+ "atlas_class": "instrument_qualification",
+ "evidence_class": "descriptive_statistic",
+ "sources": [
+  {
+   "path": "weightspace_atlas/results/stage_f_engram.json",
+   "sha256": "900d733b0c4ce6a67a2f1bf895330a31243049909333ea941d4cdd42c1fea4b9"
+  }
+ ],
+ "caveats": [],
+ "data": {
+  "mode": "contract-only (PROTOCOL \u00a78 baseline stop): 16 frequent-bigram + 16 rare-trigram rows",
+  "populations_defined": {
+   "frequent_bigram": {
+    "n": 64,
+    "heads": [
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "rows_first8": [
+     6837429,
+     14635732,
+     20053989,
+     31729863,
+     43501839,
+     58149289,
+     63335341,
+     70039195
+    ]
+   },
+   "rare_trigram": {
+    "n": 64,
+    "heads": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     11,
+     8,
+     4,
+     8,
+     11,
+     5,
+     9,
+     8
+    ],
+    "rows_first8": [
+     80622379,
+     80914282,
+     82415173,
+     82726470,
+     83903834,
+     84757015,
+     85324057,
+     86412491
+    ]
+   },
+   "ple25_retained": {
+    "n": 64,
+    "heads": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rows_first8": [
+     631383,
+     3282164,
+     6723328,
+     7808857,
+     13149862,
+     14204166,
+     15818240,
+     19888969
+    ]
+   },
+   "ple25_omitted": {
+    "n": 64,
+    "heads": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "rows_first8": [
+     1201840,
+     2289809,
+     7062397,
+     7337145,
+     16526124,
+     19592921,
+     19717808,
+     19765234
+    ]
+   },
+   "binding_python": {
+    "n": 64,
+    "heads": [
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "rows_first8": [
+     4268871,
+     11663851,
+     29424706,
+     37046314,
+     46211656,
+     50658699,
+     64917728,
+     73103962
+    ]
+   },
+   "lexical_variant_js": {
+    "n": 64,
+    "heads": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "rows_first8": [
+     3242029,
+     12860325,
+     21181555,
+     32600243,
+     44171265,
+     53244224,
+     60461414,
+     71556592
+    ]
+   },
+   "matched_random_used": {
+    "n": 64,
+    "heads": [
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "rows_first8": [
+     1746418,
+     2154322,
+     2894635,
+     4103301,
+     4694907,
+     5306309,
+     6952852,
+     8181908
+    ]
+   }
+  },
+  "geometry": "isolated: each row its own (1x128) tensor and window; zero LAPE primary",
+  "rows_encoded": {
+   "frequent_bigram": [
+    6837429,
+    14635732,
+    20053989,
+    31729863,
+    43501839,
+    58149289,
+    63335341,
+    70039195,
+    17054786,
+    708186,
+    24034234,
+    39434235,
+    44975811,
+    52267047,
+    64526762,
+    77779408
+   ],
+   "rare_trigram": [
+    80622379,
+    80914282,
+    82415173,
+    82726470,
+    83903834,
+    84757015,
+    85324057,
+    86412491,
+    86500424,
+    87981701,
+    89340373,
+    91565064,
+    91893172,
+    92796772,
+    96025724,
+    98712019
+   ]
+  },
+  "pairwise_distance_spearman": {
+   "theta_vs_raw_euclid": 0.13699243358489158,
+   "theta_vs_raw_cosine": 0.6218657988989655,
+   "theta_vs_raw_head_centred": 0.1314387793033863,
+   "theta_vs_projected_value": 0.0343351408549046,
+   "raw_vs_projected_value": 0.9079510297365818,
+   "rp_vs_raw_euclid": 0.9343418280946676
+  },
+  "pairwise_distance_spearman_within_head_median": {
+   "theta_vs_raw": 0.4790764790764792,
+   "theta_vs_projected_value": 0.583910533910534,
+   "raw_vs_projected_value": 0.9650793650793653
+  },
+  "theta_norm_vs_row_norm_spearman": -0.219574780058651,
+  "lape_zero_vs_embed_tokens": {
+   "string": "name: model.embed_tokens.weight, shape: (128256, 128)",
+   "median_displacement_over_median_between_row": 0.015184448716142326
+  },
+  "context_batched_vs_isolated_displacement_over_between_row": {
+   "frequent_bigram": 0.14357241615401561,
+   "rare_trigram": 0.2416604968039822
+  },
+  "reconstruction": {
+   "frequent_bigram_batched": {
+    "rel_err": 0.21225562972504547,
+    "cos": 0.9807927777739878,
+    "r2": 0.9549432474568871,
+    "rms_orig": 0.32893308000773774,
+    "rms_rec": 0.35014931520601317
+   },
+   "rare_trigram_batched": {
+    "rel_err": 0.2823988168579463,
+    "cos": 0.9636209940444757,
+    "r2": 0.9202388206416277,
+    "rms_orig": 0.2438582347743527,
+    "rms_rec": 0.2572228706007304
+   },
+   "frequent_bigram_isolated_r2": {
+    "0": 0.4046389773445038,
+    "50": 0.63801295373516,
+    "100": 0.9597074324851068
+   }
+  },
+  "quantization_iq4nl_vs_bf16": {
+   "theta_displacement_over_between_row": 0.05137946529015812,
+   "raw_rel_err_median": 0.07430652529001236
+  }
+ }
+}

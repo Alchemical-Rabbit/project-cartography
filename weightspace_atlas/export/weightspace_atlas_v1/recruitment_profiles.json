@@ -1,0 +1,337 @@
+{
+ "schema": "mri.weightspace_atlas/1",
+ "section": "recruitment_profiles",
+ "atlas_class": "independently_measured_behavior",
+ "evidence_class": "descriptive_statistic",
+ "sources": [
+  {
+   "path": "weightspace_atlas/results/recruitment_profiles.json",
+   "sha256": "3944559e22e155e32e0f162fb49e339b98cbf7e97eb17ebfb46fdd91df5d6af3"
+  }
+ ],
+ "caveats": [
+  "Selection frequency is not functional contribution; co-recruitment does not imply shared computation.",
+  "PROTOCOL \u00a77 rule failed (median expert selected in 3 of 95 groups): P2 reported descriptively only."
+ ],
+ "data": {
+  "primary_phase3_4": {
+   "n_frames": 775,
+   "n_groups": 95,
+   "layer28": {
+    "experts_ever_selected": 178,
+    "median_groups_selecting_per_expert": 3.0,
+    "groups_selecting_quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 3.0,
+     "75": 11.25,
+     "95": 53.25
+    },
+    "top1_share_of_selections": 0.05709677419354839,
+    "gini_selection": 0.8096433971774194
+   },
+   "layer34": {
+    "experts_ever_selected": 186,
+    "median_groups_selecting_per_expert": 3.0,
+    "groups_selecting_quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 3.0,
+     "75": 13.25,
+     "95": 54.0
+    },
+    "top1_share_of_selections": 0.040161290322580645,
+    "gini_selection": 0.7748865927419355
+   },
+   "n_files_scanned": 406,
+   "section7_rule": {
+    "min_groups": 50,
+    "min_median_groups_per_expert": 5,
+    "passes": false
+   }
+  },
+  "sensitivity_phase3_4_5": {
+   "n_frames": 1336,
+   "n_groups": 102,
+   "layer28": {
+    "experts_ever_selected": 191,
+    "median_groups_selecting_per_expert": 5.0,
+    "groups_selecting_quantiles": {
+     "5": 0.0,
+     "25": 0.0,
+     "50": 5.0,
+     "75": 14.0,
+     "95": 58.25
+    },
+    "top1_share_of_selections": 0.06755239520958084,
+    "gini_selection": 0.7954649782466318
+   },
+   "layer34": {
+    "experts_ever_selected": 201,
+    "median_groups_selecting_per_expert": 5.0,
+    "groups_selecting_quantiles": {
+     "5": 0.0,
+     "25": 1.0,
+     "50": 5.0,
+     "75": 17.0,
+     "95": 58.25
+    },
+    "top1_share_of_selections": 0.042103293413173655,
+    "gini_selection": 0.7546927629116766
+   },
+   "n_files_scanned": 736,
+   "section7_rule_would_pass": true
+  },
+  "p2_status": "descriptive_only (PROTOCOL \u00a77); acquisition specification written",
+  "groups_primary": [
+   "phase3/0000",
+   "phase3/0001",
+   "phase3/Eq-R4-A1",
+   "phase3/Eq-R4-A2",
+   "phase3/Eq-R4-A3",
+   "phase3/Eq-R4-C1",
+   "phase3/Eq-R4-C2",
+   "phase3/Eq-R4-C3",
+   "phase3/Eq-R4-C3v",
+   "phase3/Eq-R4-G1",
+   "phase3/Eq-R4-G3",
+   "phase3/Eq-R4-G3v",
+   "phase3/Eq-R4-K1",
+   "phase3/Eq-R4-K2",
+   "phase3/Eq-R4-L3",
+   "phase3/Eq-R4-N1",
+   "phase3/Eq-R4-N2",
+   "phase3/Eq-R4-N3",
+   "phase3/Eq-R4-N3v",
+   "phase3/Eq-R4-P1",
+   "phase3/Eq-R4-P2",
+   "phase3/Eq-R4-P3v",
+   "phase3/Eq-R6a-A2",
+   "phase3/Eq-R6a-C1",
+   "phase3/Eq-R6a-C2",
+   "phase3/Eq-R6a-G1",
+   "phase3/Eq-R6a-G2",
+   "phase3/Eq-R6a-K2",
+   "phase3/Eq-R6a-L2",
+   "phase3/Eq-R6a-L3v",
+   "phase3/Eq-R6a-N1",
+   "phase3/Eq-R6a-N2",
+   "phase3/Eq-R6a-N3",
+   "phase3/Eq-R6a-O3",
+   "phase3/Eq-R6a-P1",
+   "phase3/Eq-R6a-P2",
+   "phase3/R3-G3",
+   "phase3/R3-G3v",
+   "phase3/R3-P3v",
+   "phase3/R4-A1",
+   "phase3/R4-A2",
+   "phase3/R4-A3",
+   "phase3/R4-A3v",
+   "phase3/R4-C1",
+   "phase3/R4-C2",
+   "phase3/R4-C3",
+   "phase3/R4-C3v",
+   "phase3/R4-G1",
+   "phase3/R4-G2",
+   "phase3/R4-G3",
+   "phase3/R4-G3v",
+   "phase3/R4-K1",
+   "phase3/R4-K2",
+   "phase3/R4-L1",
+   "phase3/R4-L2",
+   "phase3/R4-L3",
+   "phase3/R4-L3v",
+   "phase3/R4-N1",
+   "phase3/R4-N2",
+   "phase3/R4-N3",
+   "phase3/R4-N3v",
+   "phase3/R4-O1",
+   "phase3/R4-O2",
+   "phase3/R4-O3",
+   "phase3/R4-P1",
+   "phase3/R4-P2",
+   "phase3/R4-P3",
+   "phase3/R4-P3v",
+   "phase3/R6a-A2",
+   "phase3/R6a-A3v",
+   "phase3/R6a-C1",
+   "phase3/R6a-C2",
+   "phase3/R6a-C3",
+   "phase3/R6a-G1",
+   "phase3/R6a-G2",
+   "phase3/R6a-G3",
+   "phase3/R6a-G3v",
+   "phase3/R6a-K1",
+   "phase3/R6a-K2",
+   "phase3/R6a-L2",
+   "phase3/R6a-L3v",
+   "phase3/R6a-N1",
+   "phase3/R6a-N2",
+   "phase3/R6a-N3",
+   "phase3/R6a-O3",
+   "phase3/R6a-P1",
+   "phase3/R6a-P2",
+   "phase3/R6a-P3",
+   "phase3/pilot-P3-old",
+   "phase4/A2",
+   "phase4/C1",
+   "phase4/G2",
+   "phase4/L2",
+   "phase4/N1",
+   "phase4/N2"
+  ],
+  "mri_temporal_descriptive": {
+   "captures": {
+    "temporal_C1_s5102": [
+     512,
+     40,
+     8
+    ],
+    "temporal_C1_s5104": [
+     465,
+     40,
+     8
+    ],
+    "temporal_C1_s5104_arch": [
+     220,
+     40,
+     8
+    ],
+    "temporal_D2_s7101_count": [
+     171,
+     40,
+     8
+    ],
+    "temporal_D2_s7102_arch": [
+     64,
+     40,
+     8
+    ],
+    "temporal_D2_s7102_count": [
+     181,
+     40,
+     8
+    ],
+    "temporal_D2_s7110_count": [
+     161,
+     40,
+     8
+    ],
+    "temporal_D2_s7116_count": [
+     161,
+     40,
+     8
+    ]
+   },
+   "groups": {
+    "temporal_C1_s5102": [
+     "temporal_C1_s5102"
+    ],
+    "temporal_C1_s5104": [
+     "temporal_C1_s5104",
+     "temporal_C1_s5104_arch"
+    ],
+    "temporal_D2_s7101": [
+     "temporal_D2_s7101_count"
+    ],
+    "temporal_D2_s7102": [
+     "temporal_D2_s7102_arch",
+     "temporal_D2_s7102_count"
+    ],
+    "temporal_D2_s7110": [
+     "temporal_D2_s7110_count"
+    ],
+    "temporal_D2_s7116": [
+     "temporal_D2_s7116_count"
+    ]
+   },
+   "n_groups": 6,
+   "steps_total": 1935,
+   "median_groups_selecting_per_expert_by_layer": {
+    "0": 5.0,
+    "1": 5.0,
+    "2": 5.0,
+    "3": 3.0,
+    "4": 4.0,
+    "5": 3.0,
+    "6": 2.0,
+    "7": 2.0,
+    "8": 2.5,
+    "9": 2.5,
+    "10": 2.0,
+    "11": 2.0,
+    "12": 3.0,
+    "13": 3.0,
+    "14": 5.0,
+    "15": 2.0,
+    "16": 2.0,
+    "17": 2.0,
+    "18": 5.0,
+    "19": 0.0,
+    "20": 1.0,
+    "21": 2.0,
+    "22": 3.0,
+    "23": 2.0,
+    "24": 2.0,
+    "25": 3.0,
+    "26": 4.0,
+    "27": 3.0,
+    "28": 3.0,
+    "29": 4.0,
+    "30": 4.0,
+    "31": 3.0,
+    "32": 3.0,
+    "33": 4.0,
+    "34": 4.0,
+    "35": 4.0,
+    "36": 4.0,
+    "37": 4.0,
+    "38": 5.0,
+    "39": 6.0
+   },
+   "experts_ever_selected_by_layer": {
+    "0": 224,
+    "1": 225,
+    "2": 228,
+    "3": 197,
+    "4": 206,
+    "5": 198,
+    "6": 167,
+    "7": 163,
+    "8": 184,
+    "9": 178,
+    "10": 160,
+    "11": 159,
+    "12": 191,
+    "13": 198,
+    "14": 231,
+    "15": 158,
+    "16": 156,
+    "17": 178,
+    "18": 218,
+    "19": 123,
+    "20": 140,
+    "21": 170,
+    "22": 198,
+    "23": 180,
+    "24": 159,
+    "25": 173,
+    "26": 190,
+    "27": 182,
+    "28": 177,
+    "29": 197,
+    "30": 203,
+    "31": 187,
+    "32": 189,
+    "33": 201,
+    "34": 191,
+    "35": 205,
+    "36": 201,
+    "37": 194,
+    "38": 212,
+    "39": 236
+   },
+   "note": "consecutive generation steps are dependent; a trajectory is one group. Insufficient for inference (<50 groups)."
+  }
+ }
+}

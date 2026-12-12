@@ -1,0 +1,228 @@
+{
+ "schema": "mri.weightspace_atlas/1",
+ "files": [
+  {
+   "file": "provenance_subject.json",
+   "section": "provenance_subject",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "sha256": "538b305cc0334c11d533761aba0f5717391396fc98270f3ec184e7079c6b64d5",
+   "bytes": 121384
+  },
+  {
+   "file": "provenance_theta.json",
+   "section": "provenance_theta",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "0c2cf046c593779da7e9a97aea6888428d64408b14eb33ae91998e97564a5b39",
+   "bytes": 5761
+  },
+  {
+   "file": "encoding_configuration.json",
+   "section": "encoding_configuration",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "527d1d06b5c118e143f55c924d89a939706fbac6e67a1d7044fe93e6d087a744",
+   "bytes": 10703
+  },
+  {
+   "file": "reproducibility.json",
+   "section": "reproducibility",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "e564c1f26d40fc918961ef85d51bdbcf51aab4a3e2660993ae15b1e7df18d398",
+   "bytes": 2620
+  },
+  {
+   "file": "negative_controls.json",
+   "section": "negative_controls",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "e39026f5a41ead717b4a3ee6f397edecd091c22658d17e845d2b258eb16e8f05",
+   "bytes": 32211
+  },
+  {
+   "file": "expert_units.json",
+   "section": "expert_units",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "sha256": "9eeb8d0402f201324d595a866964c854cd9aaeaf034767d794a9d3c37a88d78a",
+   "bytes": 284069
+  },
+  {
+   "file": "expert_embeddings.json",
+   "section": "expert_embeddings",
+   "atlas_class": "learned_weight_space_embedding",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "900a32e1d63f86077eb085125ea0aa8190676cc8ebcc8090e97e46bab3b0c9d9",
+   "bytes": 894212
+  },
+  {
+   "file": "expert_conventional_features.json",
+   "section": "expert_conventional_features",
+   "atlas_class": "conventional_numerical_feature",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "302f9b0afd5ebf4e1cfd731ae993f72128d0957425952cd99588bfbb763f8e5e",
+   "bytes": 280981
+  },
+  {
+   "file": "expert_tests.json",
+   "section": "expert_tests",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "e155c5b4ce1a50a088afbcbd9c3b85d2d207ca70ac3fb17c6200c2c97b9944cd",
+   "bytes": 2411
+  },
+  {
+   "file": "expert_geometry_exploratory.json",
+   "section": "expert_geometry_exploratory",
+   "atlas_class": "exploratory_geometric_interpretation",
+   "evidence_class": "exploratory_interpretation",
+   "sha256": "d0dc9d028aec67945bbaff043ce833a2423968ed4d2fc86674938afe0e2d323f",
+   "bytes": 7948
+  },
+  {
+   "file": "recruitment_profiles.json",
+   "section": "recruitment_profiles",
+   "atlas_class": "independently_measured_behavior",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "b18f1676e1045814b47ddd40deedc8d56e56af89c1ee16d8a74babce776d4b89",
+   "bytes": 6759
+  },
+  {
+   "file": "gdn_heads.json",
+   "section": "gdn_heads",
+   "atlas_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "sha256": "8ec7d0c9e89bb19337ea8a7e2d7ed0d6b8fc8820f4594ff07c7d3e6e8ad7acaf",
+   "bytes": 233366
+  },
+  {
+   "file": "gdn_embeddings.json",
+   "section": "gdn_embeddings",
+   "atlas_class": "learned_weight_space_embedding",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "d3907a022801e81e9d359f826f7df61709ae8dcc0b7420bfc94e06dc82fc675e",
+   "bytes": 824717
+  },
+  {
+   "file": "gdn_tests.json",
+   "section": "gdn_tests",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "71c6ba83dc12c53c4872af1f23d0562f54dda4bdf8a89d69055df346de012bd3",
+   "bytes": 8397
+  },
+  {
+   "file": "gdn_taxonomy_exploratory.json",
+   "section": "gdn_taxonomy_exploratory",
+   "atlas_class": "exploratory_geometric_interpretation",
+   "evidence_class": "exploratory_interpretation",
+   "sha256": "cc7330037e35291743c4580921aefb22da7d103d7fe99c3c26cbed746262b29a",
+   "bytes": 1009
+  },
+  {
+   "file": "hc_sensitivity.json",
+   "section": "hc_sensitivity",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "8e6d655097fa7fbb7ccf218eb83b46e4d0350b6a92b656e22528dc181dc23319",
+   "bytes": 57466
+  },
+  {
+   "file": "engram_qualification.json",
+   "section": "engram_qualification",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "407da78117bd6017329e211102f4b4c56601b9200f81e83a1d157387cda450c7",
+   "bytes": 5073
+  },
+  {
+   "file": "gdn_embeddings_1B.json",
+   "section": "gdn_embeddings_1B",
+   "atlas_class": "learned_weight_space_embedding",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "8b89c2225ce8f057d2a0ba3f425da8b4524497a2b965cd50f4dfe6e7269e5544",
+   "bytes": 486786
+  },
+  {
+   "file": "gdn_tests_1B.json",
+   "section": "gdn_tests_1B",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "ae871316cbb1f2afab711acc3b351ef13be38fd9f91dc1ec6b6bfcf8f64b0f51",
+   "bytes": 9176
+  },
+  {
+   "file": "gdn_followup.json",
+   "section": "gdn_followup",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "17e41aa2a4531068690a449b0e39a9f81c9f9a417bdefbfb90c0ab0aa64add76",
+   "bytes": 11167
+  },
+  {
+   "file": "size_comparison.json",
+   "section": "size_comparison",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "6be945708e4be9824e4ed86ee756587d39de74909fa761221749f20a77cd2c5a",
+   "bytes": 7697
+  },
+  {
+   "file": "resources.json",
+   "section": "resources",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "68c2bc0e7e98e052f0f75816f5bdb0be5f6f3ddafb27717921d65fdb853ca833",
+   "bytes": 23796
+  },
+  {
+   "file": "proposals.json",
+   "section": "proposals",
+   "atlas_class": "proposed_experiment",
+   "evidence_class": "proposed_experiment",
+   "sha256": "975f31f9818ec7433a56a2229758fff3e742d1358b05ad9c7dceeac4f51f1c9d",
+   "bytes": 10558
+  }
+ ],
+ "atlas_class_to_mri_evidence_class": {
+  "static_checkpoint_parameter": "static_checkpoint_parameter",
+  "reconstructed_static_value": "reconstructed_computation",
+  "learned_weight_space_embedding": "descriptive_statistic",
+  "conventional_numerical_feature": "descriptive_statistic",
+  "instrument_qualification": "descriptive_statistic",
+  "functional_correspondence_test": "descriptive_statistic",
+  "independently_measured_behavior": "descriptive_statistic",
+  "exploratory_geometric_interpretation": "exploratory_interpretation",
+  "proposed_experiment": "proposed_experiment"
+ },
+ "proposal_for_mri": "add a 'learned_weight_embedding' evidence class so learned-encoder outputs are not folded into descriptive_statistic",
+ "provenance": {
+  "script": "weightspace_atlas/scripts/mri_export.py",
+  "script_sha256": "d0bf02af33a2d73e494dbdc1ba0b97e314309a5e9dc7c9aeab19089b69b1beff",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T09:33:35+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 0.15,
+   "cpu_user_seconds": 1.2,
+   "cpu_system_seconds": 0.0,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.042,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "schema": "mri.weightspace_atlas/1",
+ "section": "expert_tests",
+ "atlas_class": "functional_correspondence_test",
+ "evidence_class": "descriptive_statistic",
+ "sources": [
+  {
+   "path": "weightspace_atlas/results/stage_c_expert_atlas.json",
+   "sha256": "e2ca6a8dff53e2172bf81e38b15c54a906090de3597e3fdc1a31a9a7579eeb85"
+  }
+ ],
+ "caveats": [
+  "Layer rank is an architectural label, not a function; P1 asks whether Theta adds depth information beyond conventional statistics."
+ ],
+ "data": {
+  "P1_layer_rank": {
+   "metadata_only(generic: constant)": {
+    "r2": 0.0,
+    "spearman": null,
+    "r2_ci95_bootstrap_expert_index": [
+     0.0,
+     0.0
+    ]
+   },
+   "conventional": {
+    "r2": 0.751838460100282,
+    "spearman": 0.8746231945188068,
+    "r2_ci95_bootstrap_expert_index": [
+     0.6794911842267395,
+     0.8119639248511625
+    ]
+   },
+   "theta": {
+    "r2": 0.5067257839131005,
+    "spearman": 0.7565056919883075,
+    "r2_ci95_bootstrap_expert_index": [
+     0.42345278461049735,
+     0.5913339057782767
+    ]
+   },
+   "conv+theta": {
+    "r2": 0.7392171750743108,
+    "spearman": 0.8859735482775971,
+    "r2_ci95_bootstrap_expert_index": [
+     0.6804892771597952,
+     0.7944563062421335
+    ]
+   },
+   "random_projection": {
+    "r2": 0.6094203886323324,
+    "spearman": 0.8052291617821383,
+    "r2_ci95_bootstrap_expert_index": [
+     0.5463171008996547,
+     0.6751826381467895
+    ]
+   },
+   "raw_token_mean": {
+    "r2": 0.6341340484280692,
+    "spearman": 0.8558904968518604,
+    "r2_ci95_bootstrap_expert_index": [
+     0.5296978020032064,
+     0.7126243521024219
+    ]
+   },
+   "conv+random_projection": {
+    "r2": 0.7807710148342304,
+    "spearman": 0.897877577829499,
+    "r2_ci95_bootstrap_expert_index": [
+     0.7267291881826163,
+     0.8316220733419377
+    ]
+   },
+   "increment_theta_over_conventional": {
+    "r2_base": 0.751838460100282,
+    "r2_full": 0.7392171750743108,
+    "delta_r2": -0.012621285025971152,
+    "null_q95": 0.005272130954061227,
+    "null_median": -0.01613682026548635,
+    "p_value": 0.3912175648702595,
+    "n_perm": 500
+   },
+   "increment_rp_over_conventional(matched control, 200 perms)": {
+    "r2_base": 0.751838460100282,
+    "r2_full": 0.7807710148342304,
+    "delta_r2": 0.0289325547339484,
+    "null_q95": 0.007351228389241913,
+    "null_median": -0.017594563285755482,
+    "p_value": 0.009950248756218905,
+    "n_perm": 200
+   }
+  }
+ }
+}

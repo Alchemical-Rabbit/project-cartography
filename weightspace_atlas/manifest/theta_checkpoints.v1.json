@@ -1,0 +1,119 @@
+{
+ "manifest": "theta_checkpoints/1",
+ "checkpoints": {
+  "200M": {
+   "repo": "weightspacelabs/theta-200M",
+   "revision": "1ca50ef01360affdefa2f704371f9d51ba7291d8",
+   "d_model": 1024,
+   "num_layers": 8,
+   "model_sha256": "b0cf54a408762e83673edb3308c3c2f752a840911eecf8090d5d78cdd1c12bbc",
+   "downloaded": true,
+   "files": [
+    {
+     "path": "README.md",
+     "bytes": 5848,
+     "sha256": "daaae2655e5d4eb5dcc13159d1c32fbe1b65fbf73b5b0a110b3bf809dd77654d"
+    },
+    {
+     "path": "config.json",
+     "bytes": 110,
+     "sha256": "2a89eb34d448f22d9832545ac3268d98dccdc65919d43df2cb0ad271b8699b59"
+    },
+    {
+     "path": "model/config.json",
+     "bytes": 41,
+     "sha256": "3414d57c9febcd84e1485aa9ef6be6df58cd1f34dc2bc3bf9462e55c7a5ca39d"
+    },
+    {
+     "path": "model/model.safetensors",
+     "bytes": 864820232,
+     "sha256": "b0cf54a408762e83673edb3308c3c2f752a840911eecf8090d5d78cdd1c12bbc"
+    },
+    {
+     "path": "preprocessing/lape.safetensors",
+     "bytes": 1628102752,
+     "sha256": "cec11468762c75ee42fb50ecc1a275e3705b546671613ec472113d44dc173178"
+    },
+    {
+     "path": "preprocessing/lape_config.json",
+     "bytes": 440,
+     "sha256": "4329e20491cbc5316718cf5aefb74ee56d650403607564e90349a0e015e15170"
+    },
+    {
+     "path": "preprocessing/lape_index.json",
+     "bytes": 117610114,
+     "sha256": "b654ac413a57ae8324119bc1677ed066efb83c6dc8bc9f43325d25a91784d535"
+    }
+   ]
+  },
+  "1B": {
+   "repo": "weightspacelabs/theta-1B",
+   "revision": "93e53379c0107bf235c4e0d9e543004cc3cc3694",
+   "d_model": 1536,
+   "num_layers": 16,
+   "model_sha256": "2ca23496ba17618cb3cc18fe59cbd0c42d2026b8f41133be8bcf09f6f1f17180",
+   "downloaded": true,
+   "files": [
+    {
+     "path": "README.md",
+     "bytes": 5840,
+     "sha256": "7070bea0c38a6fa0779289134c75371e3d4cea931e0a8618040632320a057f4f"
+    },
+    {
+     "path": "config.json",
+     "bytes": 110,
+     "sha256": "2a89eb34d448f22d9832545ac3268d98dccdc65919d43df2cb0ad271b8699b59"
+    },
+    {
+     "path": "model/config.json",
+     "bytes": 42,
+     "sha256": "9fe88467b0380f3ae27fa01bfae035cd83a9a98f711b4833a47cdad5a927bafa"
+    },
+    {
+     "path": "model/model.safetensors",
+     "bytes": 3769948720,
+     "sha256": "2ca23496ba17618cb3cc18fe59cbd0c42d2026b8f41133be8bcf09f6f1f17180"
+    }
+   ]
+  },
+  "3B": {
+   "repo": "weightspacelabs/theta-3B",
+   "revision": "c77103ee498173e4edc96278fc4fcf2957be4cb4",
+   "d_model": 3072,
+   "num_layers": 14,
+   "model_sha256": "648278f7303f30085f74d9a8131416c2c0d782ba0c32cb8c626ab05d648dce8b",
+   "downloaded": false
+  }
+ },
+ "lape_store": {
+  "preprocessing/lape.safetensors": "cec11468762c75ee42fb50ecc1a275e3705b546671613ec472113d44dc173178",
+  "preprocessing/lape_index.json": "b654ac413a57ae8324119bc1677ed066efb83c6dc8bc9f43325d25a91784d535"
+ },
+ "provenance": {
+  "script": "weightspace_atlas/scripts/manifests.py",
+  "script_sha256": "2707953317847c239571903c2cebb670db51fa0e1479668cff11ccfbadd67664",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T09:33:26+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 3.32,
+   "cpu_user_seconds": 3.8,
+   "cpu_system_seconds": 0.5,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.227,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16
+ }
+}

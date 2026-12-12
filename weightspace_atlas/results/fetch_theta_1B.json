@@ -1,0 +1,54 @@
+{
+ "provenance": {
+  "script": "weightspace_atlas/scripts/fetch_theta.py",
+  "script_sha256": "3ad33979fba1d1d43e980a6c9b77435998710b1875c7b4579e0b1e8ab2257f0a",
+  "repos": {
+   "project-cartography": "b370e8b084bb729627336e78687da4349428e026",
+   "project-vivisection": "47df7a8171b4d18436f216577bf3da516f52cf74",
+   "project-mri": "a3f68eb9f2e1ee48e5ce822bdec17516fb4527ca",
+   "audit": "3dbf853817ba230710f87da4af52725149139a2e",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T07:28:39+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 9.55,
+   "cpu_user_seconds": 4.3,
+   "cpu_system_seconds": 1.9,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.223,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16
+ },
+ "size": "1B",
+ "repo": "weightspacelabs/theta-1B",
+ "revision": "93e53379c0107bf235c4e0d9e543004cc3cc3694",
+ "files": {
+  "config.json": {
+   "sha256": "2a89eb34d448f22d9832545ac3268d98dccdc65919d43df2cb0ad271b8699b59",
+   "bytes": 110
+  },
+  "README.md": {
+   "sha256": "7070bea0c38a6fa0779289134c75371e3d4cea931e0a8618040632320a057f4f",
+   "bytes": 5840
+  },
+  "model/config.json": {
+   "sha256": "9fe88467b0380f3ae27fa01bfae035cd83a9a98f711b4833a47cdad5a927bafa",
+   "bytes": 42
+  },
+  "model/model.safetensors": {
+   "sha256": "2ca23496ba17618cb3cc18fe59cbd0c42d2026b8f41133be8bcf09f6f1f17180",
+   "bytes": 3769948720
+  }
+ },
+ "model_config_excerpt": {
+  "d_model": 1536,
+  "num_layers": 16
+ }
+}
