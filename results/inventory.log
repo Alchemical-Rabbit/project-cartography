@@ -1,0 +1,19 @@
+tensors q4/bf16: 912 912
+total params 56.377 B; active/token 3.323 B
+  unembedding              n=   1 params=  0.5086B ( 0.90%) q4=  0.540GB types={'Q8_0': 508559360}
+  final_hc_reduction       n=   3 params=  0.0042B ( 0.01%) q4=  0.004GB types={'Q8_0': 4194304, 'F32': 8192}
+  engram_table             n=   1 params= 20.4805B (36.33%) q4= 11.520GB types={'IQ4_NL': 20480458752}
+  input_embedding          n=   1 params=  0.5086B ( 0.90%) q4=  0.350GB types={'Q5_K': 508559360}
+  gated_deltanet           n= 210 params=  1.0116B ( 1.79%) q4=  1.078GB types={'Q8_0': 1010565120, 'F32': 988800}
+  routed_experts           n= 120 params= 32.2123B (57.14%) q4= 20.149GB types={'Q5_K': 12884901888, 'IQ4_XS': 4294967296, 'Q4_K': 12884901888, 'Q6_K': 2147483648}
+  shared_expert            n= 160 params=  0.1259B ( 0.22%) q4=  0.134GB types={'Q8_0': 125829120, 'F32': 81920}
+  router                   n=  40 params=  0.0210B ( 0.04%) q4=  0.084GB types={'F32': 20971520}
+  hc_attn_read_write       n= 120 params=  0.1694B ( 0.30%) q4=  0.181GB types={'Q8_0': 169082880, 'F32': 327680}
+  hc_ffn_read_write        n= 120 params=  0.1694B ( 0.30%) q4=  0.181GB types={'Q8_0': 169082880, 'F32': 327680}
+  engram_module            n=   6 params=  0.0210B ( 0.04%) q4=  0.042GB types={'F16': 32768, 'BF16': 20971520, 'F32': 24576}
+  gated_full_attention     n=  60 params=  0.2726B ( 0.48%) q4=  0.290GB types={'Q8_0': 272629760, 'F32': 5120}
+  qsa_indexer              n=  40 params=  0.0131B ( 0.02%) q4=  0.026GB types={'F32': 2560, 'BF16': 13107200}
+  mtp_block                n=  30 params=  0.8586B ( 1.52%) q4=  0.594GB types={'Q5_K': 856752128, 'F32': 561920, 'BF16': 1310720}
+const match: {'layer_multipliers': True, 'ngram_heads_offsets': True, 'ngram_heads_vocab_sizes': True} {'vocab_sizes_all_prime': True, 'offsets_are_cumulative': True, 'rows_used': 160003086, 'rows_stored': 160003584, 'padding_rows_never_addressed': 498, 'multipliers_bits': [45, 45, 43], 'multipliers_odd': [True, True, True]}
+special: {248044: '<|endoftext|>', 248045: '<|im_start|>', 248046: '<|im_end|>', 248053: '<|vision_start|>', 248054: '<|vision_end|>', 248056: '<|image_pad|>', 248057: '<|video_pad|>', 248068: '<think>', 248069: '</think>'}
+hf groups: {'text_trunk_other': {'n_tensors': 965, 'params': 35016578176}, 'engram_module_and_constants': {'n_tensors': 9, 'params': 21028899}, 'engram_table': {'n_tensors': 128, 'params': 20480458752}, 'vision_tower': {'n_tensors': 333, 'params': 446571248}, 'mtp': {'n_tensors': 31, 'params': 858624768}}

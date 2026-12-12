@@ -1,0 +1,8 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# local environment and tool files
+/.venv/
+__pycache__/
+*.pyc
+/.ignore

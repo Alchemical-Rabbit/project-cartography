@@ -1,0 +1,212 @@
+{
+ "provenance": {
+  "script": "scripts/state_anatomy.py",
+  "script_sha256": "7580f000c56dd32de0dbeb10f506ca408b93ba4c5303feef2701d452720bc86a",
+  "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+  "utc": "2026-12-12T00:18:00.526157+00:00",
+  "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+  "numpy": "2.5.5",
+  "python": "3.13.12",
+  "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+  "gpu_used": false,
+  "model_inference_used": false
+ },
+ "representatives": [
+  {
+   "snapshot": "phase4/A2-s5101-p1.llama",
+   "bytes": 67672996,
+   "cells": 59,
+   "component_bytes": {
+    "header_arch": 12,
+    "attn_kv_meta": null,
+    "attn_k": 604160,
+    "attn_v": 604160,
+    "gdn_conv": 2949120,
+    "engram_conv_history": 294912,
+    "gdn_state": 62914560,
+    "indexer_k": 302080,
+    "structural_overhead": 3992
+   },
+   "invariants": {
+    "positions_contiguous_from_0": true,
+    "mrope_ext_equals_pos": true,
+    "recurrent_cells": 1,
+    "recurrent_cell_pos": 58,
+    "recurrent_pos_is_last": true,
+    "indexer_cells_equal_attention_cells": true,
+    "engram_history_shape": [
+     8192,
+     9
+    ]
+   },
+   "per_cell_bytes": {
+    "attn_k": 10240,
+    "attn_v": 10240,
+    "indexer_k": 5120
+   },
+   "fixed_bytes": {
+    "gdn_conv": 2949120,
+    "gdn_state": 62914560,
+    "engram_conv_history": 294912
+   }
+  },
+  {
+   "snapshot": "phase4/A2-s5101-p512.llama",
+   "bytes": 80779124,
+   "cells": 570,
+   "component_bytes": {
+    "header_arch": 12,
+    "attn_kv_meta": null,
+    "attn_k": 5836800,
+    "attn_v": 5836800,
+    "gdn_conv": 2949120,
+    "engram_conv_history": 294912,
+    "gdn_state": 62914560,
+    "indexer_k": 2918400,
+    "structural_overhead": 28520
+   },
+   "invariants": {
+    "positions_contiguous_from_0": true,
+    "mrope_ext_equals_pos": true,
+    "recurrent_cells": 1,
+    "recurrent_cell_pos": 569,
+    "recurrent_pos_is_last": true,
+    "indexer_cells_equal_attention_cells": true,
+    "engram_history_shape": [
+     8192,
+     9
+    ]
+   },
+   "per_cell_bytes": {
+    "attn_k": 10240,
+    "attn_v": 10240,
+    "indexer_k": 5120
+   },
+   "fixed_bytes": {
+    "gdn_conv": 2949120,
+    "gdn_state": 62914560,
+    "engram_conv_history": 294912
+   }
+  },
+  {
+   "snapshot": "phase5/D1-s7101-p1024.llama",
+   "bytes": 94526452,
+   "cells": 1106,
+   "component_bytes": {
+    "header_arch": 12,
+    "attn_kv_meta": null,
+    "attn_k": 11325440,
+    "attn_v": 11325440,
+    "gdn_conv": 2949120,
+    "engram_conv_history": 294912,
+    "gdn_state": 62914560,
+    "indexer_k": 5662720,
+    "structural_overhead": 54248
+   },
+   "invariants": {
+    "positions_contiguous_from_0": true,
+    "mrope_ext_equals_pos": true,
+    "recurrent_cells": 1,
+    "recurrent_cell_pos": 1105,
+    "recurrent_pos_is_last": true,
+    "indexer_cells_equal_attention_cells": true,
+    "engram_history_shape": [
+     8192,
+     9
+    ]
+   },
+   "per_cell_bytes": {
+    "attn_k": 10240,
+    "attn_v": 10240,
+    "indexer_k": 5120
+   },
+   "fixed_bytes": {
+    "gdn_conv": 2949120,
+    "gdn_state": 62914560,
+    "engram_conv_history": 294912
+   }
+  },
+  {
+   "snapshot": "phase5/D1-s7101-p2048.llama",
+   "bytes": 120790004,
+   "cells": 2130,
+   "component_bytes": {
+    "header_arch": 12,
+    "attn_kv_meta": null,
+    "attn_k": 21811200,
+    "attn_v": 21811200,
+    "gdn_conv": 2949120,
+    "engram_conv_history": 294912,
+    "gdn_state": 62914560,
+    "indexer_k": 10905600,
+    "structural_overhead": 103400
+   },
+   "invariants": {
+    "positions_contiguous_from_0": true,
+    "mrope_ext_equals_pos": true,
+    "recurrent_cells": 1,
+    "recurrent_cell_pos": 2129,
+    "recurrent_pos_is_last": true,
+    "indexer_cells_equal_attention_cells": true,
+    "engram_history_shape": [
+     8192,
+     9
+    ]
+   },
+   "per_cell_bytes": {
+    "attn_k": 10240,
+    "attn_v": 10240,
+    "indexer_k": 5120
+   },
+   "fixed_bytes": {
+    "gdn_conv": 2949120,
+    "gdn_state": 62914560,
+    "engram_conv_history": 294912
+   }
+  },
+  {
+   "snapshot": "phase6/primed/0a3cd94c975e0d5dee3ebecb3a3915c1155b2cfb83bf19a11792e415fb39236e.llama",
+   "bytes": 74187588,
+   "cells": 313,
+   "component_bytes": {
+    "header_arch": 12,
+    "attn_kv_meta": null,
+    "attn_k": 3205120,
+    "attn_v": 3205120,
+    "gdn_conv": 2949120,
+    "engram_conv_history": 294912,
+    "gdn_state": 62914560,
+    "indexer_k": 1602560,
+    "structural_overhead": 16184
+   },
+   "invariants": {
+    "positions_contiguous_from_0": true,
+    "mrope_ext_equals_pos": true,
+    "recurrent_cells": 1,
+    "recurrent_cell_pos": 312,
+    "recurrent_pos_is_last": true,
+    "indexer_cells_equal_attention_cells": true,
+    "engram_history_shape": [
+     8192,
+     9
+    ]
+   },
+   "per_cell_bytes": {
+    "attn_k": 10240,
+    "attn_v": 10240,
+    "indexer_k": 5120
+   },
+   "fixed_bytes": {
+    "gdn_conv": 2949120,
+    "gdn_state": 62914560,
+    "engram_conv_history": 294912
+   }
+  }
+ ],
+ "archive": {
+  "files": 829,
+  "cells": 795247,
+  "endoftext_248044_cells": 0,
+  "noncontiguous_files": 0
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "provenance": {
+  "script": "scripts/inventory.py",
+  "script_sha256": "330f83a85a16ed18a4ed9dbd31225e6b4d4a58d02354d5292c9eafcd6ae71b34",
+  "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+  "utc": "2026-12-12T00:17:58.338156+00:00",
+  "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+  "numpy": "2.5.5",
+  "python": "3.13.12",
+  "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+  "gpu_used": false,
+  "model_inference_used": false
+ },
+ "n_tensors": 1466,
+ "groups": {
+  "text_trunk_other": {
+   "n_tensors": 965,
+   "params": 35016578176
+  },
+  "engram_module_and_constants": {
+   "n_tensors": 9,
+   "params": 21028899
+  },
+  "engram_table": {
+   "n_tensors": 128,
+   "params": 20480458752
+  },
+  "vision_tower": {
+   "n_tensors": 333,
+   "params": 446571248
+  },
+  "mtp": {
+   "n_tensors": 31,
+   "params": 858624768
+  }
+ },
+ "dtype_params": {
+  "text_trunk_other:BF16": 35016578176,
+  "engram_module_and_constants:BF16": 21028864,
+  "engram_module_and_constants:I64": 35,
+  "engram_table:BF16": 20480458752,
+  "vision_tower:BF16": 446571248,
+  "mtp:BF16": 858624768
+ },
+ "mtp_names_sample": [
+  "mtp.fc_embedding.weight",
+  "mtp.fc_hidden.weight",
+  "mtp.hyper_connection_mixer.hc_norm.weight",
+  "mtp.hyper_connection_mixer.input_mix_weight_down.weight",
+  "mtp.hyper_connection_mixer.input_mix_weight_up.weight",
+  "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight",
+  "mtp.layers.0.attn_hyper_connection.hc_norm.weight",
+  "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight",
+  "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight",
+  "mtp.layers.0.mlp.experts.down_proj",
+  "mtp.layers.0.mlp.experts.gate_up_proj",
+  "mtp.layers.0.mlp.gate.weight"
+ ]
+}
