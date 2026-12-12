@@ -1,0 +1,566 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/acquire.py",
+  "script_sha256": "0635fa8876f74998748d7d0d0bdb05651f8359391ffc2fc1dc385149aaf63a81",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T15:23:25+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 5.55,
+   "cpu_user_seconds": 2.6,
+   "cpu_system_seconds": 0.3,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.287,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+  "protocol_frozen_prefix_ok": true,
+  "remote_payload_bytes_to_date": 6291456
+ },
+ "windows": [
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00027-of-00033.safetensors",
+   "s_file": "model-00027-of-00033.safetensors",
+   "d_range": [
+    1260814652,
+    1260880188
+   ],
+   "s_start": 1260814652,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    1627127099,
+    1627192635
+   ],
+   "s_start": 1627127099,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00027-of-00033.safetensors",
+   "s_file": "model-00027-of-00033.safetensors",
+   "d_range": [
+    2147120409,
+    2147185945
+   ],
+   "s_start": 2147120409,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    1866559550,
+    1866625086
+   ],
+   "s_start": 1866559550,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00033-of-00033.safetensors",
+   "s_file": "model-00033-of-00033.safetensors",
+   "d_range": [
+    410913618,
+    410979154
+   ],
+   "s_start": 410913618,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    742178504,
+    742244040
+   ],
+   "s_start": 742178504,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00028-of-00033.safetensors",
+   "s_file": "model-00028-of-00033.safetensors",
+   "d_range": [
+    1106862943,
+    1106928479
+   ],
+   "s_start": 1106862943,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00028-of-00033.safetensors",
+   "s_file": "model-00028-of-00033.safetensors",
+   "d_range": [
+    625013195,
+    625078731
+   ],
+   "s_start": 625013195,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    3211666137,
+    3211731673
+   ],
+   "s_start": 3211666137,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    182904915,
+    182970451
+   ],
+   "s_start": 182904915,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    1898218968,
+    1898284504
+   ],
+   "s_start": 1898218968,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00027-of-00033.safetensors",
+   "s_file": "model-00027-of-00033.safetensors",
+   "d_range": [
+    2468605430,
+    2468670966
+   ],
+   "s_start": 2468605430,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    1537719732,
+    1537785268
+   ],
+   "s_start": 1537719732,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    3221354996,
+    3221420532
+   ],
+   "s_start": 3221354996,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00027-of-00033.safetensors",
+   "s_file": "model-00027-of-00033.safetensors",
+   "d_range": [
+    1069815879,
+    1069881415
+   ],
+   "s_start": 1069815879,
+   "identical": true
+  },
+  {
+   "rule": "AB_stock_plan",
+   "d_file": "model-00027-of-00033.safetensors",
+   "s_file": "model-00027-of-00033.safetensors",
+   "d_range": [
+    1298561235,
+    1298626771
+   ],
+   "s_start": 1298561235,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    2964208765,
+    2964274301
+   ],
+   "s_start": 2964208765,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    570820951,
+    570886487
+   ],
+   "s_start": 570820951,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    990202704,
+    990268240
+   ],
+   "s_start": 990202704,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    1055807478,
+    1055873014
+   ],
+   "s_start": 1055807478,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    1567501252,
+    1567566788
+   ],
+   "s_start": 1567501252,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    2252507224,
+    2252572760
+   ],
+   "s_start": 2252507224,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    1109141427,
+    1109206963
+   ],
+   "s_start": 1109141427,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00032-of-00033.safetensors",
+   "s_file": "model-00032-of-00033.safetensors",
+   "d_range": [
+    2800365598,
+    2800431134
+   ],
+   "s_start": 2800365598,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    2382349398,
+    2382414934
+   ],
+   "s_start": 2382349398,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    1415158528,
+    1415224064
+   ],
+   "s_start": 1415158528,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    606505258,
+    606570794
+   ],
+   "s_start": 606505258,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    2255191112,
+    2255256648
+   ],
+   "s_start": 2255191112,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    3198506646,
+    3198572182
+   ],
+   "s_start": 3198506646,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    1228173827,
+    1228239363
+   ],
+   "s_start": 1228173827,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00019-of-00033.safetensors",
+   "s_file": "model-00019-of-00033.safetensors",
+   "d_range": [
+    1551797274,
+    1551862810
+   ],
+   "s_start": 1551797274,
+   "identical": true
+  },
+  {
+   "rule": "C_stock_plan",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    1238930568,
+    1238996104
+   ],
+   "s_start": 1238930568,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    1967000260,
+    1967065796
+   ],
+   "s_start": 1967000260,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    109068062,
+    109133598
+   ],
+   "s_start": 109068062,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    580103590,
+    580169126
+   ],
+   "s_start": 580103590,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00028-of-00033.safetensors",
+   "s_file": "model-00028-of-00033.safetensors",
+   "d_range": [
+    451462953,
+    451528489
+   ],
+   "s_start": 451462953,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2671854663,
+    2671920199
+   ],
+   "s_start": 2671854663,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    1583225736,
+    1583291272
+   ],
+   "s_start": 1583225736,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2877547059,
+    2877612595
+   ],
+   "s_start": 2877547059,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2678496731,
+    2678562267
+   ],
+   "s_start": 2678496731,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2654990850,
+    2655056386
+   ],
+   "s_start": 2654990850,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2390590229,
+    2390655765
+   ],
+   "s_start": 2390590229,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    1100693667,
+    1100759203
+   ],
+   "s_start": 1100693667,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2695705895,
+    2695771431
+   ],
+   "s_start": 2695705895,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    2764711846,
+    2764777382
+   ],
+   "s_start": 2764711846,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    966993528,
+    967059064
+   ],
+   "s_start": 966993528,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00028-of-00033.safetensors",
+   "s_file": "model-00028-of-00033.safetensors",
+   "d_range": [
+    232422985,
+    232488521
+   ],
+   "s_start": 232422985,
+   "identical": true
+  },
+  {
+   "rule": "alt_plans",
+   "d_file": "model-00020-of-00033.safetensors",
+   "s_file": "model-00020-of-00033.safetensors",
+   "d_range": [
+    602423262,
+    602488798
+   ],
+   "s_start": 602423262,
+   "identical": true
+  }
+ ],
+ "n": 48,
+ "n_mismatch": 0,
+ "seconds": 2.1932919025421143
+}

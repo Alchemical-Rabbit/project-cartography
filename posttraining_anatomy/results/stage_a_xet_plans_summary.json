@@ -1,0 +1,313 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/stage_a_registry.py",
+  "script_sha256": "6faba338aa348aa5533152e2e573dd4c0a877b4062b7de0f6a4232eea6f541d8",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T14:37:34+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 104.07,
+   "cpu_user_seconds": 2.2,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 48.8,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.219,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": null,
+  "protocol_frozen_prefix_ok": null,
+  "remote_payload_bytes_to_date": 0
+ },
+ "plans": {
+  "swift:model-00011-of-00033.safetensors": {
+   "n_terms": 41,
+   "n_xorbs": 40,
+   "bytes": 2560058664
+  },
+  "swift:model-00011-weights.safetensors": {
+   "n_terms": 21,
+   "n_xorbs": 20,
+   "bytes": 1097804424
+  },
+  "swift:model-00012-of-00033.safetensors": {
+   "n_terms": 59,
+   "n_xorbs": 59,
+   "bytes": 3758097056
+  },
+  "swift:model-00013-of-00033.safetensors": {
+   "n_terms": 77,
+   "n_xorbs": 52,
+   "bytes": 3221226016
+  },
+  "swift:model-00014-of-00033.safetensors": {
+   "n_terms": 53,
+   "n_xorbs": 53,
+   "bytes": 3221226016
+  },
+  "swift:model-00015-of-00033.safetensors": {
+   "n_terms": 54,
+   "n_xorbs": 53,
+   "bytes": 3221226016
+  },
+  "swift:model-00016-of-00033.safetensors": {
+   "n_terms": 447,
+   "n_xorbs": 62,
+   "bytes": 3221226016
+  },
+  "swift:model-00017-of-00033.safetensors": {
+   "n_terms": 63,
+   "n_xorbs": 53,
+   "bytes": 3221291688
+  },
+  "swift:model-00018-of-00033.safetensors": {
+   "n_terms": 109,
+   "n_xorbs": 55,
+   "bytes": 3221226016
+  },
+  "swift:model-00019-of-00033.safetensors": {
+   "n_terms": 52,
+   "n_xorbs": 51,
+   "bytes": 3238003368
+  },
+  "swift:model-00020-of-00033.safetensors": {
+   "n_terms": 55,
+   "n_xorbs": 52,
+   "bytes": 3223389000
+  },
+  "swift:model-00021-of-00033.safetensors": {
+   "n_terms": 53,
+   "n_xorbs": 51,
+   "bytes": 3225420480
+  },
+  "swift:model-00022-of-00033.safetensors": {
+   "n_terms": 53,
+   "n_xorbs": 53,
+   "bytes": 3221226016
+  },
+  "swift:model-00023-of-00033.safetensors": {
+   "n_terms": 56,
+   "n_xorbs": 54,
+   "bytes": 3221242544
+  },
+  "swift:model-00024-of-00033.safetensors": {
+   "n_terms": 52,
+   "n_xorbs": 52,
+   "bytes": 3221226016
+  },
+  "swift:model-00025-of-00033.safetensors": {
+   "n_terms": 1580,
+   "n_xorbs": 62,
+   "bytes": 3222274720
+  },
+  "swift:model-00026-of-00033.safetensors": {
+   "n_terms": 1015,
+   "n_xorbs": 56,
+   "bytes": 3221226016
+  },
+  "swift:model-00027-of-00033.safetensors": {
+   "n_terms": 405,
+   "n_xorbs": 57,
+   "bytes": 3292529624
+  },
+  "swift:model-00028-of-00033.safetensors": {
+   "n_terms": 810,
+   "n_xorbs": 56,
+   "bytes": 3223323312
+  },
+  "swift:model-00029-of-00033.safetensors": {
+   "n_terms": 465,
+   "n_xorbs": 54,
+   "bytes": 3221291704
+  },
+  "swift:model-00030-of-00033.safetensors": {
+   "n_terms": 370,
+   "n_xorbs": 52,
+   "bytes": 3221242544
+  },
+  "swift:model-00031-of-00033.safetensors": {
+   "n_terms": 161,
+   "n_xorbs": 79,
+   "bytes": 3990681312
+  },
+  "swift:model-00032-of-00033.safetensors": {
+   "n_terms": 1692,
+   "n_xorbs": 157,
+   "bytes": 3983571640
+  },
+  "swift:model-00033-of-00033.safetensors": {
+   "n_terms": 446,
+   "n_xorbs": 81,
+   "bytes": 1775812056
+  },
+  "tc:model-00019-of-00033.safetensors": {
+   "n_terms": 330,
+   "n_xorbs": 111,
+   "bytes": 3238003400
+  },
+  "tc:model-00020-of-00033.safetensors": {
+   "n_terms": 330,
+   "n_xorbs": 113,
+   "bytes": 3223389032
+  },
+  "tc:model-00027-of-00033.safetensors": {
+   "n_terms": 63,
+   "n_xorbs": 52,
+   "bytes": 3292529656
+  },
+  "tc:model-00028-of-00033.safetensors": {
+   "n_terms": 53,
+   "n_xorbs": 51,
+   "bytes": 3223323344
+  },
+  "tc:model-00031-of-00033.safetensors": {
+   "n_terms": 238,
+   "n_xorbs": 91,
+   "bytes": 3990681344
+  },
+  "tc:model-00032-of-00033.safetensors": {
+   "n_terms": 534,
+   "n_xorbs": 94,
+   "bytes": 3983571640
+  },
+  "tc:model-00033-of-00033.safetensors": {
+   "n_terms": 454,
+   "n_xorbs": 54,
+   "bytes": 1775812056
+  },
+  "stock:model-00011-of-00033.safetensors": {
+   "n_terms": 57,
+   "n_xorbs": 56,
+   "bytes": 3657863056
+  },
+  "stock:model-00012-of-00033.safetensors": {
+   "n_terms": 57,
+   "n_xorbs": 57,
+   "bytes": 3758097088
+  },
+  "stock:model-00013-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00014-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00015-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00016-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00017-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221291720
+  },
+  "stock:model-00018-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00019-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3238003400
+  },
+  "stock:model-00020-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3223389032
+  },
+  "stock:model-00021-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3225420512
+  },
+  "stock:model-00022-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00023-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221242576
+  },
+  "stock:model-00024-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00025-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3222274752
+  },
+  "stock:model-00026-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221226048
+  },
+  "stock:model-00027-of-00033.safetensors": {
+   "n_terms": 50,
+   "n_xorbs": 50,
+   "bytes": 3292529656
+  },
+  "stock:model-00028-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3223323344
+  },
+  "stock:model-00029-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221291736
+  },
+  "stock:model-00030-of-00033.safetensors": {
+   "n_terms": 49,
+   "n_xorbs": 49,
+   "bytes": 3221242576
+  },
+  "stock:model-00031-of-00033.safetensors": {
+   "n_terms": 64,
+   "n_xorbs": 62,
+   "bytes": 3990681344
+  },
+  "stock:model-00032-of-00033.safetensors": {
+   "n_terms": 64,
+   "n_xorbs": 62,
+   "bytes": 3983571640
+  },
+  "stock:model-00033-of-00033.safetensors": {
+   "n_terms": 28,
+   "n_xorbs": 28,
+   "bytes": 1775812056
+  },
+  "tc(identical-control):model-00012-of-00033.safetensors": {
+   "n_terms": 828,
+   "n_xorbs": 88
+  },
+  "tc(identical-control):model-00001-of-00033.safetensors": {
+   "n_terms": 58,
+   "n_xorbs": 58
+  }
+ }
+}

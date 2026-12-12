@@ -21,3 +21,6 @@ __pycache__/
 
 # Cartography IV: range-read third-party tensors (Qwen3-Next) and derived latent caches (untrusted / regenerable)
 /temporal_coadaptation/external/
+
+# Cartography V cached external payloads (ranged reads of third-party checkpoints; regenerable)
+/posttraining_anatomy/external/

@@ -1,0 +1,7 @@
+stock registry ok {'tensors': 1466, 'bf16_tensors': 1463, 'i64_tensors': 3, 'bf16_elements': 56823261808, 'i64_elements': 35, 'tensor_bytes': 113646523896}
+swift registry ok {'tensors': 1466, 'bf16_tensors': 1463, 'i64_tensors': 3, 'bf16_elements': 56823261808, 'i64_elements': 35, 'tensor_bytes': 113646523896}
+tc registry ok {'tensors': 1466, 'bf16_tensors': 1463, 'i64_tensors': 3, 'bf16_elements': 56823261808, 'i64_elements': 35, 'tensor_bytes': 113646523896}
+verifying local stock shard SHA-256 (ionice idle)...
+local stock ok: True
+wrote posttraining_anatomy/ARTIFACT_REGISTRY.json  {'wall_seconds': 104.06, 'cpu_user_seconds': 2.2, 'cpu_system_seconds': 0.4, 'cpu_children_user_seconds': 48.8, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.218, 'threads': 16}
+wrote posttraining_anatomy/results/stage_a_xet_plans_summary.json  {'wall_seconds': 104.07, 'cpu_user_seconds': 2.2, 'cpu_system_seconds': 0.4, 'cpu_children_user_seconds': 48.8, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.219, 'threads': 16}

@@ -1,0 +1,113 @@
+{
+ "schema": "mri.posttraining_anatomy/1",
+ "files": [
+  {
+   "file": "provenance_subjects.json",
+   "section": "provenance_subjects",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "provenance",
+   "sha256": "97e0904824a35000a5be9697d95b5d6d70e5bc76846e8d8f242ddbaef4e7009f",
+   "bytes": 197899
+  },
+  {
+   "file": "tensor_correspondence.json",
+   "section": "tensor_correspondence",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "provenance",
+   "sha256": "b59286ca6d80e2d3c318a71c8aa8d6c00441ba7f97b3718735e9772ac6a0b3b9",
+   "bytes": 1306262
+  },
+  {
+   "file": "equality_classification.json",
+   "section": "equality_classification",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "144879344bab924493ca71eebf5742bc5b1d0853e9f45b81fab3f81b2f99c596",
+   "bytes": 1403588
+  },
+  {
+   "file": "expert_unit_coverage.json",
+   "section": "expert_unit_coverage",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "9ea08c85a98e497c199486c6830ef0d9f58a04cc91891d798c8e35267e836c52",
+   "bytes": 15666019
+  },
+  {
+   "file": "delta_atlas.json",
+   "section": "delta_atlas",
+   "atlas_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "9c0e54ac18c93c891e0efe04f6a9fc7d5dd915185d946db22913dc4ba572100b",
+   "bytes": 3894739
+  },
+  {
+   "file": "update_alignment.json",
+   "section": "update_alignment",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "6142a63aabde46f6e5660a19cf54819a8a2e92aeff5f6f932fd30f6b91434c1f",
+   "bytes": 645963
+  },
+  {
+   "file": "low_rank.json",
+   "section": "low_rank",
+   "atlas_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "4f118d1cee40b1f1025e7d25936d529ed13b36c8be0cc58c3b604e6ca9f4237b",
+   "bytes": 1839235
+  },
+  {
+   "file": "gdn_temporal.json",
+   "section": "gdn_temporal",
+   "atlas_class": "functional_correspondence_test",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "registered_test",
+   "sha256": "706a40ff2fa4c9620af2aa0f6e7e84bbc78c9359d4f347b5fcdf10de0f3f5b54",
+   "bytes": 3062937
+  },
+  {
+   "file": "engram_routing_hc_identity.json",
+   "section": "engram_routing_hc_identity",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "5746192e53127acd18655f6bcba13434435e0db62191397664297d701b41a8cc",
+   "bytes": 653596
+  },
+  {
+   "file": "quantisation_controls.json",
+   "section": "quantisation_controls",
+   "atlas_class": "instrument_qualification",
+   "evidence_class": "descriptive_statistic",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "03125495c964f18c075aa8f49f874d102d2a3f51ec87957fbb00ac81fe6f34a0",
+   "bytes": 90915
+  },
+  {
+   "file": "resources.json",
+   "section": "resources",
+   "atlas_class": "provenance",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "provenance",
+   "sha256": "a0d59dfdffe54f15a92028a3553b5bf56fcac2d47a4db01739ff77bf43794a4f",
+   "bytes": 13816
+  },
+  {
+   "file": "unresolved.json",
+   "section": "unresolved",
+   "atlas_class": "proposed_experiment",
+   "evidence_class": "proposed_experiment",
+   "evidence_status": "unavailable",
+   "sha256": "468816844e2428b36a4d8625b705ba4a0f63d0479a008d7ad9fa41fd718c785c",
+   "bytes": 2908
+  }
+ ]
+}

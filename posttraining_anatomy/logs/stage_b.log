@@ -1,0 +1,2 @@
+wrote posttraining_anatomy/results/stage_b_verification.json  {'wall_seconds': 94.52, 'cpu_user_seconds': 480.0, 'cpu_system_seconds': 47.1, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 135.838, 'threads': 16}
+wrote posttraining_anatomy/TENSOR_CORRESPONDENCE.json  {'wall_seconds': 94.56, 'cpu_user_seconds': 480.0, 'cpu_system_seconds': 47.1, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 135.838, 'threads': 16}

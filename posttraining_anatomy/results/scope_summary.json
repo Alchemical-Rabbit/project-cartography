@@ -1,0 +1,3876 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/stage_cd_scope.py",
+  "script_sha256": "e4ad8c0d1f00496a8fb6a92fb4c7caad12990095d6b6786b8485a89bcb5c645e",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T15:57:52+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 43.63,
+   "cpu_user_seconds": 22.2,
+   "cpu_system_seconds": 21.2,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 16.544,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": "a47e89ea6191fbf47c6e9e1b788f9630eb80d52f9ecfe28eb61ea0a7b43766a3",
+  "protocol_frozen_prefix_ok": true,
+  "remote_payload_bytes_to_date": 12616512673
+ },
+ "swift": {
+  "by_component": {
+   "embed": {
+    "n": 1,
+    "bytes": 1017118720,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1017118720,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_conv": {
+    "n": 1,
+    "bytes": 65536,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 65536,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_meta": {
+    "n": 3,
+    "bytes": 280,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 280,
+    "crypto_identical": 0,
+    "full_identical": 3,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_norm": {
+    "n": 3,
+    "bytes": 49152,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 49152,
+    "crypto_identical": 0,
+    "full_identical": 3,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_proj": {
+    "n": 2,
+    "bytes": 41943040,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 41943040,
+    "crypto_identical": 0,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_table": {
+    "n": 128,
+    "bytes": 40960917504,
+    "unknown_bytes": 2407003381,
+    "proven_bytes": 38551819435,
+    "fetched_bytes": 2094688,
+    "crypto_identical": 120,
+    "full_identical": 0,
+    "full_different": 0,
+    "sampled_identical": 8,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 0.9412365853190435
+   },
+   "gdn_ab": {
+    "n": 60,
+    "bytes": 7864320,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 7864320,
+    "crypto_identical": 0,
+    "full_identical": 60,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_conv": {
+    "n": 30,
+    "bytes": 1966080,
+    "unknown_bytes": 0,
+    "proven_bytes": 131072,
+    "fetched_bytes": 1835008,
+    "crypto_identical": 2,
+    "full_identical": 28,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_decay": {
+    "n": 60,
+    "bytes": 3840,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 3840,
+    "crypto_identical": 0,
+    "full_identical": 60,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_norm": {
+    "n": 30,
+    "bytes": 7680,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 7680,
+    "crypto_identical": 0,
+    "full_identical": 30,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_out": {
+    "n": 30,
+    "bytes": 503316480,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 503316480,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 30,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_qkv": {
+    "n": 30,
+    "bytes": 1006632960,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1006632960,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 30,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_z": {
+    "n": 30,
+    "bytes": 503316480,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 503316480,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 30,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_final": {
+    "n": 3,
+    "bytes": 8404992,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 8404992,
+    "crypto_identical": 0,
+    "full_identical": 3,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_inject": {
+    "n": 80,
+    "bytes": 5242880,
+    "unknown_bytes": 0,
+    "proven_bytes": 196608,
+    "fetched_bytes": 5046272,
+    "crypto_identical": 3,
+    "full_identical": 77,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_mix": {
+    "n": 160,
+    "bytes": 671088640,
+    "unknown_bytes": 0,
+    "proven_bytes": 4184513,
+    "fetched_bytes": 666904127,
+    "crypto_identical": 0,
+    "full_identical": 160,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_read_norm": {
+    "n": 80,
+    "bytes": 1310720,
+    "unknown_bytes": 0,
+    "proven_bytes": 65536,
+    "fetched_bytes": 1245184,
+    "crypto_identical": 4,
+    "full_identical": 76,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "moe_routed": {
+    "n": 80,
+    "bytes": 64424509440,
+    "unknown_bytes": 14083880709,
+    "proven_bytes": 49232712483,
+    "fetched_bytes": 1107916248,
+    "crypto_identical": 28,
+    "full_identical": 0,
+    "full_different": 0,
+    "sampled_identical": 52,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 0.7813893992919475
+   },
+   "moe_router": {
+    "n": 40,
+    "bytes": 41943040,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 41943040,
+    "crypto_identical": 0,
+    "full_identical": 40,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "moe_shared": {
+    "n": 120,
+    "bytes": 251658240,
+    "unknown_bytes": 0,
+    "proven_bytes": 14042,
+    "fetched_bytes": 251644198,
+    "crypto_identical": 0,
+    "full_identical": 120,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "moe_shared_gate": {
+    "n": 40,
+    "bytes": 163840,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 163840,
+    "crypto_identical": 0,
+    "full_identical": 40,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:hc_inject": {
+    "n": 2,
+    "bytes": 131072,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 131072,
+    "crypto_identical": 0,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:hc_mix": {
+    "n": 4,
+    "bytes": 16777216,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16777216,
+    "crypto_identical": 0,
+    "full_identical": 4,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:hc_read_norm": {
+    "n": 2,
+    "bytes": 32768,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 32768,
+    "crypto_identical": 0,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_routed": {
+    "n": 2,
+    "bytes": 1610612736,
+    "unknown_bytes": 1506803712,
+    "proven_bytes": 0,
+    "fetched_bytes": 103809024,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 0,
+    "sampled_identical": 2,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 0.064453125
+   },
+   "mtp:moe_router": {
+    "n": 1,
+    "bytes": 1048576,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1048576,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_shared": {
+    "n": 3,
+    "bytes": 6291456,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 6291456,
+    "crypto_identical": 0,
+    "full_identical": 3,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_shared_gate": {
+    "n": 1,
+    "bytes": 4096,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 4096,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:mtp_fc": {
+    "n": 2,
+    "bytes": 16777216,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16777216,
+    "crypto_identical": 0,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:mtp_hc_final": {
+    "n": 3,
+    "bytes": 8404992,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 8404992,
+    "crypto_identical": 0,
+    "full_identical": 3,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:mtp_norm": {
+    "n": 2,
+    "bytes": 20480,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 20480,
+    "crypto_identical": 0,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_indexer": {
+    "n": 3,
+    "bytes": 2621952,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 2621952,
+    "crypto_identical": 0,
+    "full_identical": 3,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_k": {
+    "n": 1,
+    "bytes": 2097152,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 2097152,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_o": {
+    "n": 1,
+    "bytes": 16777216,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16777216,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_q": {
+    "n": 1,
+    "bytes": 33554432,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 33554432,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_qk_norm": {
+    "n": 2,
+    "bytes": 1024,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1024,
+    "crypto_identical": 0,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_v": {
+    "n": 1,
+    "bytes": 2097152,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 2097152,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_indexer": {
+    "n": 30,
+    "bytes": 26219520,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 26219520,
+    "crypto_identical": 0,
+    "full_identical": 30,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_k": {
+    "n": 10,
+    "bytes": 20971520,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 20971520,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_o": {
+    "n": 10,
+    "bytes": 167772160,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 167772160,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_q": {
+    "n": 10,
+    "bytes": 335544320,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 335544320,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_qk_norm": {
+    "n": 20,
+    "bytes": 10240,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 10240,
+    "crypto_identical": 0,
+    "full_identical": 20,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_v": {
+    "n": 10,
+    "bytes": 20971520,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 20971520,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "readout": {
+    "n": 1,
+    "bytes": 1017118720,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1017118720,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "vision": {
+    "n": 333,
+    "bytes": 893142496,
+    "unknown_bytes": 687398947,
+    "proven_bytes": 203487945,
+    "fetched_bytes": 2255604,
+    "crypto_identical": 46,
+    "full_identical": 197,
+    "full_different": 0,
+    "sampled_identical": 90,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 0.23035915312666977
+   }
+  },
+  "class_totals": {
+   "crypto_identical": 203,
+   "full_identical": 981,
+   "full_different": 130,
+   "sampled_identical": 152,
+   "sampled_different": 0,
+   "not_inspected": 0,
+   "correspondence_unresolved": 0
+  },
+  "param_totals_by_class": {
+   "crypto_identical": 30559599360,
+   "full_identical": 1609490428,
+   "full_different": 1279262720,
+   "sampled_identical": 23374909440,
+   "sampled_different": 0,
+   "not_inspected": 0,
+   "correspondence_unresolved": 0
+  },
+  "kimi_claimed_roster": {
+   "claimed_n": 130,
+   "claimed_classes": {
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 130,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0
+   },
+   "claimed_not_different": [],
+   "different_outside_claim": []
+  },
+  "n_differing_tensors": 130,
+  "routed_expert_units_decoder": {
+   "units": 30720,
+   "units_with_any_evidence": 30720,
+   "units_fully_known": 23424,
+   "units_differing": 0,
+   "inspected_or_proven_fraction_of_bytes": 0.7813893951941282,
+   "bound95_fraction_units_with_dense_change_if_none_detected": 9.75125719531178e-05,
+   "differing_units": []
+  },
+  "routed_expert_units_mtp": {
+   "units": 768,
+   "units_with_any_evidence": 768,
+   "units_fully_known": 0,
+   "units_differing": 0,
+   "inspected_or_proven_fraction_of_bytes": 0.064453125,
+   "bound95_fraction_units_with_dense_change_if_none_detected": 0.003893095243464595,
+   "differing_units": []
+  },
+  "mtp_vs_both_stock_revisions": {
+   "mtp.fc_embedding.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.fc_hidden.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.hyper_connection_mixer.hc_norm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.hyper_connection_mixer.input_mix_weight_down.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.hyper_connection_mixer.input_mix_weight_up.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.attn_hyper_connection.hc_norm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.experts.down_proj": {
+    "class_vs_pinned": "sampled_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.experts.gate_up_proj": {
+    "class_vs_pinned": "sampled_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.gate.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.shared_expert.down_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.shared_expert.gate_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.shared_expert.up_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp.shared_expert_gate.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp_hyper_connection.block_inject_weight.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp_hyper_connection.hc_norm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp_hyper_connection.input_mix_weight_down.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.mlp_hyper_connection.input_mix_weight_up.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.indexer.index_qk_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.indexer.k_layernorm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.indexer.q_layernorm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.k_norm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.k_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.o_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.q_norm.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.q_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.layers.0.self_attn.v_proj.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.pre_fc_norm_embedding.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   },
+   "mtp.pre_fc_norm_hidden.weight": {
+    "class_vs_pinned": "full_identical",
+    "differ_vs_pinned": 0
+   }
+  },
+  "unknown_bytes_total": 18685086749,
+  "unknown_bytes_by_component": {
+   "engram_table": 2407003381,
+   "moe_routed": 14083880709,
+   "mtp:moe_routed": 1506803712,
+   "vision": 687398947
+  }
+ },
+ "tc": {
+  "by_component": {
+   "embed": {
+    "n": 1,
+    "bytes": 1017118720,
+    "unknown_bytes": 0,
+    "proven_bytes": 939195897,
+    "fetched_bytes": 77922823,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_conv": {
+    "n": 1,
+    "bytes": 65536,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 65536,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_meta": {
+    "n": 3,
+    "bytes": 280,
+    "unknown_bytes": 0,
+    "proven_bytes": 280,
+    "fetched_bytes": 0,
+    "crypto_identical": 3,
+    "full_identical": 0,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_norm": {
+    "n": 3,
+    "bytes": 49152,
+    "unknown_bytes": 0,
+    "proven_bytes": 16384,
+    "fetched_bytes": 32768,
+    "crypto_identical": 1,
+    "full_identical": 2,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_proj": {
+    "n": 2,
+    "bytes": 41943040,
+    "unknown_bytes": 0,
+    "proven_bytes": 41606457,
+    "fetched_bytes": 336583,
+    "crypto_identical": 1,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "engram_table": {
+    "n": 128,
+    "bytes": 40960917504,
+    "unknown_bytes": 0,
+    "proven_bytes": 40960917504,
+    "fetched_bytes": 0,
+    "crypto_identical": 128,
+    "full_identical": 0,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_ab": {
+    "n": 60,
+    "bytes": 7864320,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 7864320,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 60,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_conv": {
+    "n": 30,
+    "bytes": 1966080,
+    "unknown_bytes": 0,
+    "proven_bytes": 400329,
+    "fetched_bytes": 1565751,
+    "crypto_identical": 1,
+    "full_identical": 29,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_decay": {
+    "n": 60,
+    "bytes": 3840,
+    "unknown_bytes": 0,
+    "proven_bytes": 192,
+    "fetched_bytes": 3648,
+    "crypto_identical": 3,
+    "full_identical": 57,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_norm": {
+    "n": 30,
+    "bytes": 7680,
+    "unknown_bytes": 0,
+    "proven_bytes": 256,
+    "fetched_bytes": 7424,
+    "crypto_identical": 1,
+    "full_identical": 29,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_out": {
+    "n": 30,
+    "bytes": 503316480,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 503316480,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 30,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_qkv": {
+    "n": 30,
+    "bytes": 1006632960,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1006632960,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 30,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "gdn_z": {
+    "n": 30,
+    "bytes": 503316480,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 503316480,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 30,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_final": {
+    "n": 3,
+    "bytes": 8404992,
+    "unknown_bytes": 0,
+    "proven_bytes": 8404992,
+    "fetched_bytes": 0,
+    "crypto_identical": 3,
+    "full_identical": 0,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_inject": {
+    "n": 80,
+    "bytes": 5242880,
+    "unknown_bytes": 0,
+    "proven_bytes": 1180512,
+    "fetched_bytes": 4062368,
+    "crypto_identical": 15,
+    "full_identical": 65,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_mix": {
+    "n": 160,
+    "bytes": 671088640,
+    "unknown_bytes": 0,
+    "proven_bytes": 262212558,
+    "fetched_bytes": 408876082,
+    "crypto_identical": 46,
+    "full_identical": 114,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "hc_read_norm": {
+    "n": 80,
+    "bytes": 1310720,
+    "unknown_bytes": 0,
+    "proven_bytes": 417022,
+    "fetched_bytes": 893698,
+    "crypto_identical": 23,
+    "full_identical": 57,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "moe_routed": {
+    "n": 80,
+    "bytes": 64424509440,
+    "unknown_bytes": 4229639681,
+    "proven_bytes": 59754263043,
+    "fetched_bytes": 440606716,
+    "crypto_identical": 68,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 11,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 0.9343473513765881
+   },
+   "moe_router": {
+    "n": 40,
+    "bytes": 41943040,
+    "unknown_bytes": 0,
+    "proven_bytes": 13735174,
+    "fetched_bytes": 28207866,
+    "crypto_identical": 3,
+    "full_identical": 37,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "moe_shared": {
+    "n": 120,
+    "bytes": 251658240,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 251658240,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 120,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "moe_shared_gate": {
+    "n": 40,
+    "bytes": 163840,
+    "unknown_bytes": 0,
+    "proven_bytes": 28672,
+    "fetched_bytes": 135168,
+    "crypto_identical": 7,
+    "full_identical": 33,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:hc_inject": {
+    "n": 2,
+    "bytes": 131072,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 131072,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 2,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:hc_mix": {
+    "n": 4,
+    "bytes": 16777216,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16777216,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 4,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:hc_read_norm": {
+    "n": 2,
+    "bytes": 32768,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 32768,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 2,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_routed": {
+    "n": 2,
+    "bytes": 1610612736,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1610612736,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 2,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_router": {
+    "n": 1,
+    "bytes": 1048576,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1048576,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 1,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_shared": {
+    "n": 3,
+    "bytes": 6291456,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 6291456,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 3,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:moe_shared_gate": {
+    "n": 1,
+    "bytes": 4096,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 4096,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 1,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:mtp_fc": {
+    "n": 2,
+    "bytes": 16777216,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16777216,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 2,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:mtp_hc_final": {
+    "n": 3,
+    "bytes": 8404992,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 8404992,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 3,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:mtp_norm": {
+    "n": 2,
+    "bytes": 20480,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 20480,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 2,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_indexer": {
+    "n": 3,
+    "bytes": 2621952,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 2621952,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 3,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_k": {
+    "n": 1,
+    "bytes": 2097152,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 2097152,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 1,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_o": {
+    "n": 1,
+    "bytes": 16777216,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16777216,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 1,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_q": {
+    "n": 1,
+    "bytes": 33554432,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 33554432,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 1,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_qk_norm": {
+    "n": 2,
+    "bytes": 1024,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 1024,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 2,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "mtp:qsa_v": {
+    "n": 1,
+    "bytes": 2097152,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 2097152,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 1,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_indexer": {
+    "n": 30,
+    "bytes": 26219520,
+    "unknown_bytes": 0,
+    "proven_bytes": 12875921,
+    "fetched_bytes": 13343599,
+    "crypto_identical": 2,
+    "full_identical": 28,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_k": {
+    "n": 10,
+    "bytes": 20971520,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 20971520,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_o": {
+    "n": 10,
+    "bytes": 167772160,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 167772160,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_q": {
+    "n": 10,
+    "bytes": 335544320,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 335544320,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_qk_norm": {
+    "n": 20,
+    "bytes": 10240,
+    "unknown_bytes": 0,
+    "proven_bytes": 1024,
+    "fetched_bytes": 9216,
+    "crypto_identical": 2,
+    "full_identical": 18,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "qsa_v": {
+    "n": 10,
+    "bytes": 20971520,
+    "unknown_bytes": 0,
+    "proven_bytes": 0,
+    "fetched_bytes": 20971520,
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 10,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "readout": {
+    "n": 1,
+    "bytes": 1017118720,
+    "unknown_bytes": 0,
+    "proven_bytes": 1005699750,
+    "fetched_bytes": 11418970,
+    "crypto_identical": 0,
+    "full_identical": 1,
+    "full_different": 0,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 1.0
+   },
+   "vision": {
+    "n": 333,
+    "bytes": 893142496,
+    "unknown_bytes": 524818627,
+    "proven_bytes": 366842215,
+    "fetched_bytes": 1481654,
+    "crypto_identical": 148,
+    "full_identical": 123,
+    "full_different": 0,
+    "sampled_identical": 62,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0,
+    "known_fraction": 0.41239093498469026
+   }
+  },
+  "class_totals": {
+   "crypto_identical": 455,
+   "full_identical": 597,
+   "full_different": 341,
+   "sampled_identical": 73,
+   "sampled_different": 0,
+   "not_inspected": 0,
+   "correspondence_unresolved": 0
+  },
+  "param_totals_by_class": {
+   "crypto_identical": 47880106780,
+   "full_identical": 1846258912,
+   "full_different": 2267648768,
+   "sampled_identical": 4829247488,
+   "sampled_different": 0,
+   "not_inspected": 0,
+   "correspondence_unresolved": 0
+  },
+  "kimi_claimed_roster": {
+   "claimed_n": 130,
+   "claimed_classes": {
+    "crypto_identical": 0,
+    "full_identical": 0,
+    "full_different": 130,
+    "sampled_identical": 0,
+    "sampled_different": 0,
+    "not_inspected": 0,
+    "correspondence_unresolved": 0
+   },
+   "claimed_not_different": [],
+   "different_outside_claim": [
+    "model.language_model.layers.0.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.0.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.0.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.0.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.0.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.1.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.1.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.1.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.1.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.10.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.10.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.10.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.10.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.10.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.11.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.11.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.11.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.12.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.12.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.12.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.12.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.12.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.13.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.13.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.13.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.13.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.13.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.14.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.14.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.14.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.14.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.15.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.15.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.15.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.16.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.16.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.16.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.16.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.16.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.17.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.17.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.17.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.17.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.18.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.18.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.18.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.18.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.18.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.19.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.19.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.19.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.2.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.2.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.2.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.2.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.2.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.20.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.20.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.20.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.20.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.20.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.21.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.21.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.21.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.21.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.21.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.22.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.22.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.22.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.22.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.22.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.23.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.23.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.23.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.24.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.24.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.24.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.24.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.24.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.25.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.25.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.25.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.25.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.25.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.26.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.26.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.26.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.26.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.27.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.27.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.27.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.28.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.28.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.28.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.28.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.28.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.29.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.29.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.29.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.29.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.29.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.3.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.3.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.3.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.30.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.30.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.30.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.30.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.30.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.31.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.31.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.31.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.32.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.32.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.32.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.32.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.32.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.33.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.33.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.33.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.33.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.33.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.34.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.34.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.34.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.34.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.34.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.35.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.35.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.35.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.36.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.36.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.36.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.36.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.36.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.37.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.37.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.37.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.37.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.37.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.38.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.38.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.38.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.38.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.38.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.39.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.39.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.39.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.4.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.4.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.4.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.4.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.4.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.5.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.5.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.5.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.5.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.5.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.6.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.6.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.6.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.6.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.6.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.7.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.7.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.7.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.8.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.8.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.8.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.8.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.8.mlp.shared_expert.up_proj.weight",
+    "model.language_model.layers.9.linear_attn.in_proj_a.weight",
+    "model.language_model.layers.9.linear_attn.in_proj_b.weight",
+    "model.language_model.layers.9.mlp.shared_expert.down_proj.weight",
+    "model.language_model.layers.9.mlp.shared_expert.gate_proj.weight",
+    "model.language_model.layers.9.mlp.shared_expert.up_proj.weight",
+    "mtp.fc_embedding.weight",
+    "mtp.fc_hidden.weight",
+    "mtp.hyper_connection_mixer.hc_norm.weight",
+    "mtp.hyper_connection_mixer.input_mix_weight_down.weight",
+    "mtp.hyper_connection_mixer.input_mix_weight_up.weight",
+    "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight",
+    "mtp.layers.0.attn_hyper_connection.hc_norm.weight",
+    "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight",
+    "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight",
+    "mtp.layers.0.mlp.experts.down_proj",
+    "mtp.layers.0.mlp.experts.gate_up_proj",
+    "mtp.layers.0.mlp.gate.weight",
+    "mtp.layers.0.mlp.shared_expert.down_proj.weight",
+    "mtp.layers.0.mlp.shared_expert.gate_proj.weight",
+    "mtp.layers.0.mlp.shared_expert.up_proj.weight",
+    "mtp.layers.0.mlp.shared_expert_gate.weight",
+    "mtp.layers.0.mlp_hyper_connection.block_inject_weight.weight",
+    "mtp.layers.0.mlp_hyper_connection.hc_norm.weight",
+    "mtp.layers.0.mlp_hyper_connection.input_mix_weight_down.weight",
+    "mtp.layers.0.mlp_hyper_connection.input_mix_weight_up.weight",
+    "mtp.layers.0.self_attn.indexer.index_qk_proj.weight",
+    "mtp.layers.0.self_attn.indexer.k_layernorm.weight",
+    "mtp.layers.0.self_attn.indexer.q_layernorm.weight",
+    "mtp.layers.0.self_attn.k_norm.weight",
+    "mtp.layers.0.self_attn.k_proj.weight",
+    "mtp.layers.0.self_attn.o_proj.weight",
+    "mtp.layers.0.self_attn.q_norm.weight",
+    "mtp.layers.0.self_attn.q_proj.weight",
+    "mtp.layers.0.self_attn.v_proj.weight",
+    "mtp.pre_fc_norm_embedding.weight",
+    "mtp.pre_fc_norm_hidden.weight"
+   ]
+  },
+  "n_differing_tensors": 341,
+  "routed_expert_units_decoder": {
+   "units": 30720,
+   "units_with_any_evidence": 30720,
+   "units_fully_known": 28356,
+   "units_differing": 0,
+   "inspected_or_proven_fraction_of_bytes": 0.9343473334331065,
+   "bound95_fraction_units_with_dense_change_if_none_detected": 9.75125719531178e-05,
+   "differing_units": []
+  },
+  "routed_expert_units_mtp": {
+   "units": 768,
+   "units_with_any_evidence": 768,
+   "units_fully_known": 768,
+   "units_differing": 768,
+   "inspected_or_proven_fraction_of_bytes": 1.0,
+   "bound95_fraction_units_with_dense_change_if_none_detected": null,
+   "differing_units": [
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     0,
+     "down",
+     1044335,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     1,
+     "down",
+     1044444,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     3,
+     "down",
+     1045712,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     2,
+     "down",
+     1044171,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     5,
+     "down",
+     1045242,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     4,
+     "down",
+     1045866,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     7,
+     "down",
+     1044743,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     8,
+     "down",
+     1044487,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     9,
+     "down",
+     1044725,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     6,
+     "down",
+     1044889,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     10,
+     "down",
+     1045353,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     11,
+     "down",
+     1044797,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     13,
+     "down",
+     1045010,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     12,
+     "down",
+     1044842,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     14,
+     "down",
+     1044741,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     15,
+     "down",
+     1044374,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     16,
+     "down",
+     1044964,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     17,
+     "down",
+     1045367,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     18,
+     "down",
+     1044654,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     19,
+     "down",
+     1045472,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     20,
+     "down",
+     1044922,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     21,
+     "down",
+     1044856,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     22,
+     "down",
+     1044847,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     23,
+     "down",
+     1044655,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     24,
+     "down",
+     1044677,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     26,
+     "down",
+     1045722,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     25,
+     "down",
+     1044957,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     27,
+     "down",
+     1044578,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     28,
+     "down",
+     1044377,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     29,
+     "down",
+     1045737,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     30,
+     "down",
+     1044423,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     31,
+     "down",
+     1044769,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     32,
+     "down",
+     1044994,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     33,
+     "down",
+     1044580,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     34,
+     "down",
+     1044841,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     36,
+     "down",
+     1044951,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     35,
+     "down",
+     1045053,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     37,
+     "down",
+     1044791,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     39,
+     "down",
+     1045058,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     40,
+     "down",
+     1045056,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     41,
+     "down",
+     1045107,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     43,
+     "down",
+     1044811,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     38,
+     "down",
+     1044598,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     42,
+     "down",
+     1045073,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     44,
+     "down",
+     1044980,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     45,
+     "down",
+     1045584,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     46,
+     "down",
+     1045097,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     47,
+     "down",
+     1044961,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     48,
+     "down",
+     1045037,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     49,
+     "down",
+     1044856,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     50,
+     "down",
+     1045272,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     51,
+     "down",
+     1045368,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     52,
+     "down",
+     1045495,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     53,
+     "down",
+     1045740,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     54,
+     "down",
+     1044949,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     55,
+     "down",
+     1044936,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     56,
+     "down",
+     1044797,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     57,
+     "down",
+     1044522,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     58,
+     "down",
+     1045391,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     59,
+     "down",
+     1044330,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     60,
+     "down",
+     1044505,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     61,
+     "down",
+     1044796,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     62,
+     "down",
+     1045210,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     63,
+     "down",
+     1044538,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     65,
+     "down",
+     1044743,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     64,
+     "down",
+     1045100,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     66,
+     "down",
+     1044774,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     68,
+     "down",
+     1044834,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     67,
+     "down",
+     1044732,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     70,
+     "down",
+     1044791,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     69,
+     "down",
+     1044846,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     71,
+     "down",
+     1043523,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     72,
+     "down",
+     1045703,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     73,
+     "down",
+     1044643,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     74,
+     "down",
+     1045445,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     75,
+     "down",
+     1045131,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     76,
+     "down",
+     1044726,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     77,
+     "down",
+     1044851,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     78,
+     "down",
+     1045198,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     79,
+     "down",
+     1045142,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     80,
+     "down",
+     1045428,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     81,
+     "down",
+     1045980,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     82,
+     "down",
+     1044857,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     83,
+     "down",
+     1044467,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     84,
+     "down",
+     1044906,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     85,
+     "down",
+     1044644,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     87,
+     "down",
+     1045593,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     86,
+     "down",
+     1044573,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     88,
+     "down",
+     1045353,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     89,
+     "down",
+     1044627,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     90,
+     "down",
+     1045163,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     91,
+     "down",
+     1045428,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     92,
+     "down",
+     1045332,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     93,
+     "down",
+     1045209,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     94,
+     "down",
+     1045156,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     95,
+     "down",
+     1044458,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     96,
+     "down",
+     1045453,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     97,
+     "down",
+     1044894,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     101,
+     "down",
+     1045665,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     98,
+     "down",
+     1044897,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     99,
+     "down",
+     1044996,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     100,
+     "down",
+     1044868,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     102,
+     "down",
+     1044727,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     103,
+     "down",
+     1044846,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     104,
+     "down",
+     1045479,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     105,
+     "down",
+     1045027,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     106,
+     "down",
+     1044704,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     107,
+     "down",
+     1045353,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     108,
+     "down",
+     1044155,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     109,
+     "down",
+     1045036,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     110,
+     "down",
+     1045448,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     112,
+     "down",
+     1044936,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     111,
+     "down",
+     1044888,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     113,
+     "down",
+     1044727,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     114,
+     "down",
+     1044861,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     115,
+     "down",
+     1044939,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     116,
+     "down",
+     1044457,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     118,
+     "down",
+     1044765,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     117,
+     "down",
+     1045092,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     120,
+     "down",
+     1044738,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     119,
+     "down",
+     1044939,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     122,
+     "down",
+     1045426,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     123,
+     "down",
+     1044893,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     121,
+     "down",
+     1044330,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     124,
+     "down",
+     1045462,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     125,
+     "down",
+     1045157,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     126,
+     "down",
+     1044809,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     127,
+     "down",
+     1044627,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     128,
+     "down",
+     1045172,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     130,
+     "down",
+     1044434,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     129,
+     "down",
+     1045067,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     131,
+     "down",
+     1044491,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     132,
+     "down",
+     1045137,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     133,
+     "down",
+     1044361,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     134,
+     "down",
+     1045100,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     135,
+     "down",
+     1044714,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     136,
+     "down",
+     1045014,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     137,
+     "down",
+     1045327,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     139,
+     "down",
+     1045257,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     138,
+     "down",
+     1045061,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     140,
+     "down",
+     1044836,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     141,
+     "down",
+     1045284,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     143,
+     "down",
+     1044816,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     142,
+     "down",
+     1045247,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     144,
+     "down",
+     1045182,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     145,
+     "down",
+     1044944,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     146,
+     "down",
+     1045185,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     147,
+     "down",
+     1045020,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     148,
+     "down",
+     1044698,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     149,
+     "down",
+     1044478,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     151,
+     "down",
+     1045525,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     150,
+     "down",
+     1045353,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     152,
+     "down",
+     1044294,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     153,
+     "down",
+     1044445,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     154,
+     "down",
+     1044843,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     155,
+     "down",
+     1044852,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     156,
+     "down",
+     1044930,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     158,
+     "down",
+     1044634,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     157,
+     "down",
+     1044862,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     159,
+     "down",
+     1044926,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     160,
+     "down",
+     1045580,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     161,
+     "down",
+     1044881,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     162,
+     "down",
+     1044730,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     163,
+     "down",
+     1044899,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     165,
+     "down",
+     1045051,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     164,
+     "down",
+     1045342,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     166,
+     "down",
+     1045497,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     167,
+     "down",
+     1045201,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     168,
+     "down",
+     1044824,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     169,
+     "down",
+     1044924,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     170,
+     "down",
+     1044827,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     171,
+     "down",
+     1044569,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     172,
+     "down",
+     1044843,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     173,
+     "down",
+     1045130,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     176,
+     "down",
+     1044847,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     175,
+     "down",
+     1045096,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     174,
+     "down",
+     1044494,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     177,
+     "down",
+     1045166,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     178,
+     "down",
+     1044833,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     179,
+     "down",
+     1044923,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     180,
+     "down",
+     1044916,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     183,
+     "down",
+     1044487,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     181,
+     "down",
+     1045701,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     184,
+     "down",
+     1044887,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     182,
+     "down",
+     1044999,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     185,
+     "down",
+     1044933,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     186,
+     "down",
+     1045755,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     187,
+     "down",
+     1044907,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     188,
+     "down",
+     1044695,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     189,
+     "down",
+     1045185,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     192,
+     "down",
+     1044986,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     191,
+     "down",
+     1044924,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     190,
+     "down",
+     1045139,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     193,
+     "down",
+     1044895,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     194,
+     "down",
+     1044912,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     195,
+     "down",
+     1045558,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     196,
+     "down",
+     1045034,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     197,
+     "down",
+     1044837,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     198,
+     "down",
+     1045051,
+     1050624
+    ],
+    [
+     "mtp.layers.0.mlp.experts.down_proj",
+     199,
+     "down",
+     1044849,
+     1050624
+    ]
+   ]
+  },
+  "mtp_vs_both_stock_revisions": {
+   "mtp.fc_embedding.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 4183939,
+    "vs_849378c8": {
+     "elements": 4194304,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.fc_hidden.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 4186538,
+    "vs_849378c8": {
+     "elements": 4194304,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.hyper_connection_mixer.hc_norm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 5963,
+    "vs_849378c8": {
+     "elements": 8192,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.hyper_connection_mixer.input_mix_weight_down.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2073131,
+    "vs_849378c8": {
+     "elements": 2097152,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.hyper_connection_mixer.input_mix_weight_up.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2039997,
+    "vs_849378c8": {
+     "elements": 2097152,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 32457,
+    "vs_849378c8": {
+     "elements": 32768,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.attn_hyper_connection.hc_norm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 7338,
+    "vs_849378c8": {
+     "elements": 8192,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2066153,
+    "vs_849378c8": {
+     "elements": 2097152,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2019443,
+    "vs_849378c8": {
+     "elements": 2097152,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp.experts.down_proj": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 266989868,
+    "vs_849378c8": {
+     "elements": 524288,
+     "differ": 0,
+     "uncovered_bytes": 535822336
+    }
+   },
+   "mtp.layers.0.mlp.experts.gate_up_proj": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 534101107,
+    "vs_849378c8": {
+     "elements": 1048576,
+     "differ": 0,
+     "uncovered_bytes": 1071644672
+    }
+   },
+   "mtp.layers.0.mlp.gate.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 521389,
+    "vs_849378c8": {
+     "elements": 524288,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp.shared_expert.down_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1042822,
+    "vs_849378c8": {
+     "elements": 1048576,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp.shared_expert.gate_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1044077,
+    "vs_849378c8": {
+     "elements": 1048576,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp.shared_expert.up_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1043759,
+    "vs_849378c8": {
+     "elements": 1048576,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp.shared_expert_gate.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2037,
+    "vs_849378c8": {
+     "elements": 2048,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp_hyper_connection.block_inject_weight.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 32494,
+    "vs_849378c8": {
+     "elements": 32768,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp_hyper_connection.hc_norm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 6984,
+    "vs_849378c8": {
+     "elements": 8192,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp_hyper_connection.input_mix_weight_down.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2076608,
+    "vs_849378c8": {
+     "elements": 2097152,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.mlp_hyper_connection.input_mix_weight_up.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 2044857,
+    "vs_849378c8": {
+     "elements": 2097152,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.indexer.index_qk_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1307955,
+    "vs_849378c8": {
+     "elements": 1310720,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.indexer.k_layernorm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 127,
+    "vs_849378c8": {
+     "elements": 128,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.indexer.q_layernorm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 125,
+    "vs_849378c8": {
+     "elements": 128,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.k_norm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 251,
+    "vs_849378c8": {
+     "elements": 256,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.k_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1044417,
+    "vs_849378c8": {
+     "elements": 1048576,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.o_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 8337455,
+    "vs_849378c8": {
+     "elements": 8388608,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.q_norm.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 254,
+    "vs_849378c8": {
+     "elements": 256,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.q_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 16692847,
+    "vs_849378c8": {
+     "elements": 16777216,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.layers.0.self_attn.v_proj.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1040764,
+    "vs_849378c8": {
+     "elements": 1048576,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.pre_fc_norm_embedding.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 1819,
+    "vs_849378c8": {
+     "elements": 2048,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   },
+   "mtp.pre_fc_norm_hidden.weight": {
+    "class_vs_pinned": "full_different",
+    "differ_vs_pinned": 8007,
+    "vs_849378c8": {
+     "elements": 8192,
+     "differ": 0,
+     "uncovered_bytes": 0
+    }
+   }
+  },
+  "unknown_bytes_total": 4754458308,
+  "unknown_bytes_by_component": {
+   "moe_routed": 4229639681,
+   "vision": 524818627
+  }
+ },
+ "overlap": {
+  "both": [
+   "model.language_model.layers.0.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.0.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.0.linear_attn.out_proj.weight",
+   "model.language_model.layers.1.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.1.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.1.linear_attn.out_proj.weight",
+   "model.language_model.layers.10.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.10.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.10.linear_attn.out_proj.weight",
+   "model.language_model.layers.11.self_attn.k_proj.weight",
+   "model.language_model.layers.11.self_attn.o_proj.weight",
+   "model.language_model.layers.11.self_attn.q_proj.weight",
+   "model.language_model.layers.11.self_attn.v_proj.weight",
+   "model.language_model.layers.12.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.12.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.12.linear_attn.out_proj.weight",
+   "model.language_model.layers.13.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.13.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.13.linear_attn.out_proj.weight",
+   "model.language_model.layers.14.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.14.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.14.linear_attn.out_proj.weight",
+   "model.language_model.layers.15.self_attn.k_proj.weight",
+   "model.language_model.layers.15.self_attn.o_proj.weight",
+   "model.language_model.layers.15.self_attn.q_proj.weight",
+   "model.language_model.layers.15.self_attn.v_proj.weight",
+   "model.language_model.layers.16.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.16.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.16.linear_attn.out_proj.weight",
+   "model.language_model.layers.17.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.17.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.17.linear_attn.out_proj.weight",
+   "model.language_model.layers.18.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.18.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.18.linear_attn.out_proj.weight",
+   "model.language_model.layers.19.self_attn.k_proj.weight",
+   "model.language_model.layers.19.self_attn.o_proj.weight",
+   "model.language_model.layers.19.self_attn.q_proj.weight",
+   "model.language_model.layers.19.self_attn.v_proj.weight",
+   "model.language_model.layers.2.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.2.linear_attn.out_proj.weight",
+   "model.language_model.layers.20.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.20.linear_attn.out_proj.weight",
+   "model.language_model.layers.21.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.21.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.21.linear_attn.out_proj.weight",
+   "model.language_model.layers.22.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.22.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.22.linear_attn.out_proj.weight",
+   "model.language_model.layers.23.self_attn.k_proj.weight",
+   "model.language_model.layers.23.self_attn.o_proj.weight",
+   "model.language_model.layers.23.self_attn.q_proj.weight",
+   "model.language_model.layers.23.self_attn.v_proj.weight",
+   "model.language_model.layers.24.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.24.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.24.linear_attn.out_proj.weight",
+   "model.language_model.layers.25.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.25.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.25.linear_attn.out_proj.weight",
+   "model.language_model.layers.26.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.26.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.26.linear_attn.out_proj.weight",
+   "model.language_model.layers.27.self_attn.k_proj.weight",
+   "model.language_model.layers.27.self_attn.o_proj.weight",
+   "model.language_model.layers.27.self_attn.q_proj.weight",
+   "model.language_model.layers.27.self_attn.v_proj.weight",
+   "model.language_model.layers.28.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.28.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.28.linear_attn.out_proj.weight",
+   "model.language_model.layers.29.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.29.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.29.linear_attn.out_proj.weight",
+   "model.language_model.layers.3.self_attn.k_proj.weight",
+   "model.language_model.layers.3.self_attn.o_proj.weight",
+   "model.language_model.layers.3.self_attn.q_proj.weight",
+   "model.language_model.layers.3.self_attn.v_proj.weight",
+   "model.language_model.layers.30.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.30.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.30.linear_attn.out_proj.weight",
+   "model.language_model.layers.31.self_attn.k_proj.weight",
+   "model.language_model.layers.31.self_attn.o_proj.weight",
+   "model.language_model.layers.31.self_attn.q_proj.weight",
+   "model.language_model.layers.31.self_attn.v_proj.weight",
+   "model.language_model.layers.32.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.32.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.32.linear_attn.out_proj.weight",
+   "model.language_model.layers.33.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.33.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.33.linear_attn.out_proj.weight",
+   "model.language_model.layers.34.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.34.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.34.linear_attn.out_proj.weight",
+   "model.language_model.layers.35.self_attn.k_proj.weight",
+   "model.language_model.layers.35.self_attn.o_proj.weight",
+   "model.language_model.layers.35.self_attn.q_proj.weight",
+   "model.language_model.layers.35.self_attn.v_proj.weight",
+   "model.language_model.layers.36.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.36.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.36.linear_attn.out_proj.weight",
+   "model.language_model.layers.37.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.37.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.37.linear_attn.out_proj.weight",
+   "model.language_model.layers.38.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.38.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.38.linear_attn.out_proj.weight",
+   "model.language_model.layers.39.self_attn.k_proj.weight",
+   "model.language_model.layers.39.self_attn.o_proj.weight",
+   "model.language_model.layers.39.self_attn.q_proj.weight",
+   "model.language_model.layers.39.self_attn.v_proj.weight",
+   "model.language_model.layers.4.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.4.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.4.linear_attn.out_proj.weight",
+   "model.language_model.layers.5.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.5.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.5.linear_attn.out_proj.weight",
+   "model.language_model.layers.6.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.6.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.6.linear_attn.out_proj.weight",
+   "model.language_model.layers.7.self_attn.k_proj.weight",
+   "model.language_model.layers.7.self_attn.o_proj.weight",
+   "model.language_model.layers.7.self_attn.q_proj.weight",
+   "model.language_model.layers.7.self_attn.v_proj.weight",
+   "model.language_model.layers.8.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.8.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.8.linear_attn.out_proj.weight",
+   "model.language_model.layers.9.linear_attn.in_proj_qkv.weight",
+   "model.language_model.layers.9.linear_attn.in_proj_z.weight",
+   "model.language_model.layers.9.linear_attn.out_proj.weight"
+  ],
+  "swift_only": [],
+  "tc_only": [
+   "model.language_model.layers.0.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.0.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.0.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.0.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.0.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.1.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.1.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.1.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.1.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.10.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.10.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.10.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.10.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.10.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.11.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.11.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.11.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.12.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.12.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.12.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.12.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.12.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.13.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.13.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.13.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.13.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.13.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.14.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.14.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.14.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.14.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.15.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.15.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.15.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.16.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.16.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.16.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.16.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.16.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.17.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.17.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.17.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.17.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.18.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.18.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.18.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.18.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.18.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.19.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.19.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.19.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.2.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.2.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.2.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.2.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.2.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.20.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.20.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.20.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.20.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.20.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.21.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.21.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.21.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.21.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.21.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.22.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.22.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.22.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.22.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.22.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.23.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.23.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.23.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.24.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.24.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.24.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.24.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.24.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.25.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.25.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.25.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.25.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.25.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.26.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.26.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.26.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.26.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.27.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.27.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.27.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.28.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.28.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.28.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.28.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.28.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.29.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.29.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.29.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.29.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.29.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.3.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.3.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.3.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.30.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.30.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.30.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.30.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.30.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.31.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.31.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.31.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.32.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.32.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.32.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.32.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.32.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.33.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.33.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.33.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.33.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.33.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.34.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.34.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.34.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.34.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.34.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.35.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.35.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.35.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.36.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.36.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.36.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.36.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.36.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.37.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.37.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.37.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.37.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.37.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.38.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.38.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.38.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.38.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.38.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.39.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.39.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.39.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.4.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.4.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.4.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.4.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.4.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.5.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.5.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.5.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.5.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.5.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.6.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.6.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.6.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.6.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.6.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.7.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.7.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.7.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.8.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.8.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.8.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.8.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.8.mlp.shared_expert.up_proj.weight",
+   "model.language_model.layers.9.linear_attn.in_proj_a.weight",
+   "model.language_model.layers.9.linear_attn.in_proj_b.weight",
+   "model.language_model.layers.9.mlp.shared_expert.down_proj.weight",
+   "model.language_model.layers.9.mlp.shared_expert.gate_proj.weight",
+   "model.language_model.layers.9.mlp.shared_expert.up_proj.weight",
+   "mtp.fc_embedding.weight",
+   "mtp.fc_hidden.weight",
+   "mtp.hyper_connection_mixer.hc_norm.weight",
+   "mtp.hyper_connection_mixer.input_mix_weight_down.weight",
+   "mtp.hyper_connection_mixer.input_mix_weight_up.weight",
+   "mtp.layers.0.attn_hyper_connection.block_inject_weight.weight",
+   "mtp.layers.0.attn_hyper_connection.hc_norm.weight",
+   "mtp.layers.0.attn_hyper_connection.input_mix_weight_down.weight",
+   "mtp.layers.0.attn_hyper_connection.input_mix_weight_up.weight",
+   "mtp.layers.0.mlp.experts.down_proj",
+   "mtp.layers.0.mlp.experts.gate_up_proj",
+   "mtp.layers.0.mlp.gate.weight",
+   "mtp.layers.0.mlp.shared_expert.down_proj.weight",
+   "mtp.layers.0.mlp.shared_expert.gate_proj.weight",
+   "mtp.layers.0.mlp.shared_expert.up_proj.weight",
+   "mtp.layers.0.mlp.shared_expert_gate.weight",
+   "mtp.layers.0.mlp_hyper_connection.block_inject_weight.weight",
+   "mtp.layers.0.mlp_hyper_connection.hc_norm.weight",
+   "mtp.layers.0.mlp_hyper_connection.input_mix_weight_down.weight",
+   "mtp.layers.0.mlp_hyper_connection.input_mix_weight_up.weight",
+   "mtp.layers.0.self_attn.indexer.index_qk_proj.weight",
+   "mtp.layers.0.self_attn.indexer.k_layernorm.weight",
+   "mtp.layers.0.self_attn.indexer.q_layernorm.weight",
+   "mtp.layers.0.self_attn.k_norm.weight",
+   "mtp.layers.0.self_attn.k_proj.weight",
+   "mtp.layers.0.self_attn.o_proj.weight",
+   "mtp.layers.0.self_attn.q_norm.weight",
+   "mtp.layers.0.self_attn.q_proj.weight",
+   "mtp.layers.0.self_attn.v_proj.weight",
+   "mtp.pre_fc_norm_embedding.weight",
+   "mtp.pre_fc_norm_hidden.weight"
+  ],
+  "n_both": 130,
+  "n_swift_only": 0,
+  "n_tc_only": 211
+ }
+}

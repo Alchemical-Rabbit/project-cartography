@@ -1,0 +1,2 @@
+wrote posttraining_anatomy/results/identity_map_swift.json  {'wall_seconds': 429.53, 'cpu_user_seconds': 3.3, 'cpu_system_seconds': 0.7, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.227, 'threads': 16}
+wrote posttraining_anatomy/results/identity_map_tc.json  {'wall_seconds': 828.81, 'cpu_user_seconds': 4.1, 'cpu_system_seconds': 0.9, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.235, 'threads': 16}

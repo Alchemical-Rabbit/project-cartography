@@ -1,0 +1,5168 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/stage_a_registry.py",
+  "script_sha256": "6faba338aa348aa5533152e2e573dd4c0a877b4062b7de0f6a4232eea6f541d8",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T14:37:33+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 103.5,
+   "cpu_user_seconds": 1.8,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 48.8,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.067,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": null,
+  "protocol_frozen_prefix_ok": null,
+  "remote_payload_bytes_to_date": 0
+ },
+ "subjects": {
+  "stock": {
+   "repo": "Qwen/Qwen4-35B-A3B",
+   "pinned_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+   "revision_verified": true,
+   "created_at": "2026-12-03T02:45:46.000Z",
+   "last_modified_at_revision": "2026-12-08T06:25:25.000Z",
+   "private": false,
+   "gated": false,
+   "disabled": false,
+   "card_base_model": null,
+   "card_license": "apache-2.0",
+   "card_gated_field": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "license:apache-2.0",
+    "eval-results",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "commit_history_to_pin": [
+    {
+     "id": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+     "date": "2026-12-08T06:25:25.000Z",
+     "title": "Update MTP weights (1207)"
+    },
+    {
+     "id": "e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+     "date": "2026-12-07T12:22:50.000Z",
+     "title": "Update MTP weights (1207)"
+    },
+    {
+     "id": "849378c8db0d4537b7c6731738147378729d8920",
+     "date": "2026-12-04T04:11:15.000Z",
+     "title": "update README.md"
+    },
+    {
+     "id": "c06f0c19d9411aba77f8d5948f69ae825c7161cb",
+     "date": "2026-12-04T01:54:41.000Z",
+     "title": "add LICENSE"
+    },
+    {
+     "id": "ffdc89bcded0831dbee6d1cafe0e6f89c8cd3d6c",
+     "date": "2026-12-04T01:44:56.000Z",
+     "title": "update README.md"
+    },
+    {
+     "id": "35d2696359b1a63291a707736283e02d73b29c1b",
+     "date": "2026-12-04T01:04:02.000Z",
+     "title": "update recipe links"
+    },
+    {
+     "id": "419177ea04cb65420652f61bbf7a37ae66b53a9b",
+     "date": "2026-12-03T16:54:36.000Z",
+     "title": "update tokenization_qwen4.py and chat_template.jinja"
+    },
+    {
+     "id": "e4636e21caab2422fa45f0124bbd7e9e310d3217",
+     "date": "2026-12-03T16:54:33.000Z",
+     "title": "update tokenization_qwen4.py and chat_template.jinja"
+    },
+    {
+     "id": "a35667515bad69354d760993f9bb9630622bfc6d",
+     "date": "2026-12-03T16:38:59.000Z",
+     "title": "Update transformers_version"
+    },
+    {
+     "id": "0fc55b307975de6805e5b41346fe5bfb94158bdb",
+     "date": "2026-12-03T16:22:28.000Z",
+     "title": "sync encoding/README-tokenizer/compat tokenizer_config from internal git add_qwen4"
+    },
+    {
+     "id": "6e9af30e8a5596beadb5a426830b53f3826e1852",
+     "date": "2026-12-03T16:22:26.000Z",
+     "title": "sync encoding/README-tokenizer/compat tokenizer_config from internal git add_qwen4"
+    },
+    {
+     "id": "66faf226705b955fe3e366f9735ff032fdcd0170",
+     "date": "2026-12-03T16:22:23.000Z",
+     "title": "sync encoding/README-tokenizer/compat tokenizer_config from internal git add_qwen4"
+    },
+    {
+     "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+     "date": "2026-12-03T15:29:25.000Z",
+     "title": "init commit"
+    }
+   ],
+   "tree": [
+    {
+     "type": "file",
+     "path": ".gitattributes",
+     "size": 2348,
+     "oid": "f86614cec87bb7df834db8dcd6501bc6dd7641ae",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "LICENSE",
+     "size": 11544,
+     "oid": "f938136e3adacfd92be087f6e113b5d6d97f678f",
+     "last_commit": {
+      "id": "c06f0c19d9411aba77f8d5948f69ae825c7161cb",
+      "title": "add LICENSE",
+      "date": "2026-12-04T01:54:41.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "README-tokenizer.md",
+     "size": 7431,
+     "oid": "109b640233124ac245ae381c287fe2cbb6dbda92",
+     "last_commit": {
+      "id": "6e9af30e8a5596beadb5a426830b53f3826e1852",
+      "title": "sync encoding/README-tokenizer/compat tokenizer_config from internal git add_qwen4",
+      "date": "2026-12-03T16:22:26.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "README.md",
+     "size": 16181,
+     "oid": "f66bd49773b49f1914bf958fffbf86686f688ac2",
+     "last_commit": {
+      "id": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "title": "Update MTP weights (1207)",
+      "date": "2026-12-08T06:25:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "config.json",
+     "size": 3831,
+     "oid": "9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+     "last_commit": {
+      "id": "a35667515bad69354d760993f9bb9630622bfc6d",
+      "title": "Update transformers_version",
+      "date": "2026-12-03T16:38:59.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "configuration.json",
+     "size": 29,
+     "oid": "d2e70990713c4a50ee19edb60b99d85c658bea95",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "encoding_qwen4.py",
+     "size": 32745,
+     "oid": "ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+     "last_commit": {
+      "id": "66faf226705b955fe3e366f9735ff032fdcd0170",
+      "title": "sync encoding/README-tokenizer/compat tokenizer_config from internal git add_qwen4",
+      "date": "2026-12-03T16:22:23.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "generation_config.json",
+     "size": 201,
+     "oid": "8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00001-of-00033.safetensors",
+     "size": 3840087952,
+     "oid": "67232ffa9571a538cba8e1e2e668774e28c908c1",
+     "lfs_sha256": "8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+     "xet_hash": "8cd835605a4c75e8461c2dea744e2af3b6101622cfd9967e6c5f8b00abe70e9b",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00002-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "60f060d1506342d05b8e3c5a337aef64c5c7aef6",
+     "lfs_sha256": "d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+     "xet_hash": "b69773b00d8fa5e6be14192150a6c3d02aff9d60ab129e6682ebed38d112bea8",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00003-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "fe06655f3500bf0219d2a637545a3ff2f5ea0aca",
+     "lfs_sha256": "cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+     "xet_hash": "d0d07737c82202329a72bc7be873ca654aa361d75d5c641dc3fb0a749dab24bb",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00004-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "d253cdabf4dc674e12bc56db454322e59e19aeae",
+     "lfs_sha256": "04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+     "xet_hash": "ec6e913f6343a9ed5a281813333814ab7bad6446dd404b6c88467495fbab993c",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00005-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "8268c2890f57a6cb89739d4a903fb941432c8907",
+     "lfs_sha256": "41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+     "xet_hash": "78cfe81b61f199af7585107db3d21673b7a80119954213bf67700f6b1fb9f073",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00006-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "6fad2fb526d636f2bfa968886d95091d2f376bed",
+     "lfs_sha256": "d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+     "xet_hash": "35e77a8593ea8b3793d1e6593dedad77d52c49f659f60627380521f4cd694278",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00007-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "b99c35668b19e4604a62b848589b09ecba5c981e",
+     "lfs_sha256": "0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+     "xet_hash": "3cc6204b56c28bacaf81e2326119323a670ce1729d78656f9505f32935c9d4a7",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00008-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "c3961f82eaa23c3200a2d6579c3d088bce8fd183",
+     "lfs_sha256": "c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+     "xet_hash": "099767ec51871e444d60fa391c734481ad8d75c2f88a6474c3cf0374726ed2cc",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00009-of-00033.safetensors",
+     "size": 3840087976,
+     "oid": "da8e4cd16f342614f6a0fde8173feee26aa00078",
+     "lfs_sha256": "e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+     "xet_hash": "95332035efa851de70cd0b544df624e96591b340154ea41d7f8f3e8e22b6a0d2",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00010-of-00033.safetensors",
+     "size": 3840087976,
+     "oid": "adcdade7ebef4f40d515d79e2fbbda7e0685ff14",
+     "lfs_sha256": "5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+     "xet_hash": "88f808414f6790cad2a0cd7d96f27a434ecdc2e8adbc90413bbd088a5019f608",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00011-of-00033.safetensors",
+     "size": 3657863056,
+     "oid": "88378821d8760034cab4bc45477c4db92c111f0c",
+     "lfs_sha256": "fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+     "xet_hash": "6331deeaff337a75ff0b319bf584de4f551b1e49169c944394e0784623e41ff5",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00012-of-00033.safetensors",
+     "size": 3758097088,
+     "oid": "a385e212bc4946669a6c1c7a9657fb12a6131886",
+     "lfs_sha256": "40d540e2978e05d088f83514012da5d0af293fc93bfb6805922915eddc41bbfd",
+     "xet_hash": "2378f083c1addc287e67ebc88dbcdadb7363212c846b96503c8991c320da27aa",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00013-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "1ecd31218cf50f03f789ac60758d3b0b586af95f",
+     "lfs_sha256": "9f0e53b093e383e5094d78776288912ddd6f22cb455ae11911167e207d6f6561",
+     "xet_hash": "491f1cd67571695ea3bf553aa687ef92012b9fa325aad077de9932e61cd5b71d",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00014-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "765bf5c5036eeadebadbc478a0f319dfb8dc787e",
+     "lfs_sha256": "b90ae5dfa42b65d406537bf7325bf66e2458e535271c8988b259ee7705d56cb0",
+     "xet_hash": "b9c3d5442f5e70b0db18225806fa76cf92b92910d3f5a114f22afd0d1675da76",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00015-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "309785a8373c9e557199bc1d4d3cbfcb2808832b",
+     "lfs_sha256": "c7981bd332476b6f129b9b06a082b5200792eaa23c78a8f66c45c78b601c93e0",
+     "xet_hash": "805b622f6c9adbf88e1ebe8370d6b3afacd6bc064aa6015d05ae21a2afbc5fa7",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00016-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "e8af525742099705afa0a8e4f8d7a8a95b190279",
+     "lfs_sha256": "d16bc0f0645b20b3e69b62c9b0ad70464cf4507158da52af3d4a41dbcea16eb6",
+     "xet_hash": "89ad29095dd5d498f484856bc0cbc76bb8dcd172575d036a85fc294f5a45a6b5",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00017-of-00033.safetensors",
+     "size": 3221291720,
+     "oid": "8938ba3128b5267244027ef28930dd7a6aca71d1",
+     "lfs_sha256": "29ff0d4b9865f8f3eb8f9b880838d694784f2d30e073ce9778db59d221be74bb",
+     "xet_hash": "2a6f2428c1014fc46199ccc6f950091e99518388bfb71b6146bb4c5efad689ec",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00018-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "54d00f02e97c027d9f4681bb26d4191579447a5f",
+     "lfs_sha256": "a09b09057cdb1621da2715158b94b9f90ba69aec5ca7e2e854fdd0ef7e3bab2a",
+     "xet_hash": "a4d9d101fe944003564e58e4771660be996fca911044e467a574e2f0a4459d77",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00019-of-00033.safetensors",
+     "size": 3238003400,
+     "oid": "dd4753d710dfd9a5deb21dea33e278dfde7aa0d0",
+     "lfs_sha256": "3aef173e0c7d7d9d57cad34ca7fd8ddf25cd388d954b66584351a1cbe1477ee8",
+     "xet_hash": "24dfb9d9d8f74fa038d2f7d3797e000b3078611a7d5b2c17cf4f7e5f93f2f116",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00020-of-00033.safetensors",
+     "size": 3223389032,
+     "oid": "8d44a91ce699c59dbca2ddd6179c37f82dcb3d7e",
+     "lfs_sha256": "5fe2bf09c2b79565ba1e7ca0b9073696b2c7f640c4fbae14ea764b7e1cfaee29",
+     "xet_hash": "f599911ccbd2b4cad49ab7d63ee307e95b846ae4b812dcf2fc64ad879050224d",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00021-of-00033.safetensors",
+     "size": 3225420512,
+     "oid": "2307f0af25307064f9a44ba4630ce5ba8656e5cb",
+     "lfs_sha256": "3ce355340220964cec43e80402abdead97509ced363795275813aa17111f0607",
+     "xet_hash": "194c9f28c9b0684f167bf8ea04dbc13573bba04ad513902618a12eb5657a983d",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00022-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "720cecd9c14913935928ca7602721d2ac08ebd2e",
+     "lfs_sha256": "f3c4b078e4cbe7922797294fbabe4a2c9d53c86dce2f1248a7efbbe6e1120e84",
+     "xet_hash": "a3f2a5e5f44e1d795f30b907c86e93c26f690fdb2f7c9753752a4c70b95e8ccf",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00023-of-00033.safetensors",
+     "size": 3221242576,
+     "oid": "3c689e6e1b5c72d784b434b30432bd56859d7a1a",
+     "lfs_sha256": "87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+     "xet_hash": "cb22ae1d05f2ba1f8afaa87d0cfe1e5fefebb932510e81816f0f105b56a0b318",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00024-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "ab645c6eed569f32437d4ac492606520b03fc46c",
+     "lfs_sha256": "47f2123ba0debbacf836e9eba9c14b41455f1ffb9a290e55938900f8436a4285",
+     "xet_hash": "1fb3e624d2d079f669272eb5dc8f3b4507853adc917f6d30758b06f550d5940a",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00025-of-00033.safetensors",
+     "size": 3222274752,
+     "oid": "66d26116c19af2d6796f1a9dc7fdbc75558113e4",
+     "lfs_sha256": "6431fbd1cc52602fb46e742c2a216522212ed3ba4cebc157a107b0251bcb86be",
+     "xet_hash": "b49406d215651a62dba45539b2c32986926440e3aa8524b81fe0199846301109",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00026-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "a49fcce25bc961965c2b6bcee69a86dc7ed2b430",
+     "lfs_sha256": "8c23f517390f25e7c0055f106d3e62617f36a8e8155c4b11564d1ff1713baba8",
+     "xet_hash": "dee62a7efd4e72e9a08bd63d2f3612c5855356972bc04774636634fd35d8392e",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00027-of-00033.safetensors",
+     "size": 3292529656,
+     "oid": "e6213ad38eedfbda3890c94dd71389914a57201b",
+     "lfs_sha256": "eaa49b3fea36f5f95493041e681e93bb87b593a5e96d64a852cc7200bb0c2f3a",
+     "xet_hash": "2a361b16a0854ebda53a6148ad1b66c863b03d56fde0287a9c18964f5b8984c6",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00028-of-00033.safetensors",
+     "size": 3223323344,
+     "oid": "9609608f0f1c82cbc5f5650d6448c8d7b830048a",
+     "lfs_sha256": "bc0b4441e9367b0bac72c40d5dc34ae289237c9bb9890f1c7d5e74f87f655990",
+     "xet_hash": "26559f926ad248695c0a18dd71d82a60f28159e79a7463a15092076427903c07",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00029-of-00033.safetensors",
+     "size": 3221291736,
+     "oid": "3dfc1f683e16b4b4d0668aea2a383dc09ee37e60",
+     "lfs_sha256": "52b574aedde474bc0628d10f5ba200cc7940ae6827ca9925ec438ef0fc058e4c",
+     "xet_hash": "ec8dda71a9226400f8a348be2e2cdabd3a1018c44121d1309fdd000d5e4af036",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00030-of-00033.safetensors",
+     "size": 3221242576,
+     "oid": "0d7998f1212fabfd8b85813bc6c7a57618b492e1",
+     "lfs_sha256": "e740b7b0c20952d7b1469da82fe041473f8e5527b93f71781b4c894050ffc865",
+     "xet_hash": "fdec5d7b7f2ce05690da0885724750e39ad075936d274ad1ef056924dc24d984",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00031-of-00033.safetensors",
+     "size": 3990681344,
+     "oid": "64415a22629c3ef7f8e3674a6cfed5648f0b6d3f",
+     "lfs_sha256": "666d902ca53b8fe0be9053cb79a30337ded64a500432c16094e75c77c9e0f0b3",
+     "xet_hash": "50eebb754101498340554c341aaab85b4cb1496cf25e02fe53559061e41e2479",
+     "last_commit": {
+      "id": "e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+      "title": "Update MTP weights (1207)",
+      "date": "2026-12-07T12:22:50.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00032-of-00033.safetensors",
+     "size": 3983571640,
+     "oid": "bb66b21d153f7dad896f4d8bd15b4aa6610a10d6",
+     "lfs_sha256": "38bdaf8a27f15e6d82ae29932db913535edf8cff958e08f18d55a12726930a24",
+     "xet_hash": "3057b81bed7f7aadc2447a02414a251ad6f4297bb260a827be120748ea24b9f6",
+     "last_commit": {
+      "id": "e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+      "title": "Update MTP weights (1207)",
+      "date": "2026-12-07T12:22:50.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00033-of-00033.safetensors",
+     "size": 1775812056,
+     "oid": "208b97cfe6241324312f929e078ac4cc136ff3d9",
+     "lfs_sha256": "2d1211f241b8887c6b9cd19a67b52e0ddb8d5d23dc33d9fbb9e6dd9e09c1de6e",
+     "xet_hash": "15419d0136d9ace150d971ae88c341f541feeaca745b84d9e7f23b546c53d496",
+     "last_commit": {
+      "id": "e45bb9529f2e6c3f4c2c91984926a3e1619f296d",
+      "title": "Update MTP weights (1207)",
+      "date": "2026-12-07T12:22:50.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model.safetensors.index.json",
+     "size": 150088,
+     "oid": "c6393039cad71006c1fdad8ff242c781b32f6cde",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "preprocessor_config.json",
+     "size": 476,
+     "oid": "5193406987c561d139035b002868f738fa857545",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "processing_qwen4.py",
+     "size": 31336,
+     "oid": "19d817396734e30033ec18022359490cedc1b7bb",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "processor_config.json",
+     "size": 132,
+     "oid": "dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "qwen4_detector.py",
+     "size": 7781,
+     "oid": "d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tiktoken.model",
+     "size": 4827458,
+     "oid": "6a395406223c9ce71ea8c1866f5af005cc1da53c",
+     "lfs_sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+     "xet_hash": "d922921be23d12260fc2d676c42de7e6f4dc1914c41f746982c90afd0b25b03a",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenization_qwen4.py",
+     "size": 14766,
+     "oid": "b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+     "last_commit": {
+      "id": "e4636e21caab2422fa45f0124bbd7e9e310d3217",
+      "title": "update tokenization_qwen4.py and chat_template.jinja",
+      "date": "2026-12-03T16:54:33.000Z"
+     }
+    },
+    {
+     "type": "directory",
+     "path": "tokenizer-compat",
+     "size": 0,
+     "oid": "6ceba182f18ad8cb5f1f2f39ea4eb7f03c18d539",
+     "last_commit": {
+      "id": "419177ea04cb65420652f61bbf7a37ae66b53a9b",
+      "title": "update tokenization_qwen4.py and chat_template.jinja",
+      "date": "2026-12-03T16:54:36.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/chat_template.jinja",
+     "size": 11897,
+     "oid": "b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+     "last_commit": {
+      "id": "419177ea04cb65420652f61bbf7a37ae66b53a9b",
+      "title": "update tokenization_qwen4.py and chat_template.jinja",
+      "date": "2026-12-03T16:54:36.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/merges.txt",
+     "size": 3600846,
+     "oid": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/tokenizer.json",
+     "size": 13305274,
+     "oid": "8821d31d718833ee360d57813b5663bf3b73a2f5",
+     "lfs_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+     "xet_hash": "0db091d74ca0361dd163e156645d5522d74642c161e96afa4dc65d95bde71b5a",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/tokenizer_config.json",
+     "size": 8645,
+     "oid": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+     "last_commit": {
+      "id": "0fc55b307975de6805e5b41346fe5bfb94158bdb",
+      "title": "sync encoding/README-tokenizer/compat tokenizer_config from internal git add_qwen4",
+      "date": "2026-12-03T16:22:28.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/vocab.json",
+     "size": 6970804,
+     "oid": "c36b3f76fb349636411f482a284d25df1bf7fdd1",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer_config.json",
+     "size": 7334,
+     "oid": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "video_preprocessor_config.json",
+     "size": 471,
+     "oid": "99c30fc9460d75518770fbbb0f3804d77f671896",
+     "last_commit": {
+      "id": "42b50dc5d504e7678b5345558b45b2dad56ebeee",
+      "title": "init commit",
+      "date": "2026-12-03T15:29:25.000Z"
+     }
+    }
+   ],
+   "support_file_sha256": {
+    "config.json": {
+     "bytes": 3831,
+     "sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+     "git_blob_sha1": "9158e5703f20a821b60b0b32ee7f56c228a4ca29"
+    },
+    "generation_config.json": {
+     "bytes": 201,
+     "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+     "git_blob_sha1": "8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04"
+    },
+    "tokenizer_config.json": {
+     "bytes": 7334,
+     "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+     "git_blob_sha1": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a"
+    },
+    "preprocessor_config.json": {
+     "bytes": 476,
+     "sha256": "87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+     "git_blob_sha1": "5193406987c561d139035b002868f738fa857545"
+    },
+    "processor_config.json": {
+     "bytes": 132,
+     "sha256": "7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+     "git_blob_sha1": "dc4d03544015ebe91c93fe9c47d093045e9e6fa5"
+    },
+    "video_preprocessor_config.json": {
+     "bytes": 471,
+     "sha256": "c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+     "git_blob_sha1": "99c30fc9460d75518770fbbb0f3804d77f671896"
+    },
+    "README.md": {
+     "bytes": 16181,
+     "sha256": "eed00fb5a379276532f6441312e56ef0d80d1c51d429e72a1438cec40048db42",
+     "git_blob_sha1": "f66bd49773b49f1914bf958fffbf86686f688ac2"
+    },
+    "model.safetensors.index.json": {
+     "bytes": 150088,
+     "sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+     "git_blob_sha1": "c6393039cad71006c1fdad8ff242c781b32f6cde"
+    },
+    "tokenizer-compat/chat_template.jinja": {
+     "bytes": 11897,
+     "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+     "git_blob_sha1": "b197b4ac286fe3d94b5958305738eb4467f7fd0c"
+    },
+    "tokenizer-compat/merges.txt": {
+     "bytes": 3600846,
+     "sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+     "git_blob_sha1": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8"
+    },
+    "tokenizer-compat/tokenizer.json": {
+     "bytes": 13305274,
+     "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+     "git_blob_sha1": "c17c68aaed35a106ab0b662902fde3ba5a136b03"
+    },
+    "tokenizer-compat/tokenizer_config.json": {
+     "bytes": 8645,
+     "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+     "git_blob_sha1": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca"
+    },
+    "tokenizer-compat/vocab.json": {
+     "bytes": 6970804,
+     "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+     "git_blob_sha1": "c36b3f76fb349636411f482a284d25df1bf7fdd1"
+    }
+   },
+   "index": {
+    "sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+    "metadata": {
+     "total_size": 113646523896.0
+    },
+    "n_names": 1466,
+    "files": [
+     "model-00001-of-00033.safetensors",
+     "model-00002-of-00033.safetensors",
+     "model-00003-of-00033.safetensors",
+     "model-00004-of-00033.safetensors",
+     "model-00005-of-00033.safetensors",
+     "model-00006-of-00033.safetensors",
+     "model-00007-of-00033.safetensors",
+     "model-00008-of-00033.safetensors",
+     "model-00009-of-00033.safetensors",
+     "model-00010-of-00033.safetensors",
+     "model-00011-of-00033.safetensors",
+     "model-00012-of-00033.safetensors",
+     "model-00013-of-00033.safetensors",
+     "model-00014-of-00033.safetensors",
+     "model-00015-of-00033.safetensors",
+     "model-00016-of-00033.safetensors",
+     "model-00017-of-00033.safetensors",
+     "model-00018-of-00033.safetensors",
+     "model-00019-of-00033.safetensors",
+     "model-00020-of-00033.safetensors",
+     "model-00021-of-00033.safetensors",
+     "model-00022-of-00033.safetensors",
+     "model-00023-of-00033.safetensors",
+     "model-00024-of-00033.safetensors",
+     "model-00025-of-00033.safetensors",
+     "model-00026-of-00033.safetensors",
+     "model-00027-of-00033.safetensors",
+     "model-00028-of-00033.safetensors",
+     "model-00029-of-00033.safetensors",
+     "model-00030-of-00033.safetensors",
+     "model-00031-of-00033.safetensors",
+     "model-00032-of-00033.safetensors",
+     "model-00033-of-00033.safetensors"
+    ]
+   },
+   "headers": {
+    "model-00001-of-00033.safetensors": {
+     "header_len": 1928,
+     "header_sha256": "8f1f8272ae410a090fc0da69db0a1aa01ffffdca12e784b04927de43bd608fe6",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00002-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "adcd3b8b0895f4a66bd4682457a029ba5a8cbcf203b4941e5ceda489d8953868",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00003-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "35187b9933bc76a9b653df4b5da16185b606cc81cab8bd1a326044bb79ca8bf7",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00004-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "00f192160830f959f15c84362238e04a534aed12b8d3d8d73361b0b4bf37e53d",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00005-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "2923f2389a089e4d7ce00f7a3272fbb68f14f0edba2efc9cf39b96a052cd5bd9",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00006-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "41f2ba221e53fae55a8aa39697af3e8df601db5591809eebbaf569ad38d6dcb8",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00007-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "e237c6fa39a8b4a4b4345d1e62379e13915b0770d8f5359f16263260dbd353d6",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00008-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "2bdcbfa3cfb4bf006a81b26a3e3ad923f01669d6af5944db7d4ff3d2572d9da3",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00009-of-00033.safetensors": {
+     "header_len": 1952,
+     "header_sha256": "45c70b12ca435d3e4583d744cf7c9d31b2bed423c94242590e39d484b277e372",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00010-of-00033.safetensors": {
+     "header_len": 1952,
+     "header_sha256": "2768cddb99462ef890a4011ee6161b139a8dc853be7e279084291c0bbdb038dc",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00011-of-00033.safetensors": {
+     "header_len": 2536,
+     "header_sha256": "45c5f65c6f950aa4bde1e5d6d7183a6c70d81e5ec1f62d048fbacb6babf28e8f",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 18,
+     "data_bytes": 3657860512
+    },
+    "model-00012-of-00033.safetensors": {
+     "header_len": 696,
+     "header_sha256": "7f7d7f460e12dc6ac196cb93b4f9c38b6e0322c51fabdb823a1a37b0cd1274a5",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3758096384
+    },
+    "model-00013-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "9ae77919a58b386919fc9e342b7e110046c23c828b16fec3290429e469e0e97c",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00014-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "4e3ee0994079f38a84044b77652a49dc7fcdfe19f1a74dc18f50e07b86684b6a",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00015-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "f27b6493e6f6af35b641df2b351e35aa92bb28e89edbfc87a3f552fa43a50b07",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00016-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "35be1e527b43a44cb3afee01ead6cc8f9ed031e7233213f94eda70814b71145e",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00017-of-00033.safetensors": {
+     "header_len": 704,
+     "header_sha256": "b37ae8e7c6fa924888d0ee8c90d2bf7de935aca2ace2ef7b4cb1cb93eabd062a",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221291008
+    },
+    "model-00018-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "15e3faba68e2b07ac4d3f4aece70306fa833ea401a72b4df1111aad895d2a4ff",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00019-of-00033.safetensors": {
+     "header_len": 704,
+     "header_sha256": "bb31f3f4781967c2c68a3f274b9b30a4f29bc95cd6246db212badc5da264a488",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3238002688
+    },
+    "model-00020-of-00033.safetensors": {
+     "header_len": 864,
+     "header_sha256": "b74532e0d3d589faa6fdcdfb961e6f8ceed5ddc788550961632cd43898d6b8db",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 6,
+     "data_bytes": 3223388160
+    },
+    "model-00021-of-00033.safetensors": {
+     "header_len": 728,
+     "header_sha256": "0b9931292563d59780ca1db4062ac3595a7f366b29702442a05794ec6b33d310",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3225419776
+    },
+    "model-00022-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "353664776a4eae11b40bf311ec29df3fee52a18800347fbffdccccc77cafa270",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00023-of-00033.safetensors": {
+     "header_len": 712,
+     "header_sha256": "a2f4e8ffcbfc6071cf18329cbb1b110722e57c56acd651c746a042da0fce38f8",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221241856
+    },
+    "model-00024-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "5b2d95f2dc0debfa7031c0940190d057d0f4816b9d4a37253cad256026a9735a",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00025-of-00033.safetensors": {
+     "header_len": 696,
+     "header_sha256": "283294065366ad26846d6176bdc8136250f4485a08d9aa7fababe67af250c262",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3222274048
+    },
+    "model-00026-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "ffe482bfa6fec8ab5b8e0c48a7aada09e0e259b45cf18ded09571b858c36eeb0",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00027-of-00033.safetensors": {
+     "header_len": 1008,
+     "header_sha256": "5278a95378fec309f7d319f08637cd53ed017b854e5566cbdf029796638f9063",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 7,
+     "data_bytes": 3292528640
+    },
+    "model-00028-of-00033.safetensors": {
+     "header_len": 712,
+     "header_sha256": "11ce0f74d033e847e5c60e865a281314abe87c8092f6ebb60c99ebb6773ee363",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3223322624
+    },
+    "model-00029-of-00033.safetensors": {
+     "header_len": 720,
+     "header_sha256": "befafd8373435096f2bf9305150ca07630bffbad842336fc88255294bbca9113",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221291008
+    },
+    "model-00030-of-00033.safetensors": {
+     "header_len": 712,
+     "header_sha256": "73da9eea0e4f24bf6d5387b30a340d2d4ccc038c53f1d902977557d5cde58453",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221241856
+    },
+    "model-00031-of-00033.safetensors": {
+     "header_len": 22968,
+     "header_sha256": "f647dbe275b66362e18d76d39c2fc1e2985f83df95a21dbf1da1bb598ffbc925",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 174,
+     "data_bytes": 3990658368
+    },
+    "model-00032-of-00033.safetensors": {
+     "header_len": 59184,
+     "header_sha256": "23206810e0c3d2d5399757f17c7d4996b9caaa4ac295fecb15ac3ede16904002",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 447,
+     "data_bytes": 3983512448
+    },
+    "model-00033-of-00033.safetensors": {
+     "header_len": 81464,
+     "header_sha256": "97c15e74a916c9ebef8568f39076fbcde5b13b88d56bcd160353cac3bfdc534b",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 617,
+     "data_bytes": 1775730584
+    }
+   },
+   "schema_counts": {
+    "tensors": 1466,
+    "bf16_tensors": 1463,
+    "i64_tensors": 3,
+    "bf16_elements": 56823261808,
+    "i64_elements": 35,
+    "tensor_bytes": 113646523896
+   }
+  },
+  "swift": {
+   "repo": "ukisai/Swift-Qwen4-35B-A3B",
+   "pinned_revision": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+   "revision_verified": true,
+   "created_at": "2026-12-07T18:55:29.000Z",
+   "last_modified_at_revision": "2026-12-11T19:23:10.000Z",
+   "private": false,
+   "gated": false,
+   "disabled": false,
+   "card_base_model": "Qwen/Qwen4-35B-A3B",
+   "card_license": "apache-2.0",
+   "card_gated_field": true,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "qwen4",
+    "moe",
+    "reasoning",
+    "efficient-thinking",
+    "token-efficient",
+    "post-training",
+    "agentic",
+    "terminal-bench",
+    "arxiv:2608.07935",
+    "arxiv:2611.11901",
+    "base_model:Qwen/Qwen4-35B-A3B",
+    "base_model:finetune:Qwen/Qwen4-35B-A3B",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "commit_history_to_pin": [
+    {
+     "id": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+     "date": "2026-12-11T19:23:10.000Z",
+     "title": "Link GGUF and GSQ-RCO GGUF repos; remove Enterprise licensing link"
+    },
+    {
+     "id": "18f7019982a4707197248dcda0a7f0c6fe4f50bf",
+     "date": "2026-12-11T18:33:21.000Z",
+     "title": "Update Low reasoning effort rows with fresh 5-seed Base results (keep Xhigh + Low only)"
+    },
+    {
+     "id": "0fecb05dff88c0fab517b476bd3bf0285de1587f",
+     "date": "2026-12-11T18:18:19.000Z",
+     "title": "Remove FP8 row from quant comparison table (repo deprecated)"
+    },
+    {
+     "id": "006b5007649cfb083c7d4016304292bade8d1b79",
+     "date": "2026-12-11T18:17:24.000Z",
+     "title": "Remove FP8 repo references (repo deprecated)"
+    },
+    {
+     "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+     "date": "2026-12-11T18:16:52.000Z",
+     "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)"
+    },
+    {
+     "id": "729a0671d47baec193e680858df123cc29d69a11",
+     "date": "2026-12-11T18:13:08.000Z",
+     "title": "Fix MTP self_attn weights in model-00033-of-00033.safetensors to exact Dec-8 Qwen4-35B-A3B MTP (c93e56b8)"
+    },
+    {
+     "id": "c8c2d5b5d087652e9f0f44a0d6f4475ebb7480b1",
+     "date": "2026-12-11T18:12:56.000Z",
+     "title": "Fix MTP self_attn weights in model-00032-of-00033.safetensors to exact Dec-8 Qwen4-35B-A3B MTP (c93e56b8)"
+    },
+    {
+     "id": "4b8189163a69969250a8d3fc702e7992d72df8ed",
+     "date": "2026-12-11T18:09:19.000Z",
+     "title": "Restore bold emphasis in Training approach"
+    },
+    {
+     "id": "f9d1e358b5d02a77128257b3d73753c21ebcae01",
+     "date": "2026-12-11T18:07:52.000Z",
+     "title": "Use exact Training approach text with arXiv links"
+    },
+    {
+     "id": "03715dff89e3c6804efe625f78dfba6bd9eb526c",
+     "date": "2026-12-11T18:06:45.000Z",
+     "title": "Update Training approach section for final Swift-Qwen4-35B-A3B recipe"
+    },
+    {
+     "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+     "date": "2026-12-11T18:02:46.000Z",
+     "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)"
+    },
+    {
+     "id": "702605d0b9e454adb30ab54bc216df5ea312b091",
+     "date": "2026-12-11T18:02:26.000Z",
+     "title": "Relicense under Apache License 2.0"
+    },
+    {
+     "id": "f70c5291dfa5dc8b7a7007863e01964b15ee0de0",
+     "date": "2026-12-11T18:01:45.000Z",
+     "title": "Temporarily remove inverted High reasoning effort rows while Base re-run finishes"
+    },
+    {
+     "id": "6fd97a5a00b27923e2a2922d49ea28aef5490a61",
+     "date": "2026-12-11T17:56:10.000Z",
+     "title": "Update TB2.1 to live ~77.12% (424/445)"
+    },
+    {
+     "id": "469cc41e10772f26ef4f8287a7dc41fabdb1066f",
+     "date": "2026-12-11T17:46:35.000Z",
+     "title": "Update Reasoning Effort table with fresh attn50_mlp_scB_a75 high/low numbers"
+    },
+    {
+     "id": "004e678c2f7782e02e14b600f8ed632c6e837a80",
+     "date": "2026-12-11T17:38:59.000Z",
+     "title": "Add quantization benchmark table (BF16, FP8, Q8_0, Q4_K_M)"
+    },
+    {
+     "id": "095e82afddb09efe312ee7600e3b194388067394",
+     "date": "2026-12-11T17:22:48.000Z",
+     "title": "Update DeepSWE v1.1 to final 339/339 score (53.39%)"
+    },
+    {
+     "id": "bd3704c6a17c1e02a063df537254bd7b9220fa9d",
+     "date": "2026-12-11T17:13:27.000Z",
+     "title": "Relicense under Apache License 2.0"
+    },
+    {
+     "id": "0120baa694d2af69c9aacf1708da5bdd968f0186",
+     "date": "2026-12-11T17:13:25.000Z",
+     "title": "Relicense under Apache License 2.0"
+    },
+    {
+     "id": "3a2ada979267e088edf8d76c1db5b02d893a9c13",
+     "date": "2026-12-11T17:09:54.000Z",
+     "title": "Fill DeepSWE v1.1 median token reduction (28.3%)"
+    },
+    {
+     "id": "584e74d813028fe6a1e05e4ccfa77715b36f7f5d",
+     "date": "2026-12-11T17:04:30.000Z",
+     "title": "Fill C-Eval median token reduction (21.4%)"
+    },
+    {
+     "id": "47d1475894608600b3cc82c41ac77ade64125888",
+     "date": "2026-12-11T17:02:59.000Z",
+     "title": "Update model card with new Swift Qwen4-35B-A3B (attn50_mlp_scB_a75) benchmarks and methodology"
+    },
+    {
+     "id": "30dbb1ea1f7e33b03f0ee49611502f2a7eb2c875",
+     "date": "2026-12-11T16:54:43.000Z",
+     "title": "Remove Acknowledgements section"
+    },
+    {
+     "id": "8a110132d1175e7edb0f6be75eb46cfa59a41959",
+     "date": "2026-12-11T11:51:38.000Z",
+     "title": "Restore original benchmark table"
+    },
+    {
+     "id": "43a65fcba8fe1721dbfb9ddfebd5212666fdc383",
+     "date": "2026-12-11T11:19:01.000Z",
+     "title": "Temporarily update benchmark table with attn_blend50_mlp_scB numbers"
+    },
+    {
+     "id": "baf5fb08f03dea84123349ca0758e65f5eb76528",
+     "date": "2026-12-10T21:49:58.000Z",
+     "title": "Drop 7x speed from demo caption"
+    },
+    {
+     "id": "c5a13d2ca9d75451d23e83e3c103c4e306f2bc68",
+     "date": "2026-12-10T21:48:37.000Z",
+     "title": "Restore demo caption trimmed to AIME 2026 reference"
+    },
+    {
+     "id": "d9cc79007a244d80266f4da030d6a25708d16a6b",
+     "date": "2026-12-10T21:47:45.000Z",
+     "title": "Remove demo video caption"
+    },
+    {
+     "id": "5ffc2175455e7cb6d4378de6695ba87d93d111e0",
+     "date": "2026-12-10T15:26:57.000Z",
+     "title": "Embed live demo video in model card"
+    },
+    {
+     "id": "fef1eec6b669a7b997ae2bc4b37cd9715456fd21",
+     "date": "2026-12-10T15:26:51.000Z",
+     "title": "Add live demo video (7x speed)"
+    },
+    {
+     "id": "2a77beca3ebe9888a79c74843ac60cc62f732c9b",
+     "date": "2026-12-10T14:33:13.000Z",
+     "title": "Banner: Santa hat on the UkisAI logo"
+    },
+    {
+     "id": "9c4442be8e0a2c88c86d518762683749f4949876",
+     "date": "2026-12-10T12:27:51.000Z",
+     "title": "Move Agentic coding (Terminal-Bench 2.1 first) to top of benchmark tables"
+    },
+    {
+     "id": "083e96274b3bbb6ed4eda9826e17b9f8dfa19d15",
+     "date": "2026-12-10T12:00:39.000Z",
+     "title": "Add Inkling-style agentic token-budget note (200k TB2.1, 262k DeepSWE)"
+    },
+    {
+     "id": "6025b33c9f2e900d7fce6238c5b74a58b23abc86",
+     "date": "2026-12-10T11:58:18.000Z",
+     "title": "Update README.md"
+    },
+    {
+     "id": "89c50da6971250c9b76d661d8a55d4268674f1e9",
+     "date": "2026-12-10T11:54:16.000Z",
+     "title": "Align model card structure and style with Swift-Inkling-2-Mini"
+    },
+    {
+     "id": "9cf6b9b38d7fd856ff83611fe5ece563ed92af1c",
+     "date": "2026-12-10T11:37:27.000Z",
+     "title": "Update model card: remove AIME 24/25, HMMT, cap notes, and IFBench strict/loose subtext"
+    },
+    {
+     "id": "b3719f78e67b332e5dee9d1f99ce105415625aeb",
+     "date": "2026-12-10T11:09:02.000Z",
+     "title": "Update model card with Terminal-Bench 2.1 (200k cap) results, 11-benchmark averages, and quantized model links"
+    },
+    {
+     "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+     "date": "2026-12-10T09:52:55.000Z",
+     "title": "Upload Swift-Qwen4-35B-A3B BF16 weights"
+    },
+    {
+     "id": "f0a3060ca27dd920e073c5d1432ee934e65a5a54",
+     "date": "2026-12-09T22:38:24.000Z",
+     "title": "Populate BF16 evaluation and reasoning-effort tables (TB 2.1 TBD)"
+    },
+    {
+     "id": "6870037401ac407350955a09093bc8dc860cc046",
+     "date": "2026-12-07T19:29:40.000Z",
+     "title": "Bold key phrases in training approach"
+    },
+    {
+     "id": "eee58f2582958f5720a4a87d2b154f366d25abe2",
+     "date": "2026-12-07T19:03:07.000Z",
+     "title": "Rewrite training approach in Inkling card style"
+    },
+    {
+     "id": "528cdb4d1a66612f973fa525cf6a9980d69339ac",
+     "date": "2026-12-07T19:01:26.000Z",
+     "title": "Reword intro in Inkling release-card style"
+    },
+    {
+     "id": "49f8f0efd3458003093127a0f64d7fd6f8d6404e",
+     "date": "2026-12-07T18:58:42.000Z",
+     "title": "Add Swift Open License v1.0"
+    },
+    {
+     "id": "e15d0e4551d98bc835030a7094ad7831f77a2710",
+     "date": "2026-12-07T18:58:15.000Z",
+     "title": "Add ukisai banner"
+    },
+    {
+     "id": "92623391dddf08be668f7fcb5c9f782112914c32",
+     "date": "2026-12-07T18:58:12.000Z",
+     "title": "Add model card"
+    },
+    {
+     "id": "8c859521bbd331b6092dfa6549e78fe54e695317",
+     "date": "2026-12-07T18:55:29.000Z",
+     "title": "initial commit"
+    }
+   ],
+   "tree": [
+    {
+     "type": "file",
+     "path": ".gitattributes",
+     "size": 2530,
+     "oid": "fc5955c9d347e875f7c257332f90569955daa7dd",
+     "last_commit": {
+      "id": "fef1eec6b669a7b997ae2bc4b37cd9715456fd21",
+      "title": "Add live demo video (7x speed)",
+      "date": "2026-12-10T15:26:51.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "LICENSE",
+     "size": 11358,
+     "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+     "last_commit": {
+      "id": "bd3704c6a17c1e02a063df537254bd7b9220fa9d",
+      "title": "Relicense under Apache License 2.0",
+      "date": "2026-12-11T17:13:27.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "README-tokenizer.md",
+     "size": 7431,
+     "oid": "109b640233124ac245ae381c287fe2cbb6dbda92",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "README.md",
+     "size": 15864,
+     "oid": "6e6f00ee515948d9be841f9180860a42c07c53df",
+     "last_commit": {
+      "id": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+      "title": "Link GGUF and GSQ-RCO GGUF repos; remove Enterprise licensing link",
+      "date": "2026-12-11T19:23:10.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "config.json",
+     "size": 3831,
+     "oid": "9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "configuration.json",
+     "size": 29,
+     "oid": "d2e70990713c4a50ee19edb60b99d85c658bea95",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "encoding_qwen4.py",
+     "size": 32745,
+     "oid": "ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "generation_config.json",
+     "size": 201,
+     "oid": "8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00001-of-00033.safetensors",
+     "size": 3840087952,
+     "oid": "67232ffa9571a538cba8e1e2e668774e28c908c1",
+     "lfs_sha256": "8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+     "xet_hash": "8cd835605a4c75e8461c2dea744e2af3b6101622cfd9967e6c5f8b00abe70e9b",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00002-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "60f060d1506342d05b8e3c5a337aef64c5c7aef6",
+     "lfs_sha256": "d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+     "xet_hash": "b69773b00d8fa5e6be14192150a6c3d02aff9d60ab129e6682ebed38d112bea8",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00003-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "fe06655f3500bf0219d2a637545a3ff2f5ea0aca",
+     "lfs_sha256": "cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+     "xet_hash": "d0d07737c82202329a72bc7be873ca654aa361d75d5c641dc3fb0a749dab24bb",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00004-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "d253cdabf4dc674e12bc56db454322e59e19aeae",
+     "lfs_sha256": "04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+     "xet_hash": "ec6e913f6343a9ed5a281813333814ab7bad6446dd404b6c88467495fbab993c",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00005-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "8268c2890f57a6cb89739d4a903fb941432c8907",
+     "lfs_sha256": "41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+     "xet_hash": "78cfe81b61f199af7585107db3d21673b7a80119954213bf67700f6b1fb9f073",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00006-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "6fad2fb526d636f2bfa968886d95091d2f376bed",
+     "lfs_sha256": "d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+     "xet_hash": "35e77a8593ea8b3793d1e6593dedad77d52c49f659f60627380521f4cd694278",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00007-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "b99c35668b19e4604a62b848589b09ecba5c981e",
+     "lfs_sha256": "0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+     "xet_hash": "3cc6204b56c28bacaf81e2326119323a670ce1729d78656f9505f32935c9d4a7",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00008-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "c3961f82eaa23c3200a2d6579c3d088bce8fd183",
+     "lfs_sha256": "c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+     "xet_hash": "099767ec51871e444d60fa391c734481ad8d75c2f88a6474c3cf0374726ed2cc",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00009-of-00033.safetensors",
+     "size": 3840087976,
+     "oid": "da8e4cd16f342614f6a0fde8173feee26aa00078",
+     "lfs_sha256": "e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+     "xet_hash": "95332035efa851de70cd0b544df624e96591b340154ea41d7f8f3e8e22b6a0d2",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00010-of-00033.safetensors",
+     "size": 3840087976,
+     "oid": "adcdade7ebef4f40d515d79e2fbbda7e0685ff14",
+     "lfs_sha256": "5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+     "xet_hash": "88f808414f6790cad2a0cd7d96f27a434ecdc2e8adbc90413bbd088a5019f608",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00011-of-00033.safetensors",
+     "size": 2560058664,
+     "oid": "4cd855f1543cc6475fe3dcbf224b2ff5e74e2e50",
+     "lfs_sha256": "15c49a73ddea94af7d6e3b7ef0c343caddbbb25de974417b56a08634f04cbf4b",
+     "xet_hash": "7153a8b23b7b907d7581d116a51113ee7d3414c124d0b30f0e8519661d374e4c",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00011-weights.safetensors",
+     "size": 1097804424,
+     "oid": "fb4adacc0cdbc037d86386eb3c0e169f5067b0d2",
+     "lfs_sha256": "2f6864429a933004b4cde907b5f8bdfb1b16fb1332b947d6b4f35d02f916f0ec",
+     "xet_hash": "ee61c2c64cc9a45e26e57516200a32ce1601ff2c096b1debc15bf62e92de2107",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00012-of-00033.safetensors",
+     "size": 3758097056,
+     "oid": "36972df7a4f774cd94f8d49861356a7d9132a4db",
+     "lfs_sha256": "ce12fc38d2b1bcdd1c465583992c5b358d52af3d3927af8875e796788fc9d4ba",
+     "xet_hash": "992f6d4f63fe1d58c8ba998e81095ee9a65c59335f1fef529aada0797370f1c6",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00013-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "5257e3886df06586b698094c489e281e04e3ba0f",
+     "lfs_sha256": "dc57bc8f1668abbb17ac9071fed46b823fffcfcbbf1dae3b0371fbc151feafce",
+     "xet_hash": "6e337708c1d004a54111923456c681d3814e4b1fb4fa3eeccfe27799e6b137dd",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00014-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "b0abbf91c839191f2221d8170fb7fc860093a628",
+     "lfs_sha256": "60114061802ccad46c6b34de50282f7be22da9308d70f6c4fdfc31f67e4cb600",
+     "xet_hash": "cd192eeede1f25a3f0b32406ff793277fce5d9b6f488c7df9761bcf1727682f4",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00015-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "6382a39dcbc5cd08200592d4f9313a4b0c7b01e7",
+     "lfs_sha256": "d30042012bf8c5f8ffb1223756fcd6ff4425d97e5f54f7ff652a1e73beafcae3",
+     "xet_hash": "b9d0313786a3f45386173ba0cbccb4d7d3156e9ed6491035f011a6f8bac2e62b",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00016-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "0c72443dd41b4a6d515392ac3c5f0111e11e157b",
+     "lfs_sha256": "1ed0ef5f43623e2fed7561999dcaef87ef0d5d4bb2dd8e14e76ca29808c71df5",
+     "xet_hash": "cfd482af75d4edd7decaeb9c6a437e0f1e3d5996e3cdec08b44a3d170317304b",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00017-of-00033.safetensors",
+     "size": 3221291688,
+     "oid": "7258ba7fe790677d846635e2267ca8b498e2212f",
+     "lfs_sha256": "7c8a838a76b748c694a4f6bf718ddd23f04382b1697f4239a546a796e7c2c819",
+     "xet_hash": "398a1492089a0bff214870a6ff731d0504d0eb065fd2c1626c53ab216aaa7c14",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00018-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "d9c71f65ad0ece5c952626df564c06a6fcebd189",
+     "lfs_sha256": "09990e2ec7323932052d5056a21d723da7d7e709b229e6273899ba8b6c35ba10",
+     "xet_hash": "f1bc86921a4c1a1e87420dc342b7122c8417bb1e88652e02587bf08b4034acc9",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00019-of-00033.safetensors",
+     "size": 3238003368,
+     "oid": "11f3b0c60cb8a5fe147b30af65e22be6fdbf1d3c",
+     "lfs_sha256": "6f46c9fdb0cf1feb08752bc38d246c6693f89fde8a6de37cc57b29a494675d67",
+     "xet_hash": "3d4e6b51b29bdd439b1f7ea99a8c600c55d3a1ab89dc747c3b93090ff736b2d0",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00020-of-00033.safetensors",
+     "size": 3223389000,
+     "oid": "63c38f6a4a59539f33a10eedad98af955e68cb97",
+     "lfs_sha256": "f651bf2a90e9c23d9e8df16cd9cdb52a9e541940bf53ebe9bf963079a9e7c3fa",
+     "xet_hash": "17dc9c3ab6bcba75fdba26298fe198d97e33c3664644c42266e69584957b7cad",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00021-of-00033.safetensors",
+     "size": 3225420480,
+     "oid": "2d62155c894bace88a2d07f3c85646c34d3080fb",
+     "lfs_sha256": "d01e85ca59a7cc7a0e2731a8ce8eeaa25640ba0c6d408e32bba3ed282b599bb2",
+     "xet_hash": "b6fe1dfcd0ebcb80e2270639fbed85622fe0eb035b80863619effb7f81cd371c",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00022-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "423e2584d89dc21f2fd200b9f268d34ab0697d8d",
+     "lfs_sha256": "1081b4e97d5d9b0ad5c5728dd0ecc096270222abf6ba5f81e334d13f057d2d9b",
+     "xet_hash": "ebeb0406c5f7b9445457376f8c102a6d0c233df9e732e693cdd60067acfe3869",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00023-of-00033.safetensors",
+     "size": 3221242544,
+     "oid": "4a2478eb3d858d040e590e0bbc2b33a7fadd73ef",
+     "lfs_sha256": "4caa88c5650dbd15ba658483b76da854dee750dc107884abd504c8f63fbff902",
+     "xet_hash": "2a59d03c188825af8b5b7c512262172b744a08359fa2d116180c3ff5c80a1e21",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00024-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "3eec574aa7a0791aeb5de4be8921e4a7460e9395",
+     "lfs_sha256": "4e8d01c47dd89c1a09f499e7a4b4eb0eeeaffa9e307485df7ed058f8a126dbd2",
+     "xet_hash": "d79b21a22e1ed3bec3cfa6ab0fe8a9c3958003a3b3dea35a427c51357583a869",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00025-of-00033.safetensors",
+     "size": 3222274720,
+     "oid": "cb2a8e1a076b759080d114103e97e43219f54b46",
+     "lfs_sha256": "0e8ac8c806fc9797c64114d5b35c418ffd6909cdd6ebc8eeb4e929653408d49e",
+     "xet_hash": "83578299018b5239c97382f46584d9fe45124cd7a9466362e33194506b6db07c",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00026-of-00033.safetensors",
+     "size": 3221226016,
+     "oid": "ffb2a9f699a85c7d67700a81d67d18af7b89feb3",
+     "lfs_sha256": "b55947b3524f990d4a37835f552039ac90ee5dfa2438fbc71dffb2bccfc5bb6e",
+     "xet_hash": "edecd3e3f865525e69910e19b5b025215896c05172bc231a240d0676be629283",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00027-of-00033.safetensors",
+     "size": 3292529624,
+     "oid": "cc32aba71d1c8b5b4be7a4ba73a455a067293bb4",
+     "lfs_sha256": "701a14a745bdab628a2217cf15c72b61ffc750f64d7a50e8c0949efa17dc4ce9",
+     "xet_hash": "3ad4c7d4b94372c07e5a57f254e5d30bfa1a0869b5a0d35de1ab413481e7f51b",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00028-of-00033.safetensors",
+     "size": 3223323312,
+     "oid": "49c25a18f657af3a24ea56e7e072b371b185a238",
+     "lfs_sha256": "f72188d9e3c18470338a604583b9824619f8f54c7999715b51a1772fcbe49129",
+     "xet_hash": "ae8323d00e359b2a2957fdb36f2211f9b55ad9156e7ed67f0d72c73750fdb20f",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00029-of-00033.safetensors",
+     "size": 3221291704,
+     "oid": "4abab204a5d71482ada3f8bbf38c80b7cad81de8",
+     "lfs_sha256": "c3a0a5754e1b63e9120ebe878fe80ed06beafa3c89a65c7d6cdce1b33bb00414",
+     "xet_hash": "666bcdaebfef0ad5fbac8ec6717b48a4c7b8fe8ba2e91162feff231186bd139f",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00030-of-00033.safetensors",
+     "size": 3221242544,
+     "oid": "473135671afa29afae2c48cfe5ec64ca4ab66789",
+     "lfs_sha256": "96fad4766723fec4553de860b98c5ea7432563c2becd95666daf62e64c7ba879",
+     "xet_hash": "42be76b8d4ad53cfc346d62e2cd35cbd3cce398daabe4ee6f17f028f99d6ea91",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00031-of-00033.safetensors",
+     "size": 3990681312,
+     "oid": "19a3848ea92acc38ac25ba4459d19a6c5b57cd12",
+     "lfs_sha256": "35d1d678d52f1dd77b041bea8ebe1342496748ae8df0b494e8556ddf2e669ec0",
+     "xet_hash": "3295a75e42a44d3c4e7b8d10e2210b4ae45def93d2194c13c3a12c0fdcc9b686",
+     "last_commit": {
+      "id": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+      "title": "Upload updated Swift-Qwen4-35B-A3B BF16 weights (with MTP + vision)",
+      "date": "2026-12-11T18:02:46.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00032-of-00033.safetensors",
+     "size": 3983571640,
+     "oid": "582ae1e67d348099a1b3faff6249d283a7cc68a9",
+     "lfs_sha256": "51e81e7c4d586c433b4bd65843927084f93a390ade61e8770dfc1a7a8e6b23b4",
+     "xet_hash": "c6609c47da76fb9e0f24d06c6d1dbb1fc25fd7975347d514404741d2b210c37d",
+     "last_commit": {
+      "id": "c8c2d5b5d087652e9f0f44a0d6f4475ebb7480b1",
+      "title": "Fix MTP self_attn weights in model-00032-of-00033.safetensors to exact Dec-8 Qwen4-35B-A3B MTP (c93e56b8)",
+      "date": "2026-12-11T18:12:56.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00033-of-00033.safetensors",
+     "size": 1775812056,
+     "oid": "711efa7191b8954c6604c02c6e8f13fbd046e23c",
+     "lfs_sha256": "ffc018d91c15f43d8d309093a3071263cfe92c39f6b5287cbbf45129eb493d64",
+     "xet_hash": "bd04f781e0439b16aabab74bdf96d9b91e62bed0978dd616d00775dbd80126b2",
+     "last_commit": {
+      "id": "729a0671d47baec193e680858df123cc29d69a11",
+      "title": "Fix MTP self_attn weights in model-00033-of-00033.safetensors to exact Dec-8 Qwen4-35B-A3B MTP (c93e56b8)",
+      "date": "2026-12-11T18:13:08.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model.safetensors.index.json",
+     "size": 150077,
+     "oid": "3b87a0f49f454ca080c2bfc0d3c9217fc66f07fe",
+     "last_commit": {
+      "id": "bb9d7d22ea2e500a52e9d7248ed3befd091d734b",
+      "title": "Separate PLE shards (00001-00011 pure PLE, 00011-weights + 00012-00033 non-PLE; 00001-00010 exact Base SHA256)",
+      "date": "2026-12-11T18:16:52.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "preprocessor_config.json",
+     "size": 476,
+     "oid": "5193406987c561d139035b002868f738fa857545",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "processing_qwen4.py",
+     "size": 31336,
+     "oid": "19d817396734e30033ec18022359490cedc1b7bb",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "processor_config.json",
+     "size": 132,
+     "oid": "dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "qwen4_detector.py",
+     "size": 7781,
+     "oid": "d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "swift-qwen4-demo-7x.mp4",
+     "size": 751106,
+     "oid": "67014d9355b6d729540a498b5f1dec665f3531e1",
+     "lfs_sha256": "1338d16adb0494f73980c5c2e90a806cd695ba03b66bd0e31b4b7b3bf386dc7a",
+     "xet_hash": "60dd5e24eb656112038b97a7dc7a75f5c4dae813b0ccb7b13db568ea0391cf06",
+     "last_commit": {
+      "id": "fef1eec6b669a7b997ae2bc4b37cd9715456fd21",
+      "title": "Add live demo video (7x speed)",
+      "date": "2026-12-10T15:26:51.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tiktoken.model",
+     "size": 4827458,
+     "oid": "6a395406223c9ce71ea8c1866f5af005cc1da53c",
+     "lfs_sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+     "xet_hash": "d922921be23d12260fc2d676c42de7e6f4dc1914c41f746982c90afd0b25b03a",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenization_qwen4.py",
+     "size": 14766,
+     "oid": "b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "directory",
+     "path": "tokenizer-compat",
+     "size": 0,
+     "oid": "6ceba182f18ad8cb5f1f2f39ea4eb7f03c18d539",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/chat_template.jinja",
+     "size": 11897,
+     "oid": "b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/merges.txt",
+     "size": 3600846,
+     "oid": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/tokenizer.json",
+     "size": 13305274,
+     "oid": "8821d31d718833ee360d57813b5663bf3b73a2f5",
+     "lfs_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+     "xet_hash": "0db091d74ca0361dd163e156645d5522d74642c161e96afa4dc65d95bde71b5a",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/tokenizer_config.json",
+     "size": 8645,
+     "oid": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/vocab.json",
+     "size": 6970804,
+     "oid": "c36b3f76fb349636411f482a284d25df1bf7fdd1",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer_config.json",
+     "size": 7334,
+     "oid": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "ukisai-banner.png",
+     "size": 280546,
+     "oid": "d126c94366f689f47034762b835d58035bb08184",
+     "lfs_sha256": "1571882f1e6b672bb19533ee186be4b5bfae1f8de3cbfb9d2e12d7f048ef1c7b",
+     "xet_hash": "fe5c388f7e2b5769ba1ad80b0c7fd073c36563de9b526d3b8abcc4bbd5b30a67",
+     "last_commit": {
+      "id": "2a77beca3ebe9888a79c74843ac60cc62f732c9b",
+      "title": "Banner: Santa hat on the UkisAI logo",
+      "date": "2026-12-10T14:33:13.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "video_preprocessor_config.json",
+     "size": 471,
+     "oid": "99c30fc9460d75518770fbbb0f3804d77f671896",
+     "last_commit": {
+      "id": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+      "title": "Upload Swift-Qwen4-35B-A3B BF16 weights",
+      "date": "2026-12-10T09:52:55.000Z"
+     }
+    }
+   ],
+   "support_file_sha256": {
+    "config.json": {
+     "bytes": 3831,
+     "sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+     "git_blob_sha1": "9158e5703f20a821b60b0b32ee7f56c228a4ca29"
+    },
+    "generation_config.json": {
+     "bytes": 201,
+     "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+     "git_blob_sha1": "8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04"
+    },
+    "tokenizer_config.json": {
+     "bytes": 7334,
+     "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+     "git_blob_sha1": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a"
+    },
+    "preprocessor_config.json": {
+     "bytes": 476,
+     "sha256": "87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+     "git_blob_sha1": "5193406987c561d139035b002868f738fa857545"
+    },
+    "processor_config.json": {
+     "bytes": 132,
+     "sha256": "7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+     "git_blob_sha1": "dc4d03544015ebe91c93fe9c47d093045e9e6fa5"
+    },
+    "video_preprocessor_config.json": {
+     "bytes": 471,
+     "sha256": "c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+     "git_blob_sha1": "99c30fc9460d75518770fbbb0f3804d77f671896"
+    },
+    "README.md": {
+     "bytes": 15864,
+     "sha256": "44aaf08212259df1538068b6802e9c44540e8932f85f89cac97a3bf186ef4bf3",
+     "git_blob_sha1": "6e6f00ee515948d9be841f9180860a42c07c53df"
+    },
+    "model.safetensors.index.json": {
+     "bytes": 150077,
+     "sha256": "fab374d1875c4253b5a86fea1adb86079b594248dc0dfa27c4958442f9d00bf9",
+     "git_blob_sha1": "3b87a0f49f454ca080c2bfc0d3c9217fc66f07fe"
+    },
+    "tokenizer-compat/chat_template.jinja": {
+     "bytes": 11897,
+     "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+     "git_blob_sha1": "b197b4ac286fe3d94b5958305738eb4467f7fd0c"
+    },
+    "tokenizer-compat/merges.txt": {
+     "bytes": 3600846,
+     "sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+     "git_blob_sha1": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8"
+    },
+    "tokenizer-compat/tokenizer.json": {
+     "bytes": 13305274,
+     "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+     "git_blob_sha1": "c17c68aaed35a106ab0b662902fde3ba5a136b03"
+    },
+    "tokenizer-compat/tokenizer_config.json": {
+     "bytes": 8645,
+     "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+     "git_blob_sha1": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca"
+    },
+    "tokenizer-compat/vocab.json": {
+     "bytes": 6970804,
+     "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+     "git_blob_sha1": "c36b3f76fb349636411f482a284d25df1bf7fdd1"
+    }
+   },
+   "index": {
+    "sha256": "fab374d1875c4253b5a86fea1adb86079b594248dc0dfa27c4958442f9d00bf9",
+    "metadata": {
+     "total_size": 113646523896.0
+    },
+    "n_names": 1466,
+    "files": [
+     "model-00001-of-00033.safetensors",
+     "model-00002-of-00033.safetensors",
+     "model-00003-of-00033.safetensors",
+     "model-00004-of-00033.safetensors",
+     "model-00005-of-00033.safetensors",
+     "model-00006-of-00033.safetensors",
+     "model-00007-of-00033.safetensors",
+     "model-00008-of-00033.safetensors",
+     "model-00009-of-00033.safetensors",
+     "model-00010-of-00033.safetensors",
+     "model-00011-of-00033.safetensors",
+     "model-00011-weights.safetensors",
+     "model-00012-of-00033.safetensors",
+     "model-00013-of-00033.safetensors",
+     "model-00014-of-00033.safetensors",
+     "model-00015-of-00033.safetensors",
+     "model-00016-of-00033.safetensors",
+     "model-00017-of-00033.safetensors",
+     "model-00018-of-00033.safetensors",
+     "model-00019-of-00033.safetensors",
+     "model-00020-of-00033.safetensors",
+     "model-00021-of-00033.safetensors",
+     "model-00022-of-00033.safetensors",
+     "model-00023-of-00033.safetensors",
+     "model-00024-of-00033.safetensors",
+     "model-00025-of-00033.safetensors",
+     "model-00026-of-00033.safetensors",
+     "model-00027-of-00033.safetensors",
+     "model-00028-of-00033.safetensors",
+     "model-00029-of-00033.safetensors",
+     "model-00030-of-00033.safetensors",
+     "model-00031-of-00033.safetensors",
+     "model-00032-of-00033.safetensors",
+     "model-00033-of-00033.safetensors"
+    ]
+   },
+   "headers": {
+    "model-00001-of-00033.safetensors": {
+     "header_len": 1928,
+     "header_sha256": "8f1f8272ae410a090fc0da69db0a1aa01ffffdca12e784b04927de43bd608fe6",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00002-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "adcd3b8b0895f4a66bd4682457a029ba5a8cbcf203b4941e5ceda489d8953868",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00003-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "35187b9933bc76a9b653df4b5da16185b606cc81cab8bd1a326044bb79ca8bf7",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00004-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "00f192160830f959f15c84362238e04a534aed12b8d3d8d73361b0b4bf37e53d",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00005-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "2923f2389a089e4d7ce00f7a3272fbb68f14f0edba2efc9cf39b96a052cd5bd9",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00006-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "41f2ba221e53fae55a8aa39697af3e8df601db5591809eebbaf569ad38d6dcb8",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00007-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "e237c6fa39a8b4a4b4345d1e62379e13915b0770d8f5359f16263260dbd353d6",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00008-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "2bdcbfa3cfb4bf006a81b26a3e3ad923f01669d6af5944db7d4ff3d2572d9da3",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00009-of-00033.safetensors": {
+     "header_len": 1952,
+     "header_sha256": "45c70b12ca435d3e4583d744cf7c9d31b2bed423c94242590e39d484b277e372",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00010-of-00033.safetensors": {
+     "header_len": 1952,
+     "header_sha256": "2768cddb99462ef890a4011ee6161b139a8dc853be7e279084291c0bbdb038dc",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00011-of-00033.safetensors": {
+     "header_len": 1312,
+     "header_sha256": "d61c364bcd9f2be5e3b29856deba6b77fe88c96ced6f9aa8d61d14a57e6d70b5",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 8,
+     "data_bytes": 2560057344
+    },
+    "model-00011-weights.safetensors": {
+     "header_len": 1248,
+     "header_sha256": "a68d1251fbd0ab255348038beeae770041c6d69bce2af94f6102c3cd44fc20ea",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 10,
+     "data_bytes": 1097803168
+    },
+    "model-00012-of-00033.safetensors": {
+     "header_len": 664,
+     "header_sha256": "5b2f47222f6fea5483bd8a852ffcc9fc436da1f55953136419c71474cdd60208",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3758096384
+    },
+    "model-00013-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "fa5d559369a6243ebad2876d4ddfe1be7de57f834e83817e67bedb6112d1c93d",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00014-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "4ad1add1bc648304478618600f13d10bd532ea533ae26f9c6e4fdb4079180371",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00015-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "f38cf65aa1b35969d9ea1854b4c1a01c15643055ee1792af98ef7f54675ed14f",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00016-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "a3b3f4d5c833622826570d9082c7c42ea7dd999e982f1866791710caafb6ee8c",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00017-of-00033.safetensors": {
+     "header_len": 672,
+     "header_sha256": "37e71a780e647456f62ef71a7141cc1f7c3522e9dd88640400b49238e5b47439",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3221291008
+    },
+    "model-00018-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "110bb554242a572bfdce6df4245773ff7ecd9a1f739dbc8e8872e0d0cc2105f1",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00019-of-00033.safetensors": {
+     "header_len": 672,
+     "header_sha256": "375ed06338f68e69d519e8696445fdf47352128599b5ca8a5957325df79d70ae",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3238002688
+    },
+    "model-00020-of-00033.safetensors": {
+     "header_len": 832,
+     "header_sha256": "e27a39985971b7ec983557abb06e7b05b698c41e71d207199f38b2f8f82c9ede",
+     "metadata": null,
+     "n_tensors": 6,
+     "data_bytes": 3223388160
+    },
+    "model-00021-of-00033.safetensors": {
+     "header_len": 696,
+     "header_sha256": "e8763fd48cb585ad4721415df454eca3662f7030d098e3972ad336a7c7816f4f",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3225419776
+    },
+    "model-00022-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "bd577177c6e19c709a10b2dbf17255e288666bc3d062b47a4366c292002d8d37",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00023-of-00033.safetensors": {
+     "header_len": 680,
+     "header_sha256": "7449586683fd3117c4069077202dab77b4ee9b9af0742d54d3dad75b8542feba",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3221241856
+    },
+    "model-00024-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "63678953ad639e2bad88a26448fe4b9a5c29a56c8a7c6e246dedb367b4ae66ab",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00025-of-00033.safetensors": {
+     "header_len": 664,
+     "header_sha256": "3f70e12522180ca74b4ab3c73f9996ad3c53159fce6c8ca2d6a6ca493aa73c6c",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3222274048
+    },
+    "model-00026-of-00033.safetensors": {
+     "header_len": 536,
+     "header_sha256": "efeff5c8abfc6e051044075d2bbf8a204ce267c8f0da12f84041be31ee63753d",
+     "metadata": null,
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00027-of-00033.safetensors": {
+     "header_len": 976,
+     "header_sha256": "c7707ca3cc67f57ac3a4018e54be31d00bda190436b5a0eb2c2aee979ca1f68f",
+     "metadata": null,
+     "n_tensors": 7,
+     "data_bytes": 3292528640
+    },
+    "model-00028-of-00033.safetensors": {
+     "header_len": 680,
+     "header_sha256": "bf4691fd4f3821f3f3d68d782b129c263d8afb9e97e8e819f5edf11b508c569b",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3223322624
+    },
+    "model-00029-of-00033.safetensors": {
+     "header_len": 688,
+     "header_sha256": "3a567052811f232441ae85059def526143eaa1995ac76376c88d17ae08184dcb",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3221291008
+    },
+    "model-00030-of-00033.safetensors": {
+     "header_len": 680,
+     "header_sha256": "bff2863561f6b018e820ba3eaec21cad634b4181c1d2bf901fbebee7c366014b",
+     "metadata": null,
+     "n_tensors": 5,
+     "data_bytes": 3221241856
+    },
+    "model-00031-of-00033.safetensors": {
+     "header_len": 22936,
+     "header_sha256": "354864dd1f5589aeed2a96498f60a043210e8af22326b9932dfd4cf19f547337",
+     "metadata": null,
+     "n_tensors": 174,
+     "data_bytes": 3990658368
+    },
+    "model-00032-of-00033.safetensors": {
+     "header_len": 59184,
+     "header_sha256": "23206810e0c3d2d5399757f17c7d4996b9caaa4ac295fecb15ac3ede16904002",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 447,
+     "data_bytes": 3983512448
+    },
+    "model-00033-of-00033.safetensors": {
+     "header_len": 81464,
+     "header_sha256": "97c15e74a916c9ebef8568f39076fbcde5b13b88d56bcd160353cac3bfdc534b",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 617,
+     "data_bytes": 1775730584
+    }
+   },
+   "schema_counts": {
+    "tensors": 1466,
+    "bf16_tensors": 1463,
+    "i64_tensors": 3,
+    "bf16_elements": 56823261808,
+    "i64_elements": 35,
+    "tensor_bytes": 113646523896
+   }
+  },
+  "tc": {
+   "repo": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+   "pinned_revision": "9273e6f8463052c255d8af74e48e11306859032c",
+   "revision_verified": true,
+   "created_at": "2026-12-09T19:31:17.000Z",
+   "last_modified_at_revision": "2026-12-12T09:35:08.000Z",
+   "private": false,
+   "gated": false,
+   "disabled": false,
+   "card_base_model": "Qwen/Qwen4-35B-A3B",
+   "card_license": "apache-2.0",
+   "card_gated_field": null,
+   "tags": [
+    "transformers",
+    "safetensors",
+    "qwen4_moe",
+    "image-text-to-text",
+    "qwen4_35b_a3b",
+    "token-efficient",
+    "efficient-thinking",
+    "base_model:Qwen/Qwen4-35B-A3B",
+    "base_model:finetune:Qwen/Qwen4-35B-A3B",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+   ],
+   "commit_history_to_pin": [
+    {
+     "id": "9273e6f8463052c255d8af74e48e11306859032c",
+     "date": "2026-12-12T09:35:08.000Z",
+     "title": "Add the effort curve and the blog link to the card"
+    },
+    {
+     "id": "468a7bb7f413cf01d9c6c8df4a1f9efb6979b8ae",
+     "date": "2026-12-12T09:35:07.000Z",
+     "title": "Add the effort curve and the blog link to the card"
+    },
+    {
+     "id": "325b626a3e8ab3342da188a71a6a93c20a5fcf46",
+     "date": "2026-12-12T09:35:05.000Z",
+     "title": "Add the effort curve and the blog link to the card"
+    },
+    {
+     "id": "150d1874fc72137348cdafdd954295d0cc649da1",
+     "date": "2026-12-09T21:43:25.000Z",
+     "title": "vLLM commands: --max-model-len auto --max-num-seqs 128 (start on one 96 GB GPU)"
+    },
+    {
+     "id": "55bd8b6d499b5cf2beb92d7ef0fd4d0e50e63d78",
+     "date": "2026-12-09T20:56:59.000Z",
+     "title": "Card: restore the effort curve and blog link (overwritten by the previous commit), keep the quant links"
+    },
+    {
+     "id": "9566c39a968831c9d8f7766fbd97714145778caa",
+     "date": "2026-12-09T20:11:50.000Z",
+     "title": "Card: link the FP8, NVFP4 and GGUF builds"
+    },
+    {
+     "id": "666e0a0cf505295bbb2df2de8f060fb121b40bbb",
+     "date": "2026-12-09T19:54:48.000Z",
+     "title": "Add the effort curve and the blog link to the card"
+    },
+    {
+     "id": "92c2c27f845c0e1f9896e6fbd82b7fa30322519f",
+     "date": "2026-12-09T19:54:46.000Z",
+     "title": "Add the effort curve and the blog link to the card"
+    },
+    {
+     "id": "3751e168edfed544bcae83319f4ab9d8b937101f",
+     "date": "2026-12-09T19:54:45.000Z",
+     "title": "Add the effort curve and the blog link to the card"
+    },
+    {
+     "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+     "date": "2026-12-09T19:50:39.000Z",
+     "title": "ThinkingCap-Qwen4-35B-A3B release"
+    }
+   ],
+   "tree": [
+    {
+     "type": "file",
+     "path": ".gitattributes",
+     "size": 1638,
+     "oid": "ec047e1d0baa94bd8a8c1e3717e49c1309df35bf",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "LICENSE",
+     "size": 11544,
+     "oid": "f938136e3adacfd92be087f6e113b5d6d97f678f",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "README-tokenizer.md",
+     "size": 7431,
+     "oid": "109b640233124ac245ae381c287fe2cbb6dbda92",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "README.md",
+     "size": 28765,
+     "oid": "b0b61460d62471f7e1948f6364ceb1c10c743aab",
+     "last_commit": {
+      "id": "325b626a3e8ab3342da188a71a6a93c20a5fcf46",
+      "title": "Add the effort curve and the blog link to the card",
+      "date": "2026-12-12T09:35:05.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "cap_header.png",
+     "size": 1015629,
+     "oid": "494e185420ca4adf882b6c87c69399c7da9bbfae",
+     "lfs_sha256": "935dc5d4e2577f82375807e868f33336214225cf2036835da5a7d3a0afb11ebd",
+     "xet_hash": "c8f7481a97e7d8276b631732c697e0c953cfaf5728580230e363d58f56abbfe2",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "config.json",
+     "size": 3831,
+     "oid": "9158e5703f20a821b60b0b32ee7f56c228a4ca29",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "configuration.json",
+     "size": 29,
+     "oid": "d2e70990713c4a50ee19edb60b99d85c658bea95",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "encoding_qwen4.py",
+     "size": 32745,
+     "oid": "ab094b2bfaa3c499007664ae8722eeaac3740ed6",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "generation_config.json",
+     "size": 201,
+     "oid": "8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00001-of-00033.safetensors",
+     "size": 3840087952,
+     "oid": "67232ffa9571a538cba8e1e2e668774e28c908c1",
+     "lfs_sha256": "8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+     "xet_hash": "8cd835605a4c75e8461c2dea744e2af3b6101622cfd9967e6c5f8b00abe70e9b",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00002-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "60f060d1506342d05b8e3c5a337aef64c5c7aef6",
+     "lfs_sha256": "d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+     "xet_hash": "b69773b00d8fa5e6be14192150a6c3d02aff9d60ab129e6682ebed38d112bea8",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00003-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "fe06655f3500bf0219d2a637545a3ff2f5ea0aca",
+     "lfs_sha256": "cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+     "xet_hash": "d0d07737c82202329a72bc7be873ca654aa361d75d5c641dc3fb0a749dab24bb",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00004-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "d253cdabf4dc674e12bc56db454322e59e19aeae",
+     "lfs_sha256": "04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+     "xet_hash": "ec6e913f6343a9ed5a281813333814ab7bad6446dd404b6c88467495fbab993c",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00005-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "8268c2890f57a6cb89739d4a903fb941432c8907",
+     "lfs_sha256": "41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+     "xet_hash": "78cfe81b61f199af7585107db3d21673b7a80119954213bf67700f6b1fb9f073",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00006-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "6fad2fb526d636f2bfa968886d95091d2f376bed",
+     "lfs_sha256": "d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+     "xet_hash": "35e77a8593ea8b3793d1e6593dedad77d52c49f659f60627380521f4cd694278",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00007-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "b99c35668b19e4604a62b848589b09ecba5c981e",
+     "lfs_sha256": "0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+     "xet_hash": "3cc6204b56c28bacaf81e2326119323a670ce1729d78656f9505f32935c9d4a7",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00008-of-00033.safetensors",
+     "size": 3840087968,
+     "oid": "c3961f82eaa23c3200a2d6579c3d088bce8fd183",
+     "lfs_sha256": "c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+     "xet_hash": "099767ec51871e444d60fa391c734481ad8d75c2f88a6474c3cf0374726ed2cc",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00009-of-00033.safetensors",
+     "size": 3840087976,
+     "oid": "da8e4cd16f342614f6a0fde8173feee26aa00078",
+     "lfs_sha256": "e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+     "xet_hash": "95332035efa851de70cd0b544df624e96591b340154ea41d7f8f3e8e22b6a0d2",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00010-of-00033.safetensors",
+     "size": 3840087976,
+     "oid": "adcdade7ebef4f40d515d79e2fbbda7e0685ff14",
+     "lfs_sha256": "5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+     "xet_hash": "88f808414f6790cad2a0cd7d96f27a434ecdc2e8adbc90413bbd088a5019f608",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00011-of-00033.safetensors",
+     "size": 3657863056,
+     "oid": "88378821d8760034cab4bc45477c4db92c111f0c",
+     "lfs_sha256": "fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+     "xet_hash": "6331deeaff337a75ff0b319bf584de4f551b1e49169c944394e0784623e41ff5",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00012-of-00033.safetensors",
+     "size": 3758097088,
+     "oid": "a385e212bc4946669a6c1c7a9657fb12a6131886",
+     "lfs_sha256": "40d540e2978e05d088f83514012da5d0af293fc93bfb6805922915eddc41bbfd",
+     "xet_hash": "2378f083c1addc287e67ebc88dbcdadb7363212c846b96503c8991c320da27aa",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00013-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "1ecd31218cf50f03f789ac60758d3b0b586af95f",
+     "lfs_sha256": "9f0e53b093e383e5094d78776288912ddd6f22cb455ae11911167e207d6f6561",
+     "xet_hash": "491f1cd67571695ea3bf553aa687ef92012b9fa325aad077de9932e61cd5b71d",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00014-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "765bf5c5036eeadebadbc478a0f319dfb8dc787e",
+     "lfs_sha256": "b90ae5dfa42b65d406537bf7325bf66e2458e535271c8988b259ee7705d56cb0",
+     "xet_hash": "b9c3d5442f5e70b0db18225806fa76cf92b92910d3f5a114f22afd0d1675da76",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00015-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "309785a8373c9e557199bc1d4d3cbfcb2808832b",
+     "lfs_sha256": "c7981bd332476b6f129b9b06a082b5200792eaa23c78a8f66c45c78b601c93e0",
+     "xet_hash": "805b622f6c9adbf88e1ebe8370d6b3afacd6bc064aa6015d05ae21a2afbc5fa7",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00016-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "e8af525742099705afa0a8e4f8d7a8a95b190279",
+     "lfs_sha256": "d16bc0f0645b20b3e69b62c9b0ad70464cf4507158da52af3d4a41dbcea16eb6",
+     "xet_hash": "89ad29095dd5d498f484856bc0cbc76bb8dcd172575d036a85fc294f5a45a6b5",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00017-of-00033.safetensors",
+     "size": 3221291720,
+     "oid": "8938ba3128b5267244027ef28930dd7a6aca71d1",
+     "lfs_sha256": "29ff0d4b9865f8f3eb8f9b880838d694784f2d30e073ce9778db59d221be74bb",
+     "xet_hash": "2a6f2428c1014fc46199ccc6f950091e99518388bfb71b6146bb4c5efad689ec",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00018-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "54d00f02e97c027d9f4681bb26d4191579447a5f",
+     "lfs_sha256": "a09b09057cdb1621da2715158b94b9f90ba69aec5ca7e2e854fdd0ef7e3bab2a",
+     "xet_hash": "a4d9d101fe944003564e58e4771660be996fca911044e467a574e2f0a4459d77",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00019-of-00033.safetensors",
+     "size": 3238003400,
+     "oid": "8234f03a191aafe759698a682b3675280044108e",
+     "lfs_sha256": "05943d2bb3bb93b432e494cb36070d86be0ee1c23e44974a92ce00a3883f62b0",
+     "xet_hash": "47043e533efc78df78990b2a5ef8dc6db46cc4d3dd92c7d47f32c6075b8cb95f",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00020-of-00033.safetensors",
+     "size": 3223389032,
+     "oid": "76107dd4d12a2eaa77137595d21a554fdeba866d",
+     "lfs_sha256": "af2648fe2fe30481ad26054b5b7206e5376efbbbd4d92cfcc4332a00c42625cd",
+     "xet_hash": "b160a7026773c9d7c265fc3a386b8cf43fef7497a48f849c9d7971bea998de31",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00021-of-00033.safetensors",
+     "size": 3225420512,
+     "oid": "2307f0af25307064f9a44ba4630ce5ba8656e5cb",
+     "lfs_sha256": "3ce355340220964cec43e80402abdead97509ced363795275813aa17111f0607",
+     "xet_hash": "194c9f28c9b0684f167bf8ea04dbc13573bba04ad513902618a12eb5657a983d",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00022-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "720cecd9c14913935928ca7602721d2ac08ebd2e",
+     "lfs_sha256": "f3c4b078e4cbe7922797294fbabe4a2c9d53c86dce2f1248a7efbbe6e1120e84",
+     "xet_hash": "a3f2a5e5f44e1d795f30b907c86e93c26f690fdb2f7c9753752a4c70b95e8ccf",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00023-of-00033.safetensors",
+     "size": 3221242576,
+     "oid": "3c689e6e1b5c72d784b434b30432bd56859d7a1a",
+     "lfs_sha256": "87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+     "xet_hash": "cb22ae1d05f2ba1f8afaa87d0cfe1e5fefebb932510e81816f0f105b56a0b318",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00024-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "ab645c6eed569f32437d4ac492606520b03fc46c",
+     "lfs_sha256": "47f2123ba0debbacf836e9eba9c14b41455f1ffb9a290e55938900f8436a4285",
+     "xet_hash": "1fb3e624d2d079f669272eb5dc8f3b4507853adc917f6d30758b06f550d5940a",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00025-of-00033.safetensors",
+     "size": 3222274752,
+     "oid": "66d26116c19af2d6796f1a9dc7fdbc75558113e4",
+     "lfs_sha256": "6431fbd1cc52602fb46e742c2a216522212ed3ba4cebc157a107b0251bcb86be",
+     "xet_hash": "b49406d215651a62dba45539b2c32986926440e3aa8524b81fe0199846301109",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00026-of-00033.safetensors",
+     "size": 3221226048,
+     "oid": "a49fcce25bc961965c2b6bcee69a86dc7ed2b430",
+     "lfs_sha256": "8c23f517390f25e7c0055f106d3e62617f36a8e8155c4b11564d1ff1713baba8",
+     "xet_hash": "dee62a7efd4e72e9a08bd63d2f3612c5855356972bc04774636634fd35d8392e",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00027-of-00033.safetensors",
+     "size": 3292529656,
+     "oid": "ccda8a8f9f692bfbd4486247eca1d17011d85994",
+     "lfs_sha256": "fd54a05aee059eb0d94bbd286330258b4d85da228a050809691305a47cb36e12",
+     "xet_hash": "2caeb2691e5925a378796f09ba11c1c52869b84b5c7e1d08503e45b8ab19e7bc",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00028-of-00033.safetensors",
+     "size": 3223323344,
+     "oid": "d4ff3434fff6a7eed59a54cd375255e601e1a98d",
+     "lfs_sha256": "073202e703d1ac19e6c26e0b0fc948b8efb23cb00850c0b9b99916289839f4c8",
+     "xet_hash": "65ebaddf54071c737921d90906ae2a01d61025fdb58109391d0643d6a58984ee",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00029-of-00033.safetensors",
+     "size": 3221291736,
+     "oid": "3dfc1f683e16b4b4d0668aea2a383dc09ee37e60",
+     "lfs_sha256": "52b574aedde474bc0628d10f5ba200cc7940ae6827ca9925ec438ef0fc058e4c",
+     "xet_hash": "ec8dda71a9226400f8a348be2e2cdabd3a1018c44121d1309fdd000d5e4af036",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00030-of-00033.safetensors",
+     "size": 3221242576,
+     "oid": "0d7998f1212fabfd8b85813bc6c7a57618b492e1",
+     "lfs_sha256": "e740b7b0c20952d7b1469da82fe041473f8e5527b93f71781b4c894050ffc865",
+     "xet_hash": "fdec5d7b7f2ce05690da0885724750e39ad075936d274ad1ef056924dc24d984",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00031-of-00033.safetensors",
+     "size": 3990681344,
+     "oid": "cc4e2386158a85e90436162851f205adfccd4dfc",
+     "lfs_sha256": "97ab782a51ebf25648c76b7a49bdbc75ea84ca35aadf2a347b8241be17204cef",
+     "xet_hash": "33b6cf6d502b45cf58a0263ecc45d0033dbce9f4f150a02f49cc868ad5f31580",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00032-of-00033.safetensors",
+     "size": 3983571640,
+     "oid": "4f6a904800ffba82fd39681bb8ecf3809e607e9c",
+     "lfs_sha256": "7237844f680b03feaeade2f8b2df7bdc856397850c86855a7ec0c1a6b34c231a",
+     "xet_hash": "67a5be855d8a96915b159cf6e07828edb39bd3df5ced4bc5d45a4f1dac679aa7",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model-00033-of-00033.safetensors",
+     "size": 1775812056,
+     "oid": "d885b0a1be2c62aae80c280b764c3442d92b7dc0",
+     "lfs_sha256": "422f282a1017fba73696631504dd51a0fe8d6770578eee69769afa05b742aad3",
+     "xet_hash": "bd02e6153dd2dc5fda292d932bbc9a2744eaa5bac83c8460990250759be72945",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "model.safetensors.index.json",
+     "size": 150088,
+     "oid": "c6393039cad71006c1fdad8ff242c781b32f6cde",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "preprocessor_config.json",
+     "size": 476,
+     "oid": "5193406987c561d139035b002868f738fa857545",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "processing_qwen4.py",
+     "size": 31336,
+     "oid": "19d817396734e30033ec18022359490cedc1b7bb",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "processor_config.json",
+     "size": 132,
+     "oid": "dc4d03544015ebe91c93fe9c47d093045e9e6fa5",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "qwen4_detector.py",
+     "size": 7781,
+     "oid": "d8513248d12ac2913c5acd0a9f47e6dd1de9b3fe",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "qwen4_effort_dark.png",
+     "size": 65508,
+     "oid": "613d69c725fc65ca246658fa28e341dca419ea0a",
+     "last_commit": {
+      "id": "9273e6f8463052c255d8af74e48e11306859032c",
+      "title": "Add the effort curve and the blog link to the card",
+      "date": "2026-12-12T09:35:08.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "qwen4_effort_light.png",
+     "size": 66393,
+     "oid": "ea1ad4793fa4fd57c333dc99fa10eeb36a8e6d3c",
+     "last_commit": {
+      "id": "468a7bb7f413cf01d9c6c8df4a1f9efb6979b8ae",
+      "title": "Add the effort curve and the blog link to the card",
+      "date": "2026-12-12T09:35:07.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "social-instagram.png",
+     "size": 7993,
+     "oid": "dfeeafec8218fefac0eadd076a4babfa083b890d",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "social-linkedin.png",
+     "size": 3141,
+     "oid": "dd949306f589670307a569dec693f3f0a8fd93e1",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "social-web.png",
+     "size": 17746,
+     "oid": "6f7fd3e42016478240c38f7b79b335e75e20725e",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "social-x.png",
+     "size": 7905,
+     "oid": "a448c9d335983a785be0dd31db94d916673cb765",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tiktoken.model",
+     "size": 4827458,
+     "oid": "6a395406223c9ce71ea8c1866f5af005cc1da53c",
+     "lfs_sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+     "xet_hash": "d922921be23d12260fc2d676c42de7e6f4dc1914c41f746982c90afd0b25b03a",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenization_qwen4.py",
+     "size": 14766,
+     "oid": "b2dbd06411f0e0de33f78b4f2e3bd649dc60f638",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "directory",
+     "path": "tokenizer-compat",
+     "size": 0,
+     "oid": "6ceba182f18ad8cb5f1f2f39ea4eb7f03c18d539",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/chat_template.jinja",
+     "size": 11897,
+     "oid": "b197b4ac286fe3d94b5958305738eb4467f7fd0c",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/merges.txt",
+     "size": 3600846,
+     "oid": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/tokenizer.json",
+     "size": 13305274,
+     "oid": "8821d31d718833ee360d57813b5663bf3b73a2f5",
+     "lfs_sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+     "xet_hash": "0db091d74ca0361dd163e156645d5522d74642c161e96afa4dc65d95bde71b5a",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/tokenizer_config.json",
+     "size": 8645,
+     "oid": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer-compat/vocab.json",
+     "size": 6970804,
+     "oid": "c36b3f76fb349636411f482a284d25df1bf7fdd1",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "tokenizer_config.json",
+     "size": 7334,
+     "oid": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    },
+    {
+     "type": "file",
+     "path": "video_preprocessor_config.json",
+     "size": 471,
+     "oid": "99c30fc9460d75518770fbbb0f3804d77f671896",
+     "last_commit": {
+      "id": "f36d502ac04a94aea47956e6dfab6536ce5ad899",
+      "title": "ThinkingCap-Qwen4-35B-A3B release",
+      "date": "2026-12-09T19:50:39.000Z"
+     }
+    }
+   ],
+   "support_file_sha256": {
+    "config.json": {
+     "bytes": 3831,
+     "sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+     "git_blob_sha1": "9158e5703f20a821b60b0b32ee7f56c228a4ca29"
+    },
+    "generation_config.json": {
+     "bytes": 201,
+     "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+     "git_blob_sha1": "8fd7f7dbbded6006f8dd45e83fca0bafe48f4a04"
+    },
+    "tokenizer_config.json": {
+     "bytes": 7334,
+     "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+     "git_blob_sha1": "2b41c8b4e2d42db09607c728785cb5e2bb47b60a"
+    },
+    "preprocessor_config.json": {
+     "bytes": 476,
+     "sha256": "87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+     "git_blob_sha1": "5193406987c561d139035b002868f738fa857545"
+    },
+    "processor_config.json": {
+     "bytes": 132,
+     "sha256": "7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+     "git_blob_sha1": "dc4d03544015ebe91c93fe9c47d093045e9e6fa5"
+    },
+    "video_preprocessor_config.json": {
+     "bytes": 471,
+     "sha256": "c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+     "git_blob_sha1": "99c30fc9460d75518770fbbb0f3804d77f671896"
+    },
+    "README.md": {
+     "bytes": 28765,
+     "sha256": "7e12a0d8b9033ce60976f31470f2f3e5223c16bc6a8be32043f9bb8b200268ac",
+     "git_blob_sha1": "b0b61460d62471f7e1948f6364ceb1c10c743aab"
+    },
+    "model.safetensors.index.json": {
+     "bytes": 150088,
+     "sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+     "git_blob_sha1": "c6393039cad71006c1fdad8ff242c781b32f6cde"
+    },
+    "tokenizer-compat/chat_template.jinja": {
+     "bytes": 11897,
+     "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+     "git_blob_sha1": "b197b4ac286fe3d94b5958305738eb4467f7fd0c"
+    },
+    "tokenizer-compat/merges.txt": {
+     "bytes": 3600846,
+     "sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+     "git_blob_sha1": "082fa0b34cdf962184f3a67d538477c5dc2ee7d8"
+    },
+    "tokenizer-compat/tokenizer.json": {
+     "bytes": 13305274,
+     "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+     "git_blob_sha1": "c17c68aaed35a106ab0b662902fde3ba5a136b03"
+    },
+    "tokenizer-compat/tokenizer_config.json": {
+     "bytes": 8645,
+     "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+     "git_blob_sha1": "3d4cff7c4b6ccdd4b1eecebdd23568b6508997ca"
+    },
+    "tokenizer-compat/vocab.json": {
+     "bytes": 6970804,
+     "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+     "git_blob_sha1": "c36b3f76fb349636411f482a284d25df1bf7fdd1"
+    }
+   },
+   "index": {
+    "sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+    "metadata": {
+     "total_size": 113646523896.0
+    },
+    "n_names": 1466,
+    "files": [
+     "model-00001-of-00033.safetensors",
+     "model-00002-of-00033.safetensors",
+     "model-00003-of-00033.safetensors",
+     "model-00004-of-00033.safetensors",
+     "model-00005-of-00033.safetensors",
+     "model-00006-of-00033.safetensors",
+     "model-00007-of-00033.safetensors",
+     "model-00008-of-00033.safetensors",
+     "model-00009-of-00033.safetensors",
+     "model-00010-of-00033.safetensors",
+     "model-00011-of-00033.safetensors",
+     "model-00012-of-00033.safetensors",
+     "model-00013-of-00033.safetensors",
+     "model-00014-of-00033.safetensors",
+     "model-00015-of-00033.safetensors",
+     "model-00016-of-00033.safetensors",
+     "model-00017-of-00033.safetensors",
+     "model-00018-of-00033.safetensors",
+     "model-00019-of-00033.safetensors",
+     "model-00020-of-00033.safetensors",
+     "model-00021-of-00033.safetensors",
+     "model-00022-of-00033.safetensors",
+     "model-00023-of-00033.safetensors",
+     "model-00024-of-00033.safetensors",
+     "model-00025-of-00033.safetensors",
+     "model-00026-of-00033.safetensors",
+     "model-00027-of-00033.safetensors",
+     "model-00028-of-00033.safetensors",
+     "model-00029-of-00033.safetensors",
+     "model-00030-of-00033.safetensors",
+     "model-00031-of-00033.safetensors",
+     "model-00032-of-00033.safetensors",
+     "model-00033-of-00033.safetensors"
+    ]
+   },
+   "headers": {
+    "model-00001-of-00033.safetensors": {
+     "header_len": 1928,
+     "header_sha256": "8f1f8272ae410a090fc0da69db0a1aa01ffffdca12e784b04927de43bd608fe6",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00002-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "adcd3b8b0895f4a66bd4682457a029ba5a8cbcf203b4941e5ceda489d8953868",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00003-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "35187b9933bc76a9b653df4b5da16185b606cc81cab8bd1a326044bb79ca8bf7",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00004-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "00f192160830f959f15c84362238e04a534aed12b8d3d8d73361b0b4bf37e53d",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00005-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "2923f2389a089e4d7ce00f7a3272fbb68f14f0edba2efc9cf39b96a052cd5bd9",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00006-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "41f2ba221e53fae55a8aa39697af3e8df601db5591809eebbaf569ad38d6dcb8",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00007-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "e237c6fa39a8b4a4b4345d1e62379e13915b0770d8f5359f16263260dbd353d6",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00008-of-00033.safetensors": {
+     "header_len": 1944,
+     "header_sha256": "2bdcbfa3cfb4bf006a81b26a3e3ad923f01669d6af5944db7d4ff3d2572d9da3",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00009-of-00033.safetensors": {
+     "header_len": 1952,
+     "header_sha256": "45c70b12ca435d3e4583d744cf7c9d31b2bed423c94242590e39d484b277e372",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00010-of-00033.safetensors": {
+     "header_len": 1952,
+     "header_sha256": "2768cddb99462ef890a4011ee6161b139a8dc853be7e279084291c0bbdb038dc",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 12,
+     "data_bytes": 3840086016
+    },
+    "model-00011-of-00033.safetensors": {
+     "header_len": 2536,
+     "header_sha256": "45c5f65c6f950aa4bde1e5d6d7183a6c70d81e5ec1f62d048fbacb6babf28e8f",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 18,
+     "data_bytes": 3657860512
+    },
+    "model-00012-of-00033.safetensors": {
+     "header_len": 696,
+     "header_sha256": "7f7d7f460e12dc6ac196cb93b4f9c38b6e0322c51fabdb823a1a37b0cd1274a5",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3758096384
+    },
+    "model-00013-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "9ae77919a58b386919fc9e342b7e110046c23c828b16fec3290429e469e0e97c",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00014-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "4e3ee0994079f38a84044b77652a49dc7fcdfe19f1a74dc18f50e07b86684b6a",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00015-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "f27b6493e6f6af35b641df2b351e35aa92bb28e89edbfc87a3f552fa43a50b07",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00016-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "35be1e527b43a44cb3afee01ead6cc8f9ed031e7233213f94eda70814b71145e",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00017-of-00033.safetensors": {
+     "header_len": 704,
+     "header_sha256": "b37ae8e7c6fa924888d0ee8c90d2bf7de935aca2ace2ef7b4cb1cb93eabd062a",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221291008
+    },
+    "model-00018-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "15e3faba68e2b07ac4d3f4aece70306fa833ea401a72b4df1111aad895d2a4ff",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00019-of-00033.safetensors": {
+     "header_len": 704,
+     "header_sha256": "bb31f3f4781967c2c68a3f274b9b30a4f29bc95cd6246db212badc5da264a488",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3238002688
+    },
+    "model-00020-of-00033.safetensors": {
+     "header_len": 864,
+     "header_sha256": "b74532e0d3d589faa6fdcdfb961e6f8ceed5ddc788550961632cd43898d6b8db",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 6,
+     "data_bytes": 3223388160
+    },
+    "model-00021-of-00033.safetensors": {
+     "header_len": 728,
+     "header_sha256": "0b9931292563d59780ca1db4062ac3595a7f366b29702442a05794ec6b33d310",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3225419776
+    },
+    "model-00022-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "353664776a4eae11b40bf311ec29df3fee52a18800347fbffdccccc77cafa270",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00023-of-00033.safetensors": {
+     "header_len": 712,
+     "header_sha256": "a2f4e8ffcbfc6071cf18329cbb1b110722e57c56acd651c746a042da0fce38f8",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221241856
+    },
+    "model-00024-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "5b2d95f2dc0debfa7031c0940190d057d0f4816b9d4a37253cad256026a9735a",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00025-of-00033.safetensors": {
+     "header_len": 696,
+     "header_sha256": "283294065366ad26846d6176bdc8136250f4485a08d9aa7fababe67af250c262",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3222274048
+    },
+    "model-00026-of-00033.safetensors": {
+     "header_len": 568,
+     "header_sha256": "ffe482bfa6fec8ab5b8e0c48a7aada09e0e259b45cf18ded09571b858c36eeb0",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 4,
+     "data_bytes": 3221225472
+    },
+    "model-00027-of-00033.safetensors": {
+     "header_len": 1008,
+     "header_sha256": "5278a95378fec309f7d319f08637cd53ed017b854e5566cbdf029796638f9063",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 7,
+     "data_bytes": 3292528640
+    },
+    "model-00028-of-00033.safetensors": {
+     "header_len": 712,
+     "header_sha256": "11ce0f74d033e847e5c60e865a281314abe87c8092f6ebb60c99ebb6773ee363",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3223322624
+    },
+    "model-00029-of-00033.safetensors": {
+     "header_len": 720,
+     "header_sha256": "befafd8373435096f2bf9305150ca07630bffbad842336fc88255294bbca9113",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221291008
+    },
+    "model-00030-of-00033.safetensors": {
+     "header_len": 712,
+     "header_sha256": "73da9eea0e4f24bf6d5387b30a340d2d4ccc038c53f1d902977557d5cde58453",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 5,
+     "data_bytes": 3221241856
+    },
+    "model-00031-of-00033.safetensors": {
+     "header_len": 22968,
+     "header_sha256": "f647dbe275b66362e18d76d39c2fc1e2985f83df95a21dbf1da1bb598ffbc925",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 174,
+     "data_bytes": 3990658368
+    },
+    "model-00032-of-00033.safetensors": {
+     "header_len": 59184,
+     "header_sha256": "23206810e0c3d2d5399757f17c7d4996b9caaa4ac295fecb15ac3ede16904002",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 447,
+     "data_bytes": 3983512448
+    },
+    "model-00033-of-00033.safetensors": {
+     "header_len": 81464,
+     "header_sha256": "97c15e74a916c9ebef8568f39076fbcde5b13b88d56bcd160353cac3bfdc534b",
+     "metadata": {
+      "format": "pt"
+     },
+     "n_tensors": 617,
+     "data_bytes": 1775730584
+    }
+   },
+   "schema_counts": {
+    "tensors": 1466,
+    "bf16_tensors": 1463,
+    "i64_tensors": 3,
+    "bf16_elements": 56823261808,
+    "i64_elements": 35,
+    "tensor_bytes": 113646523896
+   }
+  }
+ },
+ "comparisons": {
+  "stock_vs_swift": {
+   "files": {
+    ".gitattributes": "different_git_blob",
+    "LICENSE": "different_git_blob",
+    "README-tokenizer.md": "identical_git_blob",
+    "README.md": "different_git_blob",
+    "config.json": "identical_git_blob",
+    "configuration.json": "identical_git_blob",
+    "encoding_qwen4.py": "identical_git_blob",
+    "generation_config.json": "identical_git_blob",
+    "model-00001-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00002-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00003-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00004-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00005-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00006-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00007-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00008-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00009-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00010-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00011-of-00033.safetensors": "different_lfs_sha256",
+    "model-00011-weights.safetensors": "missing_in_stock",
+    "model-00012-of-00033.safetensors": "different_lfs_sha256",
+    "model-00013-of-00033.safetensors": "different_lfs_sha256",
+    "model-00014-of-00033.safetensors": "different_lfs_sha256",
+    "model-00015-of-00033.safetensors": "different_lfs_sha256",
+    "model-00016-of-00033.safetensors": "different_lfs_sha256",
+    "model-00017-of-00033.safetensors": "different_lfs_sha256",
+    "model-00018-of-00033.safetensors": "different_lfs_sha256",
+    "model-00019-of-00033.safetensors": "different_lfs_sha256",
+    "model-00020-of-00033.safetensors": "different_lfs_sha256",
+    "model-00021-of-00033.safetensors": "different_lfs_sha256",
+    "model-00022-of-00033.safetensors": "different_lfs_sha256",
+    "model-00023-of-00033.safetensors": "different_lfs_sha256",
+    "model-00024-of-00033.safetensors": "different_lfs_sha256",
+    "model-00025-of-00033.safetensors": "different_lfs_sha256",
+    "model-00026-of-00033.safetensors": "different_lfs_sha256",
+    "model-00027-of-00033.safetensors": "different_lfs_sha256",
+    "model-00028-of-00033.safetensors": "different_lfs_sha256",
+    "model-00029-of-00033.safetensors": "different_lfs_sha256",
+    "model-00030-of-00033.safetensors": "different_lfs_sha256",
+    "model-00031-of-00033.safetensors": "different_lfs_sha256",
+    "model-00032-of-00033.safetensors": "different_lfs_sha256",
+    "model-00033-of-00033.safetensors": "different_lfs_sha256",
+    "model.safetensors.index.json": "different_git_blob",
+    "preprocessor_config.json": "identical_git_blob",
+    "processing_qwen4.py": "identical_git_blob",
+    "processor_config.json": "identical_git_blob",
+    "qwen4_detector.py": "identical_git_blob",
+    "swift-qwen4-demo-7x.mp4": "missing_in_stock",
+    "tiktoken.model": "identical_lfs_sha256",
+    "tokenization_qwen4.py": "identical_git_blob",
+    "tokenizer-compat/chat_template.jinja": "identical_git_blob",
+    "tokenizer-compat/merges.txt": "identical_git_blob",
+    "tokenizer-compat/tokenizer.json": "identical_lfs_sha256",
+    "tokenizer-compat/tokenizer_config.json": "identical_git_blob",
+    "tokenizer-compat/vocab.json": "identical_git_blob",
+    "tokenizer_config.json": "identical_git_blob",
+    "ukisai-banner.png": "missing_in_stock",
+    "video_preprocessor_config.json": "identical_git_blob"
+   },
+   "differing_weight_files_matching_a_historical_stock_revision": {
+    "model-00011-of-00033.safetensors": [],
+    "model-00011-weights.safetensors": [],
+    "model-00012-of-00033.safetensors": [],
+    "model-00013-of-00033.safetensors": [],
+    "model-00014-of-00033.safetensors": [],
+    "model-00015-of-00033.safetensors": [],
+    "model-00016-of-00033.safetensors": [],
+    "model-00017-of-00033.safetensors": [],
+    "model-00018-of-00033.safetensors": [],
+    "model-00019-of-00033.safetensors": [],
+    "model-00020-of-00033.safetensors": [],
+    "model-00021-of-00033.safetensors": [],
+    "model-00022-of-00033.safetensors": [],
+    "model-00023-of-00033.safetensors": [],
+    "model-00024-of-00033.safetensors": [],
+    "model-00025-of-00033.safetensors": [],
+    "model-00026-of-00033.safetensors": [],
+    "model-00027-of-00033.safetensors": [],
+    "model-00028-of-00033.safetensors": [],
+    "model-00029-of-00033.safetensors": [],
+    "model-00030-of-00033.safetensors": [],
+    "model-00031-of-00033.safetensors": [],
+    "model-00032-of-00033.safetensors": [],
+    "model-00033-of-00033.safetensors": []
+   },
+   "identical_weight_files": [
+    "model-00001-of-00033.safetensors",
+    "model-00002-of-00033.safetensors",
+    "model-00003-of-00033.safetensors",
+    "model-00004-of-00033.safetensors",
+    "model-00005-of-00033.safetensors",
+    "model-00006-of-00033.safetensors",
+    "model-00007-of-00033.safetensors",
+    "model-00008-of-00033.safetensors",
+    "model-00009-of-00033.safetensors",
+    "model-00010-of-00033.safetensors"
+   ],
+   "different_weight_files": [
+    "model-00011-of-00033.safetensors",
+    "model-00011-weights.safetensors",
+    "model-00012-of-00033.safetensors",
+    "model-00013-of-00033.safetensors",
+    "model-00014-of-00033.safetensors",
+    "model-00015-of-00033.safetensors",
+    "model-00016-of-00033.safetensors",
+    "model-00017-of-00033.safetensors",
+    "model-00018-of-00033.safetensors",
+    "model-00019-of-00033.safetensors",
+    "model-00020-of-00033.safetensors",
+    "model-00021-of-00033.safetensors",
+    "model-00022-of-00033.safetensors",
+    "model-00023-of-00033.safetensors",
+    "model-00024-of-00033.safetensors",
+    "model-00025-of-00033.safetensors",
+    "model-00026-of-00033.safetensors",
+    "model-00027-of-00033.safetensors",
+    "model-00028-of-00033.safetensors",
+    "model-00029-of-00033.safetensors",
+    "model-00030-of-00033.safetensors",
+    "model-00031-of-00033.safetensors",
+    "model-00032-of-00033.safetensors",
+    "model-00033-of-00033.safetensors"
+   ],
+   "schema": {
+    "same_tensor_names": true,
+    "n_names": 1466,
+    "dtype_shape_identical_all": true,
+    "tensors_moved_to_other_file": [
+     "model.language_model.layers.0.attn_hyper_connection.hc_norm.weight",
+     "model.language_model.layers.0.mlp.experts.gate_up_proj",
+     "model.language_model.layers.0.mlp_hyper_connection.input_mix_weight_down.weight",
+     "model.visual.blocks.0.norm1.weight",
+     "model.visual.blocks.10.mlp.linear_fc2.weight",
+     "model.visual.blocks.12.norm1.weight",
+     "model.visual.blocks.20.norm1.bias",
+     "model.visual.blocks.26.mlp.linear_fc2.weight",
+     "model.visual.blocks.5.attn.proj.bias",
+     "model.visual.blocks.7.mlp.linear_fc1.bias"
+    ],
+    "header_metadata_stock": {
+     "format": "pt"
+    },
+    "header_metadata_derivative": null
+   }
+  },
+  "stock_vs_tc": {
+   "files": {
+    ".gitattributes": "different_git_blob",
+    "LICENSE": "identical_git_blob",
+    "README-tokenizer.md": "identical_git_blob",
+    "README.md": "different_git_blob",
+    "cap_header.png": "missing_in_stock",
+    "config.json": "identical_git_blob",
+    "configuration.json": "identical_git_blob",
+    "encoding_qwen4.py": "identical_git_blob",
+    "generation_config.json": "identical_git_blob",
+    "model-00001-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00002-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00003-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00004-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00005-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00006-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00007-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00008-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00009-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00010-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00011-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00012-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00013-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00014-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00015-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00016-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00017-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00018-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00019-of-00033.safetensors": "different_lfs_sha256",
+    "model-00020-of-00033.safetensors": "different_lfs_sha256",
+    "model-00021-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00022-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00023-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00024-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00025-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00026-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00027-of-00033.safetensors": "different_lfs_sha256",
+    "model-00028-of-00033.safetensors": "different_lfs_sha256",
+    "model-00029-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00030-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00031-of-00033.safetensors": "different_lfs_sha256",
+    "model-00032-of-00033.safetensors": "different_lfs_sha256",
+    "model-00033-of-00033.safetensors": "different_lfs_sha256",
+    "model.safetensors.index.json": "identical_git_blob",
+    "preprocessor_config.json": "identical_git_blob",
+    "processing_qwen4.py": "identical_git_blob",
+    "processor_config.json": "identical_git_blob",
+    "qwen4_detector.py": "identical_git_blob",
+    "qwen4_effort_dark.png": "missing_in_stock",
+    "qwen4_effort_light.png": "missing_in_stock",
+    "social-instagram.png": "missing_in_stock",
+    "social-linkedin.png": "missing_in_stock",
+    "social-web.png": "missing_in_stock",
+    "social-x.png": "missing_in_stock",
+    "tiktoken.model": "identical_lfs_sha256",
+    "tokenization_qwen4.py": "identical_git_blob",
+    "tokenizer-compat/chat_template.jinja": "identical_git_blob",
+    "tokenizer-compat/merges.txt": "identical_git_blob",
+    "tokenizer-compat/tokenizer.json": "identical_lfs_sha256",
+    "tokenizer-compat/tokenizer_config.json": "identical_git_blob",
+    "tokenizer-compat/vocab.json": "identical_git_blob",
+    "tokenizer_config.json": "identical_git_blob",
+    "video_preprocessor_config.json": "identical_git_blob"
+   },
+   "differing_weight_files_matching_a_historical_stock_revision": {
+    "model-00019-of-00033.safetensors": [],
+    "model-00020-of-00033.safetensors": [],
+    "model-00027-of-00033.safetensors": [],
+    "model-00028-of-00033.safetensors": [],
+    "model-00031-of-00033.safetensors": [],
+    "model-00032-of-00033.safetensors": [],
+    "model-00033-of-00033.safetensors": []
+   },
+   "identical_weight_files": [
+    "model-00001-of-00033.safetensors",
+    "model-00002-of-00033.safetensors",
+    "model-00003-of-00033.safetensors",
+    "model-00004-of-00033.safetensors",
+    "model-00005-of-00033.safetensors",
+    "model-00006-of-00033.safetensors",
+    "model-00007-of-00033.safetensors",
+    "model-00008-of-00033.safetensors",
+    "model-00009-of-00033.safetensors",
+    "model-00010-of-00033.safetensors",
+    "model-00011-of-00033.safetensors",
+    "model-00012-of-00033.safetensors",
+    "model-00013-of-00033.safetensors",
+    "model-00014-of-00033.safetensors",
+    "model-00015-of-00033.safetensors",
+    "model-00016-of-00033.safetensors",
+    "model-00017-of-00033.safetensors",
+    "model-00018-of-00033.safetensors",
+    "model-00021-of-00033.safetensors",
+    "model-00022-of-00033.safetensors",
+    "model-00023-of-00033.safetensors",
+    "model-00024-of-00033.safetensors",
+    "model-00025-of-00033.safetensors",
+    "model-00026-of-00033.safetensors",
+    "model-00029-of-00033.safetensors",
+    "model-00030-of-00033.safetensors"
+   ],
+   "different_weight_files": [
+    "model-00019-of-00033.safetensors",
+    "model-00020-of-00033.safetensors",
+    "model-00027-of-00033.safetensors",
+    "model-00028-of-00033.safetensors",
+    "model-00031-of-00033.safetensors",
+    "model-00032-of-00033.safetensors",
+    "model-00033-of-00033.safetensors"
+   ],
+   "schema": {
+    "same_tensor_names": true,
+    "n_names": 1466,
+    "dtype_shape_identical_all": true,
+    "tensors_moved_to_other_file": [],
+    "header_metadata_stock": {
+     "format": "pt"
+    },
+    "header_metadata_derivative": {
+     "format": "pt"
+    }
+   }
+  },
+  "swift_vs_tc": {
+   "files": {
+    ".gitattributes": "different_git_blob",
+    "LICENSE": "different_git_blob",
+    "README-tokenizer.md": "identical_git_blob",
+    "README.md": "different_git_blob",
+    "config.json": "identical_git_blob",
+    "configuration.json": "identical_git_blob",
+    "encoding_qwen4.py": "identical_git_blob",
+    "generation_config.json": "identical_git_blob",
+    "model-00001-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00002-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00003-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00004-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00005-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00006-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00007-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00008-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00009-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00010-of-00033.safetensors": "identical_lfs_sha256",
+    "model-00011-of-00033.safetensors": "different_lfs_sha256",
+    "model-00012-of-00033.safetensors": "different_lfs_sha256",
+    "model-00013-of-00033.safetensors": "different_lfs_sha256",
+    "model-00014-of-00033.safetensors": "different_lfs_sha256",
+    "model-00015-of-00033.safetensors": "different_lfs_sha256",
+    "model-00016-of-00033.safetensors": "different_lfs_sha256",
+    "model-00017-of-00033.safetensors": "different_lfs_sha256",
+    "model-00018-of-00033.safetensors": "different_lfs_sha256",
+    "model-00019-of-00033.safetensors": "different_lfs_sha256",
+    "model-00020-of-00033.safetensors": "different_lfs_sha256",
+    "model-00021-of-00033.safetensors": "different_lfs_sha256",
+    "model-00022-of-00033.safetensors": "different_lfs_sha256",
+    "model-00023-of-00033.safetensors": "different_lfs_sha256",
+    "model-00024-of-00033.safetensors": "different_lfs_sha256",
+    "model-00025-of-00033.safetensors": "different_lfs_sha256",
+    "model-00026-of-00033.safetensors": "different_lfs_sha256",
+    "model-00027-of-00033.safetensors": "different_lfs_sha256",
+    "model-00028-of-00033.safetensors": "different_lfs_sha256",
+    "model-00029-of-00033.safetensors": "different_lfs_sha256",
+    "model-00030-of-00033.safetensors": "different_lfs_sha256",
+    "model-00031-of-00033.safetensors": "different_lfs_sha256",
+    "model-00032-of-00033.safetensors": "different_lfs_sha256",
+    "model-00033-of-00033.safetensors": "different_lfs_sha256",
+    "model.safetensors.index.json": "different_git_blob",
+    "preprocessor_config.json": "identical_git_blob",
+    "processing_qwen4.py": "identical_git_blob",
+    "processor_config.json": "identical_git_blob",
+    "qwen4_detector.py": "identical_git_blob",
+    "tiktoken.model": "identical_lfs_sha256",
+    "tokenization_qwen4.py": "identical_git_blob",
+    "tokenizer-compat/chat_template.jinja": "identical_git_blob",
+    "tokenizer-compat/merges.txt": "identical_git_blob",
+    "tokenizer-compat/tokenizer.json": "identical_lfs_sha256",
+    "tokenizer-compat/tokenizer_config.json": "identical_git_blob",
+    "tokenizer-compat/vocab.json": "identical_git_blob",
+    "tokenizer_config.json": "identical_git_blob",
+    "video_preprocessor_config.json": "identical_git_blob"
+   }
+  }
+ },
+ "stock_historical_weight_files": {
+  "e45bb9529f2e6c3f4c2c91984926a3e1619f296d": {
+   "date": "2026-12-07T12:22:50.000Z",
+   "title": "Update MTP weights (1207)",
+   "weights": {
+    "model-00001-of-00033.safetensors": {
+     "lfs_sha256": "8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+     "xet_hash": "8cd835605a4c75e8461c2dea744e2af3b6101622cfd9967e6c5f8b00abe70e9b",
+     "size": 3840087952
+    },
+    "model-00002-of-00033.safetensors": {
+     "lfs_sha256": "d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+     "xet_hash": "b69773b00d8fa5e6be14192150a6c3d02aff9d60ab129e6682ebed38d112bea8",
+     "size": 3840087968
+    },
+    "model-00003-of-00033.safetensors": {
+     "lfs_sha256": "cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+     "xet_hash": "d0d07737c82202329a72bc7be873ca654aa361d75d5c641dc3fb0a749dab24bb",
+     "size": 3840087968
+    },
+    "model-00004-of-00033.safetensors": {
+     "lfs_sha256": "04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+     "xet_hash": "ec6e913f6343a9ed5a281813333814ab7bad6446dd404b6c88467495fbab993c",
+     "size": 3840087968
+    },
+    "model-00005-of-00033.safetensors": {
+     "lfs_sha256": "41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+     "xet_hash": "78cfe81b61f199af7585107db3d21673b7a80119954213bf67700f6b1fb9f073",
+     "size": 3840087968
+    },
+    "model-00006-of-00033.safetensors": {
+     "lfs_sha256": "d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+     "xet_hash": "35e77a8593ea8b3793d1e6593dedad77d52c49f659f60627380521f4cd694278",
+     "size": 3840087968
+    },
+    "model-00007-of-00033.safetensors": {
+     "lfs_sha256": "0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+     "xet_hash": "3cc6204b56c28bacaf81e2326119323a670ce1729d78656f9505f32935c9d4a7",
+     "size": 3840087968
+    },
+    "model-00008-of-00033.safetensors": {
+     "lfs_sha256": "c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+     "xet_hash": "099767ec51871e444d60fa391c734481ad8d75c2f88a6474c3cf0374726ed2cc",
+     "size": 3840087968
+    },
+    "model-00009-of-00033.safetensors": {
+     "lfs_sha256": "e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+     "xet_hash": "95332035efa851de70cd0b544df624e96591b340154ea41d7f8f3e8e22b6a0d2",
+     "size": 3840087976
+    },
+    "model-00010-of-00033.safetensors": {
+     "lfs_sha256": "5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+     "xet_hash": "88f808414f6790cad2a0cd7d96f27a434ecdc2e8adbc90413bbd088a5019f608",
+     "size": 3840087976
+    },
+    "model-00011-of-00033.safetensors": {
+     "lfs_sha256": "fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+     "xet_hash": "6331deeaff337a75ff0b319bf584de4f551b1e49169c944394e0784623e41ff5",
+     "size": 3657863056
+    },
+    "model-00012-of-00033.safetensors": {
+     "lfs_sha256": "40d540e2978e05d088f83514012da5d0af293fc93bfb6805922915eddc41bbfd",
+     "xet_hash": "2378f083c1addc287e67ebc88dbcdadb7363212c846b96503c8991c320da27aa",
+     "size": 3758097088
+    },
+    "model-00013-of-00033.safetensors": {
+     "lfs_sha256": "9f0e53b093e383e5094d78776288912ddd6f22cb455ae11911167e207d6f6561",
+     "xet_hash": "491f1cd67571695ea3bf553aa687ef92012b9fa325aad077de9932e61cd5b71d",
+     "size": 3221226048
+    },
+    "model-00014-of-00033.safetensors": {
+     "lfs_sha256": "b90ae5dfa42b65d406537bf7325bf66e2458e535271c8988b259ee7705d56cb0",
+     "xet_hash": "b9c3d5442f5e70b0db18225806fa76cf92b92910d3f5a114f22afd0d1675da76",
+     "size": 3221226048
+    },
+    "model-00015-of-00033.safetensors": {
+     "lfs_sha256": "c7981bd332476b6f129b9b06a082b5200792eaa23c78a8f66c45c78b601c93e0",
+     "xet_hash": "805b622f6c9adbf88e1ebe8370d6b3afacd6bc064aa6015d05ae21a2afbc5fa7",
+     "size": 3221226048
+    },
+    "model-00016-of-00033.safetensors": {
+     "lfs_sha256": "d16bc0f0645b20b3e69b62c9b0ad70464cf4507158da52af3d4a41dbcea16eb6",
+     "xet_hash": "89ad29095dd5d498f484856bc0cbc76bb8dcd172575d036a85fc294f5a45a6b5",
+     "size": 3221226048
+    },
+    "model-00017-of-00033.safetensors": {
+     "lfs_sha256": "29ff0d4b9865f8f3eb8f9b880838d694784f2d30e073ce9778db59d221be74bb",
+     "xet_hash": "2a6f2428c1014fc46199ccc6f950091e99518388bfb71b6146bb4c5efad689ec",
+     "size": 3221291720
+    },
+    "model-00018-of-00033.safetensors": {
+     "lfs_sha256": "a09b09057cdb1621da2715158b94b9f90ba69aec5ca7e2e854fdd0ef7e3bab2a",
+     "xet_hash": "a4d9d101fe944003564e58e4771660be996fca911044e467a574e2f0a4459d77",
+     "size": 3221226048
+    },
+    "model-00019-of-00033.safetensors": {
+     "lfs_sha256": "3aef173e0c7d7d9d57cad34ca7fd8ddf25cd388d954b66584351a1cbe1477ee8",
+     "xet_hash": "24dfb9d9d8f74fa038d2f7d3797e000b3078611a7d5b2c17cf4f7e5f93f2f116",
+     "size": 3238003400
+    },
+    "model-00020-of-00033.safetensors": {
+     "lfs_sha256": "5fe2bf09c2b79565ba1e7ca0b9073696b2c7f640c4fbae14ea764b7e1cfaee29",
+     "xet_hash": "f599911ccbd2b4cad49ab7d63ee307e95b846ae4b812dcf2fc64ad879050224d",
+     "size": 3223389032
+    },
+    "model-00021-of-00033.safetensors": {
+     "lfs_sha256": "3ce355340220964cec43e80402abdead97509ced363795275813aa17111f0607",
+     "xet_hash": "194c9f28c9b0684f167bf8ea04dbc13573bba04ad513902618a12eb5657a983d",
+     "size": 3225420512
+    },
+    "model-00022-of-00033.safetensors": {
+     "lfs_sha256": "f3c4b078e4cbe7922797294fbabe4a2c9d53c86dce2f1248a7efbbe6e1120e84",
+     "xet_hash": "a3f2a5e5f44e1d795f30b907c86e93c26f690fdb2f7c9753752a4c70b95e8ccf",
+     "size": 3221226048
+    },
+    "model-00023-of-00033.safetensors": {
+     "lfs_sha256": "87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+     "xet_hash": "cb22ae1d05f2ba1f8afaa87d0cfe1e5fefebb932510e81816f0f105b56a0b318",
+     "size": 3221242576
+    },
+    "model-00024-of-00033.safetensors": {
+     "lfs_sha256": "47f2123ba0debbacf836e9eba9c14b41455f1ffb9a290e55938900f8436a4285",
+     "xet_hash": "1fb3e624d2d079f669272eb5dc8f3b4507853adc917f6d30758b06f550d5940a",
+     "size": 3221226048
+    },
+    "model-00025-of-00033.safetensors": {
+     "lfs_sha256": "6431fbd1cc52602fb46e742c2a216522212ed3ba4cebc157a107b0251bcb86be",
+     "xet_hash": "b49406d215651a62dba45539b2c32986926440e3aa8524b81fe0199846301109",
+     "size": 3222274752
+    },
+    "model-00026-of-00033.safetensors": {
+     "lfs_sha256": "8c23f517390f25e7c0055f106d3e62617f36a8e8155c4b11564d1ff1713baba8",
+     "xet_hash": "dee62a7efd4e72e9a08bd63d2f3612c5855356972bc04774636634fd35d8392e",
+     "size": 3221226048
+    },
+    "model-00027-of-00033.safetensors": {
+     "lfs_sha256": "eaa49b3fea36f5f95493041e681e93bb87b593a5e96d64a852cc7200bb0c2f3a",
+     "xet_hash": "2a361b16a0854ebda53a6148ad1b66c863b03d56fde0287a9c18964f5b8984c6",
+     "size": 3292529656
+    },
+    "model-00028-of-00033.safetensors": {
+     "lfs_sha256": "bc0b4441e9367b0bac72c40d5dc34ae289237c9bb9890f1c7d5e74f87f655990",
+     "xet_hash": "26559f926ad248695c0a18dd71d82a60f28159e79a7463a15092076427903c07",
+     "size": 3223323344
+    },
+    "model-00029-of-00033.safetensors": {
+     "lfs_sha256": "52b574aedde474bc0628d10f5ba200cc7940ae6827ca9925ec438ef0fc058e4c",
+     "xet_hash": "ec8dda71a9226400f8a348be2e2cdabd3a1018c44121d1309fdd000d5e4af036",
+     "size": 3221291736
+    },
+    "model-00030-of-00033.safetensors": {
+     "lfs_sha256": "e740b7b0c20952d7b1469da82fe041473f8e5527b93f71781b4c894050ffc865",
+     "xet_hash": "fdec5d7b7f2ce05690da0885724750e39ad075936d274ad1ef056924dc24d984",
+     "size": 3221242576
+    },
+    "model-00031-of-00033.safetensors": {
+     "lfs_sha256": "666d902ca53b8fe0be9053cb79a30337ded64a500432c16094e75c77c9e0f0b3",
+     "xet_hash": "50eebb754101498340554c341aaab85b4cb1496cf25e02fe53559061e41e2479",
+     "size": 3990681344
+    },
+    "model-00032-of-00033.safetensors": {
+     "lfs_sha256": "38bdaf8a27f15e6d82ae29932db913535edf8cff958e08f18d55a12726930a24",
+     "xet_hash": "3057b81bed7f7aadc2447a02414a251ad6f4297bb260a827be120748ea24b9f6",
+     "size": 3983571640
+    },
+    "model-00033-of-00033.safetensors": {
+     "lfs_sha256": "2d1211f241b8887c6b9cd19a67b52e0ddb8d5d23dc33d9fbb9e6dd9e09c1de6e",
+     "xet_hash": "15419d0136d9ace150d971ae88c341f541feeaca745b84d9e7f23b546c53d496",
+     "size": 1775812056
+    },
+    "model.safetensors.index.json": {
+     "lfs_sha256": null,
+     "xet_hash": null,
+     "size": 150088
+    }
+   }
+  },
+  "849378c8db0d4537b7c6731738147378729d8920": {
+   "date": "2026-12-04T04:11:15.000Z",
+   "title": "update README.md",
+   "weights": {
+    "model-00001-of-00033.safetensors": {
+     "lfs_sha256": "8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+     "xet_hash": "8cd835605a4c75e8461c2dea744e2af3b6101622cfd9967e6c5f8b00abe70e9b",
+     "size": 3840087952
+    },
+    "model-00002-of-00033.safetensors": {
+     "lfs_sha256": "d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+     "xet_hash": "b69773b00d8fa5e6be14192150a6c3d02aff9d60ab129e6682ebed38d112bea8",
+     "size": 3840087968
+    },
+    "model-00003-of-00033.safetensors": {
+     "lfs_sha256": "cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+     "xet_hash": "d0d07737c82202329a72bc7be873ca654aa361d75d5c641dc3fb0a749dab24bb",
+     "size": 3840087968
+    },
+    "model-00004-of-00033.safetensors": {
+     "lfs_sha256": "04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+     "xet_hash": "ec6e913f6343a9ed5a281813333814ab7bad6446dd404b6c88467495fbab993c",
+     "size": 3840087968
+    },
+    "model-00005-of-00033.safetensors": {
+     "lfs_sha256": "41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+     "xet_hash": "78cfe81b61f199af7585107db3d21673b7a80119954213bf67700f6b1fb9f073",
+     "size": 3840087968
+    },
+    "model-00006-of-00033.safetensors": {
+     "lfs_sha256": "d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+     "xet_hash": "35e77a8593ea8b3793d1e6593dedad77d52c49f659f60627380521f4cd694278",
+     "size": 3840087968
+    },
+    "model-00007-of-00033.safetensors": {
+     "lfs_sha256": "0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+     "xet_hash": "3cc6204b56c28bacaf81e2326119323a670ce1729d78656f9505f32935c9d4a7",
+     "size": 3840087968
+    },
+    "model-00008-of-00033.safetensors": {
+     "lfs_sha256": "c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+     "xet_hash": "099767ec51871e444d60fa391c734481ad8d75c2f88a6474c3cf0374726ed2cc",
+     "size": 3840087968
+    },
+    "model-00009-of-00033.safetensors": {
+     "lfs_sha256": "e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+     "xet_hash": "95332035efa851de70cd0b544df624e96591b340154ea41d7f8f3e8e22b6a0d2",
+     "size": 3840087976
+    },
+    "model-00010-of-00033.safetensors": {
+     "lfs_sha256": "5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+     "xet_hash": "88f808414f6790cad2a0cd7d96f27a434ecdc2e8adbc90413bbd088a5019f608",
+     "size": 3840087976
+    },
+    "model-00011-of-00033.safetensors": {
+     "lfs_sha256": "fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+     "xet_hash": "6331deeaff337a75ff0b319bf584de4f551b1e49169c944394e0784623e41ff5",
+     "size": 3657863056
+    },
+    "model-00012-of-00033.safetensors": {
+     "lfs_sha256": "40d540e2978e05d088f83514012da5d0af293fc93bfb6805922915eddc41bbfd",
+     "xet_hash": "2378f083c1addc287e67ebc88dbcdadb7363212c846b96503c8991c320da27aa",
+     "size": 3758097088
+    },
+    "model-00013-of-00033.safetensors": {
+     "lfs_sha256": "9f0e53b093e383e5094d78776288912ddd6f22cb455ae11911167e207d6f6561",
+     "xet_hash": "491f1cd67571695ea3bf553aa687ef92012b9fa325aad077de9932e61cd5b71d",
+     "size": 3221226048
+    },
+    "model-00014-of-00033.safetensors": {
+     "lfs_sha256": "b90ae5dfa42b65d406537bf7325bf66e2458e535271c8988b259ee7705d56cb0",
+     "xet_hash": "b9c3d5442f5e70b0db18225806fa76cf92b92910d3f5a114f22afd0d1675da76",
+     "size": 3221226048
+    },
+    "model-00015-of-00033.safetensors": {
+     "lfs_sha256": "c7981bd332476b6f129b9b06a082b5200792eaa23c78a8f66c45c78b601c93e0",
+     "xet_hash": "805b622f6c9adbf88e1ebe8370d6b3afacd6bc064aa6015d05ae21a2afbc5fa7",
+     "size": 3221226048
+    },
+    "model-00016-of-00033.safetensors": {
+     "lfs_sha256": "d16bc0f0645b20b3e69b62c9b0ad70464cf4507158da52af3d4a41dbcea16eb6",
+     "xet_hash": "89ad29095dd5d498f484856bc0cbc76bb8dcd172575d036a85fc294f5a45a6b5",
+     "size": 3221226048
+    },
+    "model-00017-of-00033.safetensors": {
+     "lfs_sha256": "29ff0d4b9865f8f3eb8f9b880838d694784f2d30e073ce9778db59d221be74bb",
+     "xet_hash": "2a6f2428c1014fc46199ccc6f950091e99518388bfb71b6146bb4c5efad689ec",
+     "size": 3221291720
+    },
+    "model-00018-of-00033.safetensors": {
+     "lfs_sha256": "a09b09057cdb1621da2715158b94b9f90ba69aec5ca7e2e854fdd0ef7e3bab2a",
+     "xet_hash": "a4d9d101fe944003564e58e4771660be996fca911044e467a574e2f0a4459d77",
+     "size": 3221226048
+    },
+    "model-00019-of-00033.safetensors": {
+     "lfs_sha256": "3aef173e0c7d7d9d57cad34ca7fd8ddf25cd388d954b66584351a1cbe1477ee8",
+     "xet_hash": "24dfb9d9d8f74fa038d2f7d3797e000b3078611a7d5b2c17cf4f7e5f93f2f116",
+     "size": 3238003400
+    },
+    "model-00020-of-00033.safetensors": {
+     "lfs_sha256": "5fe2bf09c2b79565ba1e7ca0b9073696b2c7f640c4fbae14ea764b7e1cfaee29",
+     "xet_hash": "f599911ccbd2b4cad49ab7d63ee307e95b846ae4b812dcf2fc64ad879050224d",
+     "size": 3223389032
+    },
+    "model-00021-of-00033.safetensors": {
+     "lfs_sha256": "3ce355340220964cec43e80402abdead97509ced363795275813aa17111f0607",
+     "xet_hash": "194c9f28c9b0684f167bf8ea04dbc13573bba04ad513902618a12eb5657a983d",
+     "size": 3225420512
+    },
+    "model-00022-of-00033.safetensors": {
+     "lfs_sha256": "f3c4b078e4cbe7922797294fbabe4a2c9d53c86dce2f1248a7efbbe6e1120e84",
+     "xet_hash": "a3f2a5e5f44e1d795f30b907c86e93c26f690fdb2f7c9753752a4c70b95e8ccf",
+     "size": 3221226048
+    },
+    "model-00023-of-00033.safetensors": {
+     "lfs_sha256": "87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+     "xet_hash": "cb22ae1d05f2ba1f8afaa87d0cfe1e5fefebb932510e81816f0f105b56a0b318",
+     "size": 3221242576
+    },
+    "model-00024-of-00033.safetensors": {
+     "lfs_sha256": "47f2123ba0debbacf836e9eba9c14b41455f1ffb9a290e55938900f8436a4285",
+     "xet_hash": "1fb3e624d2d079f669272eb5dc8f3b4507853adc917f6d30758b06f550d5940a",
+     "size": 3221226048
+    },
+    "model-00025-of-00033.safetensors": {
+     "lfs_sha256": "6431fbd1cc52602fb46e742c2a216522212ed3ba4cebc157a107b0251bcb86be",
+     "xet_hash": "b49406d215651a62dba45539b2c32986926440e3aa8524b81fe0199846301109",
+     "size": 3222274752
+    },
+    "model-00026-of-00033.safetensors": {
+     "lfs_sha256": "8c23f517390f25e7c0055f106d3e62617f36a8e8155c4b11564d1ff1713baba8",
+     "xet_hash": "dee62a7efd4e72e9a08bd63d2f3612c5855356972bc04774636634fd35d8392e",
+     "size": 3221226048
+    },
+    "model-00027-of-00033.safetensors": {
+     "lfs_sha256": "eaa49b3fea36f5f95493041e681e93bb87b593a5e96d64a852cc7200bb0c2f3a",
+     "xet_hash": "2a361b16a0854ebda53a6148ad1b66c863b03d56fde0287a9c18964f5b8984c6",
+     "size": 3292529656
+    },
+    "model-00028-of-00033.safetensors": {
+     "lfs_sha256": "bc0b4441e9367b0bac72c40d5dc34ae289237c9bb9890f1c7d5e74f87f655990",
+     "xet_hash": "26559f926ad248695c0a18dd71d82a60f28159e79a7463a15092076427903c07",
+     "size": 3223323344
+    },
+    "model-00029-of-00033.safetensors": {
+     "lfs_sha256": "52b574aedde474bc0628d10f5ba200cc7940ae6827ca9925ec438ef0fc058e4c",
+     "xet_hash": "ec8dda71a9226400f8a348be2e2cdabd3a1018c44121d1309fdd000d5e4af036",
+     "size": 3221291736
+    },
+    "model-00030-of-00033.safetensors": {
+     "lfs_sha256": "e740b7b0c20952d7b1469da82fe041473f8e5527b93f71781b4c894050ffc865",
+     "xet_hash": "fdec5d7b7f2ce05690da0885724750e39ad075936d274ad1ef056924dc24d984",
+     "size": 3221242576
+    },
+    "model-00031-of-00033.safetensors": {
+     "lfs_sha256": "9e8e75e76c5ab79ead919ca3cf76d81490caa8f1efef5fe6e6ecf4f0794b5b2c",
+     "xet_hash": "6bb38d1e973cd054903e91a89a8ff09946be92af512cad6b88afbf3f3de3fc37",
+     "size": 3990681344
+    },
+    "model-00032-of-00033.safetensors": {
+     "lfs_sha256": "8b1e94aea5e9092801b0fa849c2d49bf81392c9afc783a76ba04667f459cd2ca",
+     "xet_hash": "0f988409fd196705c15fbdf8a1f06ba3c5c57a4c7eb7b063b7d41b20244fdc46",
+     "size": 3983571640
+    },
+    "model-00033-of-00033.safetensors": {
+     "lfs_sha256": "f0a4425c3f49eeae2ef8c75f4f9b9be314281f179d9f09af378951cb9c7f8089",
+     "xet_hash": "13c1388c209afdedb4749e3aa9f0a63427a8106b90933705284ef45c4442f3d6",
+     "size": 1775812056
+    },
+    "model.safetensors.index.json": {
+     "lfs_sha256": null,
+     "xet_hash": null,
+     "size": 150088
+    }
+   }
+  }
+ },
+ "local_stock_verification": {
+  "local_path": "/data/qwen4-reference/stock (read-only)",
+  "safetensors_sha256_match": {
+   "model-00001-of-00033.safetensors": true,
+   "model-00002-of-00033.safetensors": true,
+   "model-00003-of-00033.safetensors": true,
+   "model-00004-of-00033.safetensors": true,
+   "model-00005-of-00033.safetensors": true,
+   "model-00006-of-00033.safetensors": true,
+   "model-00007-of-00033.safetensors": true,
+   "model-00008-of-00033.safetensors": true,
+   "model-00009-of-00033.safetensors": true,
+   "model-00010-of-00033.safetensors": true,
+   "model-00011-of-00033.safetensors": true,
+   "model-00012-of-00033.safetensors": true,
+   "model-00013-of-00033.safetensors": true,
+   "model-00014-of-00033.safetensors": true,
+   "model-00015-of-00033.safetensors": true,
+   "model-00016-of-00033.safetensors": true,
+   "model-00017-of-00033.safetensors": true,
+   "model-00018-of-00033.safetensors": true,
+   "model-00019-of-00033.safetensors": true,
+   "model-00020-of-00033.safetensors": true,
+   "model-00021-of-00033.safetensors": true,
+   "model-00022-of-00033.safetensors": true,
+   "model-00023-of-00033.safetensors": true,
+   "model-00024-of-00033.safetensors": true,
+   "model-00025-of-00033.safetensors": true,
+   "model-00026-of-00033.safetensors": true,
+   "model-00027-of-00033.safetensors": true,
+   "model-00028-of-00033.safetensors": true,
+   "model-00029-of-00033.safetensors": true,
+   "model-00030-of-00033.safetensors": true,
+   "model-00031-of-00033.safetensors": true,
+   "model-00032-of-00033.safetensors": true,
+   "model-00033-of-00033.safetensors": true
+  },
+  "all_33_shards_match_pinned_lfs_sha256": true,
+  "non_lfs_files_git_blob_match": {
+   ".gitattributes": true,
+   "LICENSE": true,
+   "README-tokenizer.md": true,
+   "README.md": true,
+   "config.json": true,
+   "configuration.json": true,
+   "encoding_qwen4.py": true,
+   "generation_config.json": true,
+   "model.safetensors.index.json": true,
+   "preprocessor_config.json": true,
+   "processing_qwen4.py": true,
+   "processor_config.json": true,
+   "qwen4_detector.py": true,
+   "tokenization_qwen4.py": true,
+   "tokenizer-compat/chat_template.jinja": true,
+   "tokenizer-compat/merges.txt": true,
+   "tokenizer-compat/tokenizer_config.json": true,
+   "tokenizer-compat/vocab.json": true,
+   "tokenizer_config.json": true,
+   "video_preprocessor_config.json": true
+  },
+  "index_sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+  "local_sha256": {
+   "model-00001-of-00033.safetensors": "8c92922add67a7155277f19a690a2c55714d8076cacfee9d773be4a81c1d8980",
+   "model-00002-of-00033.safetensors": "d2a8ff40a2b7c3b35748dea244a2ccd6e39a8cb7a9fffa27d5bf7e1afd40fefb",
+   "model-00003-of-00033.safetensors": "cfd22a6460b68b546f030d45ec2b3aadb8533ec7bf892ec7465f5fb17eaebe71",
+   "model-00004-of-00033.safetensors": "04315039a4bf4e8db8015ea58252997982064e70ff1c05de0f8b012d99e3b1be",
+   "model-00005-of-00033.safetensors": "41d12065433d708ff932f6afab0023fdf7a11cb739ed48cafd683614f583a044",
+   "model-00006-of-00033.safetensors": "d1ed925b6c04a25805199b398ddc6b36c13a65fe533a1d5760b98c3e6918fdce",
+   "model-00007-of-00033.safetensors": "0bd48269eebf069e28e7ae44f1b63313e10a69c2bcfa1319d2240d3a2d892751",
+   "model-00008-of-00033.safetensors": "c1db7c60efe11de5d13915f2fb76cbaff5377fc10ec1888aaf800c36cb893779",
+   "model-00009-of-00033.safetensors": "e46d2f21ee3bacce976e531a09bc08b37609e9ed4c4929cf9b973592b9efe640",
+   "model-00010-of-00033.safetensors": "5351b09ce9de1f430a3c50b90a1b6b6c17eef3b3299d8468ffc378b0908a5017",
+   "model-00011-of-00033.safetensors": "fffcdb3f48d07ba205a2c268e33de09fdbe8e6f84134a84f61c2f24bba984e81",
+   "model-00012-of-00033.safetensors": "40d540e2978e05d088f83514012da5d0af293fc93bfb6805922915eddc41bbfd",
+   "model-00013-of-00033.safetensors": "9f0e53b093e383e5094d78776288912ddd6f22cb455ae11911167e207d6f6561",
+   "model-00014-of-00033.safetensors": "b90ae5dfa42b65d406537bf7325bf66e2458e535271c8988b259ee7705d56cb0",
+   "model-00015-of-00033.safetensors": "c7981bd332476b6f129b9b06a082b5200792eaa23c78a8f66c45c78b601c93e0",
+   "model-00016-of-00033.safetensors": "d16bc0f0645b20b3e69b62c9b0ad70464cf4507158da52af3d4a41dbcea16eb6",
+   "model-00017-of-00033.safetensors": "29ff0d4b9865f8f3eb8f9b880838d694784f2d30e073ce9778db59d221be74bb",
+   "model-00018-of-00033.safetensors": "a09b09057cdb1621da2715158b94b9f90ba69aec5ca7e2e854fdd0ef7e3bab2a",
+   "model-00019-of-00033.safetensors": "3aef173e0c7d7d9d57cad34ca7fd8ddf25cd388d954b66584351a1cbe1477ee8",
+   "model-00020-of-00033.safetensors": "5fe2bf09c2b79565ba1e7ca0b9073696b2c7f640c4fbae14ea764b7e1cfaee29",
+   "model-00021-of-00033.safetensors": "3ce355340220964cec43e80402abdead97509ced363795275813aa17111f0607",
+   "model-00022-of-00033.safetensors": "f3c4b078e4cbe7922797294fbabe4a2c9d53c86dce2f1248a7efbbe6e1120e84",
+   "model-00023-of-00033.safetensors": "87a0ffac7540780cd412f98ffffd4036b1f944699bd59c8fea445e3f24eac4a4",
+   "model-00024-of-00033.safetensors": "47f2123ba0debbacf836e9eba9c14b41455f1ffb9a290e55938900f8436a4285",
+   "model-00025-of-00033.safetensors": "6431fbd1cc52602fb46e742c2a216522212ed3ba4cebc157a107b0251bcb86be",
+   "model-00026-of-00033.safetensors": "8c23f517390f25e7c0055f106d3e62617f36a8e8155c4b11564d1ff1713baba8",
+   "model-00027-of-00033.safetensors": "eaa49b3fea36f5f95493041e681e93bb87b593a5e96d64a852cc7200bb0c2f3a",
+   "model-00028-of-00033.safetensors": "bc0b4441e9367b0bac72c40d5dc34ae289237c9bb9890f1c7d5e74f87f655990",
+   "model-00029-of-00033.safetensors": "52b574aedde474bc0628d10f5ba200cc7940ae6827ca9925ec438ef0fc058e4c",
+   "model-00030-of-00033.safetensors": "e740b7b0c20952d7b1469da82fe041473f8e5527b93f71781b4c894050ffc865",
+   "model-00031-of-00033.safetensors": "666d902ca53b8fe0be9053cb79a30337ded64a500432c16094e75c77c9e0f0b3",
+   "model-00032-of-00033.safetensors": "38bdaf8a27f15e6d82ae29932db913535edf8cff958e08f18d55a12726930a24",
+   "model-00033-of-00033.safetensors": "2d1211f241b8887c6b9cd19a67b52e0ddb8d5d23dc33d9fbb9e6dd9e09c1de6e"
+  }
+ },
+ "xet_reconstruction_plans": {
+  "note": "terms cached in external/xet/ (presigned fetch URLs dropped); see xet_identity.py",
+  "plans": {
+   "swift:model-00011-of-00033.safetensors": {
+    "n_terms": 41,
+    "n_xorbs": 40,
+    "bytes": 2560058664
+   },
+   "swift:model-00011-weights.safetensors": {
+    "n_terms": 21,
+    "n_xorbs": 20,
+    "bytes": 1097804424
+   },
+   "swift:model-00012-of-00033.safetensors": {
+    "n_terms": 59,
+    "n_xorbs": 59,
+    "bytes": 3758097056
+   },
+   "swift:model-00013-of-00033.safetensors": {
+    "n_terms": 77,
+    "n_xorbs": 52,
+    "bytes": 3221226016
+   },
+   "swift:model-00014-of-00033.safetensors": {
+    "n_terms": 53,
+    "n_xorbs": 53,
+    "bytes": 3221226016
+   },
+   "swift:model-00015-of-00033.safetensors": {
+    "n_terms": 54,
+    "n_xorbs": 53,
+    "bytes": 3221226016
+   },
+   "swift:model-00016-of-00033.safetensors": {
+    "n_terms": 447,
+    "n_xorbs": 62,
+    "bytes": 3221226016
+   },
+   "swift:model-00017-of-00033.safetensors": {
+    "n_terms": 63,
+    "n_xorbs": 53,
+    "bytes": 3221291688
+   },
+   "swift:model-00018-of-00033.safetensors": {
+    "n_terms": 109,
+    "n_xorbs": 55,
+    "bytes": 3221226016
+   },
+   "swift:model-00019-of-00033.safetensors": {
+    "n_terms": 52,
+    "n_xorbs": 51,
+    "bytes": 3238003368
+   },
+   "swift:model-00020-of-00033.safetensors": {
+    "n_terms": 55,
+    "n_xorbs": 52,
+    "bytes": 3223389000
+   },
+   "swift:model-00021-of-00033.safetensors": {
+    "n_terms": 53,
+    "n_xorbs": 51,
+    "bytes": 3225420480
+   },
+   "swift:model-00022-of-00033.safetensors": {
+    "n_terms": 53,
+    "n_xorbs": 53,
+    "bytes": 3221226016
+   },
+   "swift:model-00023-of-00033.safetensors": {
+    "n_terms": 56,
+    "n_xorbs": 54,
+    "bytes": 3221242544
+   },
+   "swift:model-00024-of-00033.safetensors": {
+    "n_terms": 52,
+    "n_xorbs": 52,
+    "bytes": 3221226016
+   },
+   "swift:model-00025-of-00033.safetensors": {
+    "n_terms": 1580,
+    "n_xorbs": 62,
+    "bytes": 3222274720
+   },
+   "swift:model-00026-of-00033.safetensors": {
+    "n_terms": 1015,
+    "n_xorbs": 56,
+    "bytes": 3221226016
+   },
+   "swift:model-00027-of-00033.safetensors": {
+    "n_terms": 405,
+    "n_xorbs": 57,
+    "bytes": 3292529624
+   },
+   "swift:model-00028-of-00033.safetensors": {
+    "n_terms": 810,
+    "n_xorbs": 56,
+    "bytes": 3223323312
+   },
+   "swift:model-00029-of-00033.safetensors": {
+    "n_terms": 465,
+    "n_xorbs": 54,
+    "bytes": 3221291704
+   },
+   "swift:model-00030-of-00033.safetensors": {
+    "n_terms": 370,
+    "n_xorbs": 52,
+    "bytes": 3221242544
+   },
+   "swift:model-00031-of-00033.safetensors": {
+    "n_terms": 161,
+    "n_xorbs": 79,
+    "bytes": 3990681312
+   },
+   "swift:model-00032-of-00033.safetensors": {
+    "n_terms": 1692,
+    "n_xorbs": 157,
+    "bytes": 3983571640
+   },
+   "swift:model-00033-of-00033.safetensors": {
+    "n_terms": 446,
+    "n_xorbs": 81,
+    "bytes": 1775812056
+   },
+   "tc:model-00019-of-00033.safetensors": {
+    "n_terms": 330,
+    "n_xorbs": 111,
+    "bytes": 3238003400
+   },
+   "tc:model-00020-of-00033.safetensors": {
+    "n_terms": 330,
+    "n_xorbs": 113,
+    "bytes": 3223389032
+   },
+   "tc:model-00027-of-00033.safetensors": {
+    "n_terms": 63,
+    "n_xorbs": 52,
+    "bytes": 3292529656
+   },
+   "tc:model-00028-of-00033.safetensors": {
+    "n_terms": 53,
+    "n_xorbs": 51,
+    "bytes": 3223323344
+   },
+   "tc:model-00031-of-00033.safetensors": {
+    "n_terms": 238,
+    "n_xorbs": 91,
+    "bytes": 3990681344
+   },
+   "tc:model-00032-of-00033.safetensors": {
+    "n_terms": 534,
+    "n_xorbs": 94,
+    "bytes": 3983571640
+   },
+   "tc:model-00033-of-00033.safetensors": {
+    "n_terms": 454,
+    "n_xorbs": 54,
+    "bytes": 1775812056
+   },
+   "stock:model-00011-of-00033.safetensors": {
+    "n_terms": 57,
+    "n_xorbs": 56,
+    "bytes": 3657863056
+   },
+   "stock:model-00012-of-00033.safetensors": {
+    "n_terms": 57,
+    "n_xorbs": 57,
+    "bytes": 3758097088
+   },
+   "stock:model-00013-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00014-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00015-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00016-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00017-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221291720
+   },
+   "stock:model-00018-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00019-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3238003400
+   },
+   "stock:model-00020-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3223389032
+   },
+   "stock:model-00021-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3225420512
+   },
+   "stock:model-00022-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00023-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221242576
+   },
+   "stock:model-00024-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00025-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3222274752
+   },
+   "stock:model-00026-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221226048
+   },
+   "stock:model-00027-of-00033.safetensors": {
+    "n_terms": 50,
+    "n_xorbs": 50,
+    "bytes": 3292529656
+   },
+   "stock:model-00028-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3223323344
+   },
+   "stock:model-00029-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221291736
+   },
+   "stock:model-00030-of-00033.safetensors": {
+    "n_terms": 49,
+    "n_xorbs": 49,
+    "bytes": 3221242576
+   },
+   "stock:model-00031-of-00033.safetensors": {
+    "n_terms": 64,
+    "n_xorbs": 62,
+    "bytes": 3990681344
+   },
+   "stock:model-00032-of-00033.safetensors": {
+    "n_terms": 64,
+    "n_xorbs": 62,
+    "bytes": 3983571640
+   },
+   "stock:model-00033-of-00033.safetensors": {
+    "n_terms": 28,
+    "n_xorbs": 28,
+    "bytes": 1775812056
+   },
+   "tc(identical-control):model-00012-of-00033.safetensors": {
+    "n_terms": 828,
+    "n_xorbs": 88
+   },
+   "tc(identical-control):model-00001-of-00033.safetensors": {
+    "n_terms": 58,
+    "n_xorbs": 58
+   }
+  }
+ },
+ "gguf_exports_not_used": {
+  "swift_gsq_gguf": {
+   "repo": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "pinned_revision": "e7d39139c8de44ba535ae9b10c56bfa34870f160",
+   "files": [
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ2_S-00001-of-00002.gguf",
+     "size": 13386391776,
+     "lfs_sha256": "ede972df797c4b04be5bda5da2061659e2cd2254f02fdad20a13bde3e605c351"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ2_S-00002-of-00002.gguf",
+     "size": 40960917696,
+     "lfs_sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_S-00001-of-00002.gguf",
+     "size": 16613949664,
+     "lfs_sha256": "b1e11fac9c155611f1815ef5e7c1e5fc375a7864184326e544e711fa6b310de3"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_S-00002-of-00002.gguf",
+     "size": 40960917696,
+     "lfs_sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+     "size": 15537914080,
+     "lfs_sha256": "f16bc2bd2fec98d1b9157920e7d02cd7aa7aa5f6d7fa950d97e5a02ca3ec1a8c"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+     "size": 40960917696,
+     "lfs_sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf",
+     "size": 14462927072,
+     "lfs_sha256": "37cf8b02c016857770d81d35972101ca27f08c6a6652ff1df576fdd6610c6ea4"
+    },
+    {
+     "path": "Swift-Qwen4-35B-A3B-GSQ-RCO-Q2_K_XL-00002-of-00002.gguf",
+     "size": 40960917696,
+     "lfs_sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+    },
+    {
+     "path": "mmproj-Qwen4-35B-A3B-BF16.gguf",
+     "size": 902822048,
+     "lfs_sha256": "93d26db1c905ea7fe0635cd85ff7622c477b94dc5d6fbe3f9926a14ad123d69a"
+    }
+   ],
+   "role": "publisher GGUF conversion; excluded from the BF16 learned-release comparison (\u00a74)"
+  }
+ },
+ "kimi_manifest_comparison": {
+  "temperance_commit": "0210f4e21c3e2ebe87095997a74a08d8b8c5a5a7",
+  "schema": {
+   "tensors": {
+    "kimi": 1466,
+    "measured": {
+     "stock": 1466,
+     "swift": 1466,
+     "tc": 1466
+    },
+    "match": true
+   },
+   "bf16": {
+    "kimi": 1463,
+    "measured": {
+     "stock": 1463,
+     "swift": 1463,
+     "tc": 1463
+    },
+    "match": true
+   },
+   "i64": {
+    "kimi": 3,
+    "measured": {
+     "stock": 3,
+     "swift": 3,
+     "tc": 3
+    },
+    "match": true
+   },
+   "bf16_elements": {
+    "kimi": 56823261808,
+    "measured": {
+     "stock": 56823261808,
+     "swift": 56823261808,
+     "tc": 56823261808
+    },
+    "match": true
+   },
+   "i64_elements": {
+    "kimi": 35,
+    "measured": {
+     "stock": 35,
+     "swift": 35,
+     "tc": 35
+    },
+    "match": true
+   },
+   "bytes": {
+    "kimi": 113646523896,
+    "measured": {
+     "stock": 113646523896,
+     "swift": 113646523896,
+     "tc": 113646523896
+    },
+    "match": true
+   }
+  },
+  "whole_shard_identity": {
+   "Qwen4 c93e56b8 to ThinkingCap 9273e6f8": {
+    "kimi_identical": 26,
+    "kimi_differing": [
+     19,
+     20,
+     27,
+     28,
+     31,
+     32,
+     33
+    ]
+   },
+   "Qwen4 c93e56b8 to Swift b4be5d49": {
+    "kimi_identical": 10,
+    "kimi_differing": null
+   },
+   "ThinkingCap 9273e6f8 to Swift b4be5d49": {
+    "kimi_identical": 10,
+    "kimi_differing": null
+   },
+   "Qwen3.8 37561816 to ThinkingCap 7891e03d": {
+    "kimi_identical": 2,
+    "kimi_differing": null
+   }
+  },
+  "measured_identical_weight_files": {
+   "swift": [
+    "model-00001-of-00033.safetensors",
+    "model-00002-of-00033.safetensors",
+    "model-00003-of-00033.safetensors",
+    "model-00004-of-00033.safetensors",
+    "model-00005-of-00033.safetensors",
+    "model-00006-of-00033.safetensors",
+    "model-00007-of-00033.safetensors",
+    "model-00008-of-00033.safetensors",
+    "model-00009-of-00033.safetensors",
+    "model-00010-of-00033.safetensors"
+   ],
+   "tc": [
+    "model-00001-of-00033.safetensors",
+    "model-00002-of-00033.safetensors",
+    "model-00003-of-00033.safetensors",
+    "model-00004-of-00033.safetensors",
+    "model-00005-of-00033.safetensors",
+    "model-00006-of-00033.safetensors",
+    "model-00007-of-00033.safetensors",
+    "model-00008-of-00033.safetensors",
+    "model-00009-of-00033.safetensors",
+    "model-00010-of-00033.safetensors",
+    "model-00011-of-00033.safetensors",
+    "model-00012-of-00033.safetensors",
+    "model-00013-of-00033.safetensors",
+    "model-00014-of-00033.safetensors",
+    "model-00015-of-00033.safetensors",
+    "model-00016-of-00033.safetensors",
+    "model-00017-of-00033.safetensors",
+    "model-00018-of-00033.safetensors",
+    "model-00021-of-00033.safetensors",
+    "model-00022-of-00033.safetensors",
+    "model-00023-of-00033.safetensors",
+    "model-00024-of-00033.safetensors",
+    "model-00025-of-00033.safetensors",
+    "model-00026-of-00033.safetensors",
+    "model-00029-of-00033.safetensors",
+    "model-00030-of-00033.safetensors"
+   ]
+  },
+  "support_files": {
+   "config.json": {
+    "kimi": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+    "measured": {
+     "stock": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+     "swift": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+     "tc": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
+    },
+    "match": true
+   },
+   "generation_config.json": {
+    "kimi": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+    "measured": {
+     "stock": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+     "swift": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+     "tc": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc"
+    },
+    "match": true
+   },
+   "tokenizer_config.json": {
+    "kimi": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+    "measured": {
+     "stock": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+     "swift": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+     "tc": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15"
+    },
+    "match": true
+   },
+   "tokenizer-compat/chat_template.jinja": {
+    "kimi": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+    "measured": {
+     "stock": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+     "swift": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+     "tc": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0"
+    },
+    "match": true
+   }
+  },
+  "revisions": {
+   "Qwen/Qwen4-35B-A3B": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+   "bottlecapai/ThinkingCap-Qwen4-35B-A3B": "9273e6f8463052c255d8af74e48e11306859032c",
+   "ukisai/Swift-Qwen4-35B-A3B": "b4be5d497ee6c2ac6312aa32f88fdfead364422e",
+   "Swift Qwen4 first BF16 publication": "883127eb3383e2c5f9d08e11709f26e09218d7ee",
+   "Swift Qwen4 updated BF16 with MTP + vision": "633b5c20c0cbbb5d61283efbd0e3076c8a9e4855",
+   "bottlecapai/ThinkingCap-Qwen4-35B-A3B-FP8": "22e35387e994a0d2d693ce3535f482184dc7b92e",
+   "bottlecapai/ThinkingCap-Qwen4-35B-A3B-NVFP4": "2f45185aa853fa23f0628877ba5cbd78fd4a889c",
+   "bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF": "1bb8fafba00efaa3f359f4737611066bde334f61",
+   "ukisai/Swift-Qwen4-35B-A3B-GGUF": "660ec6cb76afef682697c24d03c331ee2d9c0d05",
+   "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF": "e7d39139c8de44ba535ae9b10c56bfa34870f160"
+  }
+ },
+ "metadata_bytes_fetched": 81808373
+}

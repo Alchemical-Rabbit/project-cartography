@@ -1,0 +1,78 @@
+{
+ "schema": "mri.posttraining_anatomy/1",
+ "section": "unresolved",
+ "atlas_class": "proposed_experiment",
+ "evidence_class": "proposed_experiment",
+ "evidence_status": "unavailable",
+ "sources": [
+  {
+   "path": "posttraining_anatomy/results/scope_summary.json",
+   "sha256": "30ebd0e80164ab32213e6c81f975f36a5af5ea7ecdf2b805210567d97a3d1582"
+  }
+ ],
+ "caveats": [
+  "Released-checkpoint deltas relative to the pinned stock reference (Qwen/Qwen4-35B-A3B @ c93e56b8); not complete optimisation updates.",
+  "Static parameter identity and geometry only: no subject-model inference was run; no behavioural, semantic or causal claim is made or implied.",
+  "Publisher training descriptions are treated as claims [A], never as evidence."
+ ],
+ "data": {
+  "items": [
+   {
+    "subject": "swift",
+    "question": "routed-expert parameters outside Xet-proven and inspected bytes",
+    "unknown_bytes_by_component": {
+     "engram_table": 2407003381,
+     "moe_routed": 14083880709,
+     "mtp:moe_routed": 1506803712,
+     "vision": 687398947
+    },
+    "decoder_expert_units": {
+     "units": 30720,
+     "units_with_any_evidence": 30720,
+     "units_fully_known": 23424,
+     "units_differing": 0,
+     "inspected_or_proven_fraction_of_bytes": 0.7813893951941282,
+     "bound95_fraction_units_with_dense_change_if_none_detected": 9.75125719531178e-05
+    },
+    "requirement_to_close": "full ranged read of the listed unknown bytes (or publisher-side chunk hashes)"
+   },
+   {
+    "subject": "tc",
+    "question": "routed-expert parameters outside Xet-proven and inspected bytes",
+    "unknown_bytes_by_component": {
+     "moe_routed": 4229639681,
+     "vision": 524818627
+    },
+    "decoder_expert_units": {
+     "units": 30720,
+     "units_with_any_evidence": 30720,
+     "units_fully_known": 28356,
+     "units_differing": 0,
+     "inspected_or_proven_fraction_of_bytes": 0.9343473334331065,
+     "bound95_fraction_units_with_dense_change_if_none_detected": 9.75125719531178e-05
+    },
+    "requirement_to_close": "full ranged read of the listed unknown bytes (or publisher-side chunk hashes)"
+   },
+   {
+    "question": "dynamic expert recruitment / routing under modified QSA/GDN inputs",
+    "status": "not measurable statically; requires native inference (not authorised here)"
+   },
+   {
+    "question": "Engram contextual gating and utilisation",
+    "status": "static parameters only; utilisation requires native inference"
+   },
+   {
+    "question": "training snapshot, optimiser, data and recipe of either derivative",
+    "status": "[U] undisclosed; released deltas only"
+   },
+   {
+    "question": "whether Swift's advertised routed-MoE optimisation existed before export",
+    "status": "[U] cannot be decided from released weights"
+   },
+   {
+    "question": "vision tower parameters beyond Xet-proven bytes and pilot blocks",
+    "status": "sampled_identical only (administrative)"
+   }
+  ]
+ }
+}

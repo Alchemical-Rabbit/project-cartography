@@ -1,0 +1,91 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/stage_z_summary.py",
+  "script_sha256": "36e4a848e0e6cfb1ba6779f23a661ca81f0a03d923da5017021a123b6acdfa8e",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T17:08:20+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 1.49,
+   "cpu_user_seconds": 2.0,
+   "cpu_system_seconds": 0.5,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.424,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": "a47e89ea6191fbf47c6e9e1b788f9630eb80d52f9ecfe28eb61ea0a7b43766a3",
+  "protocol_frozen_prefix_ok": true,
+  "remote_payload_bytes_to_date": 12616512673
+ },
+ "items": [
+  {
+   "subject": "swift",
+   "question": "routed-expert parameters outside Xet-proven and inspected bytes",
+   "unknown_bytes_by_component": {
+    "engram_table": 2407003381,
+    "moe_routed": 14083880709,
+    "mtp:moe_routed": 1506803712,
+    "vision": 687398947
+   },
+   "decoder_expert_units": {
+    "units": 30720,
+    "units_with_any_evidence": 30720,
+    "units_fully_known": 23424,
+    "units_differing": 0,
+    "inspected_or_proven_fraction_of_bytes": 0.7813893951941282,
+    "bound95_fraction_units_with_dense_change_if_none_detected": 9.75125719531178e-05
+   },
+   "requirement_to_close": "full ranged read of the listed unknown bytes (or publisher-side chunk hashes)"
+  },
+  {
+   "subject": "tc",
+   "question": "routed-expert parameters outside Xet-proven and inspected bytes",
+   "unknown_bytes_by_component": {
+    "moe_routed": 4229639681,
+    "vision": 524818627
+   },
+   "decoder_expert_units": {
+    "units": 30720,
+    "units_with_any_evidence": 30720,
+    "units_fully_known": 28356,
+    "units_differing": 0,
+    "inspected_or_proven_fraction_of_bytes": 0.9343473334331065,
+    "bound95_fraction_units_with_dense_change_if_none_detected": 9.75125719531178e-05
+   },
+   "requirement_to_close": "full ranged read of the listed unknown bytes (or publisher-side chunk hashes)"
+  },
+  {
+   "question": "dynamic expert recruitment / routing under modified QSA/GDN inputs",
+   "status": "not measurable statically; requires native inference (not authorised here)"
+  },
+  {
+   "question": "Engram contextual gating and utilisation",
+   "status": "static parameters only; utilisation requires native inference"
+  },
+  {
+   "question": "training snapshot, optimiser, data and recipe of either derivative",
+   "status": "[U] undisclosed; released deltas only"
+  },
+  {
+   "question": "whether Swift's advertised routed-MoE optimisation existed before export",
+   "status": "[U] cannot be decided from released weights"
+  },
+  {
+   "question": "vision tower parameters beyond Xet-proven bytes and pilot blocks",
+   "status": "sampled_identical only (administrative)"
+  }
+ ]
+}

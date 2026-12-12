@@ -1,0 +1,5 @@
+swift B no_detectable_change 113s
+tc B no_detectable_change 218s
+wrote posttraining_anatomy/results/gdn_temporal.json  {'wall_seconds': 218.5, 'cpu_user_seconds': 226.5, 'cpu_system_seconds': 1.2, 'cpu_children_user_seconds': 0.8, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.296, 'threads': 16}
+wrote posttraining_anatomy/results/gdn_temporal_heads.json  {'wall_seconds': 218.75, 'cpu_user_seconds': 226.7, 'cpu_system_seconds': 1.3, 'cpu_children_user_seconds': 0.8, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.296, 'threads': 16}
+wrote posttraining_anatomy/results/timescale_dependence.json  {'wall_seconds': 219.46, 'cpu_user_seconds': 227.3, 'cpu_system_seconds': 1.4, 'cpu_children_user_seconds': 0.8, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.296, 'threads': 16}

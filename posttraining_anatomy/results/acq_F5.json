@@ -1,0 +1,55 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/acquire.py",
+  "script_sha256": "a99039a5a464beb9a7c550559909abb9e62fe0191f9e23e6b598fa375bc72ffb",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T15:43:53+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 12.16,
+   "cpu_user_seconds": 9.3,
+   "cpu_system_seconds": 2.6,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 1.343,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+  "protocol_frozen_prefix_ok": true,
+  "remote_payload_bytes_to_date": 8883367788
+ },
+ "order": [
+  [
+   "tc",
+   "mtp.layers.0.mlp.experts.down_proj"
+  ],
+  [
+   "tc",
+   "mtp.layers.0.mlp.experts.gate_up_proj"
+  ]
+ ],
+ "done": [
+  [
+   "tc",
+   "mtp.layers.0.mlp.experts.down_proj"
+  ],
+  [
+   "tc",
+   "mtp.layers.0.mlp.experts.gate_up_proj"
+  ]
+ ],
+ "skipped_outstanding": [],
+ "outstanding_bytes": 0
+}

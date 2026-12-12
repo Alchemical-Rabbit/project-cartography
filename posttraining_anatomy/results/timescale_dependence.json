@@ -1,0 +1,162 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/stage_g_temporal.py",
+  "script_sha256": "46dc08f26c979ecaaf99e12dc8baab4706938b2f519e8ec78500937f90d16e59",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T16:56:41+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 219.46,
+   "cpu_user_seconds": 227.3,
+   "cpu_system_seconds": 1.4,
+   "cpu_children_user_seconds": 0.8,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 1.296,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": "a47e89ea6191fbf47c6e9e1b788f9630eb80d52f9ecfe28eb61ea0a7b43766a3",
+  "protocol_frozen_prefix_ok": true,
+  "remote_payload_bytes_to_date": 12616512673
+ },
+ "tests": {
+  "swift": {
+   "T1_rel_v_displacement": {
+    "mean_within_layer_spearman": 0.31614125122189646,
+    "ci95_layer_bootstrap": [
+     0.2482404692082111,
+     0.3855596285434995
+    ],
+    "p_two_sided_within_layer_permutation": 0.0001999600079984003,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": 0.36296490002126747,
+    "unresidualised_mean_within_layer_spearman": 0.07726050830889539,
+    "p_holm_10": 0.001999600079984003
+   },
+   "T2_rel_z_displacement": {
+    "mean_within_layer_spearman": 0.29979227761485827,
+    "ci95_layer_bootstrap": [
+     0.20896658113391983,
+     0.3838388929618769
+    ],
+    "p_two_sided_within_layer_permutation": 0.0001999600079984003,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": 0.38260951653435993,
+    "unresidualised_mean_within_layer_spearman": 0.14883919843597263,
+    "p_holm_10": 0.001999600079984003
+   },
+   "T3_rel_out_displacement": {
+    "mean_within_layer_spearman": -0.022507331378299127,
+    "ci95_layer_bootstrap": [
+     -0.08523460410557185,
+     0.036968475073313745
+    ],
+    "p_two_sided_within_layer_permutation": 0.485502899420116,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": -0.08365422592980003,
+    "unresidualised_mean_within_layer_spearman": 0.02344819159335288,
+    "p_holm_10": 0.7610477904419116
+   },
+   "T4_delta_v_stable_rank": {
+    "mean_within_layer_spearman": -0.05081867057673509,
+    "ci95_layer_bootstrap": [
+     -0.09027889784946237,
+     -0.010703506842619812
+    ],
+    "p_two_sided_within_layer_permutation": 0.11897620475904819,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": -0.020337544867816266,
+    "unresidualised_mean_within_layer_spearman": null,
+    "p_holm_10": 0.566886622675465
+   },
+   "T5_delta_v_colcorr_top_share": {
+    "mean_within_layer_spearman": 0.02893450635386119,
+    "ci95_layer_bootstrap": [
+     -0.03928549608993157,
+     0.09454239980449643
+    ],
+    "p_two_sided_within_layer_permutation": 0.3805238952209558,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": -0.0532098663622672,
+    "unresidualised_mean_within_layer_spearman": null,
+    "p_holm_10": 0.7610477904419116
+   }
+  },
+  "tc": {
+   "T1_rel_v_displacement": {
+    "mean_within_layer_spearman": 0.2234970674486804,
+    "ci95_layer_bootstrap": [
+     0.11857068670576733,
+     0.32082478005865095
+    ],
+    "p_two_sided_within_layer_permutation": 0.0001999600079984003,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": 0.280539303556005,
+    "unresidualised_mean_within_layer_spearman": -0.027810361681329412,
+    "p_holm_10": 0.001999600079984003
+   },
+   "T2_rel_z_displacement": {
+    "mean_within_layer_spearman": 0.05988514173998043,
+    "ci95_layer_bootstrap": [
+     -0.03991355083088953,
+     0.1574337121212121
+    ],
+    "p_two_sided_within_layer_permutation": 0.0627874425114977,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": 0.004933072626183273,
+    "unresidualised_mean_within_layer_spearman": -0.013343108504398826,
+    "p_holm_10": 0.3767246550689862
+   },
+   "T3_rel_out_displacement": {
+    "mean_within_layer_spearman": 0.14084799608993157,
+    "ci95_layer_bootstrap": [
+     0.07466611681329424,
+     0.20884866813294223
+    ],
+    "p_two_sided_within_layer_permutation": 0.0001999600079984003,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": 0.1423414381138807,
+    "unresidualised_mean_within_layer_spearman": 0.07189638318670574,
+    "p_holm_10": 0.001999600079984003
+   },
+   "T4_delta_v_stable_rank": {
+    "mean_within_layer_spearman": 0.05252932551319647,
+    "ci95_layer_bootstrap": [
+     -0.0004542399804496574,
+     0.10408266129032255
+    ],
+    "p_two_sided_within_layer_permutation": 0.11337732453509299,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": 0.06905227453244155,
+    "unresidualised_mean_within_layer_spearman": null,
+    "p_holm_10": 0.566886622675465
+   },
+   "T5_delta_v_colcorr_top_share": {
+    "mean_within_layer_spearman": -0.05019550342130987,
+    "ci95_layer_bootstrap": [
+     -0.11346957478005866,
+     0.01942357038123163
+    ],
+    "p_two_sided_within_layer_permutation": 0.1245750849830034,
+    "n_perm": 5000,
+    "pairs_spearman_descriptive": -0.08220044357831413,
+    "unresidualised_mean_within_layer_spearman": null,
+    "p_holm_10": 0.566886622675465
+   }
+  }
+ },
+ "family_size": 10,
+ "controls": "within-layer statistics (depth); T1-T3 residualised within layer on log stock Frobenius norm (magnitude); rounding floors reported in delta atlas",
+ "note": "No semantic roles are assigned to short- or long-lived heads."
+}

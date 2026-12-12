@@ -1,0 +1,39 @@
+## protocol frozen 2026-12-12T15:23:20Z
+wrote posttraining_anatomy/results/acq_V_swift.json  {'wall_seconds': 3.34, 'cpu_user_seconds': 2.1, 'cpu_system_seconds': 0.2, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.268, 'threads': 16}
+swift V ok 48 2.8s
+wrote posttraining_anatomy/results/acq_V_tc.json  {'wall_seconds': 5.55, 'cpu_user_seconds': 2.6, 'cpu_system_seconds': 0.3, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.287, 'threads': 16}
+tc V ok 48 2.2s
+payload bytes to date 6291456 (0.006 GiB)
+wrote posttraining_anatomy/results/acq_P_swift.json  {'wall_seconds': 284.17, 'cpu_user_seconds': 274.3, 'cpu_system_seconds': 13.2, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.902, 'threads': 16}
+swift P 9649 blocks 0 differ 283.5s
+wrote posttraining_anatomy/results/acq_P_tc.json  {'wall_seconds': 518.58, 'cpu_user_seconds': 506.3, 'cpu_system_seconds': 22.3, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 2.801, 'threads': 16}
+tc P 4024 blocks 768 differ 234.3s
+payload bytes to date 62235508 (0.058 GiB)
+swift F1 130 tensors 170 pieces 17.2s payload GiB to date 2.441
+tc F1 130 tensors 170 pieces 18.0s payload GiB to date 4.824
+payload bytes to date 5179286388 (4.824 GiB)
+swift F2 178 tensors 178 pieces 10.2s payload GiB to date 4.833
+tc F2 175 tensors 175 pieces 10.5s payload GiB to date 4.841
+payload bytes to date 5198438379 (4.841 GiB)
+swift F3 604 tensors 606 pieces 43.8s payload GiB to date 5.913
+tc F3 505 tensors 511 pieces 34.7s payload GiB to date 6.671
+payload bytes to date 7162972524 (6.671 GiB)
+wrote posttraining_anatomy/results/acq_H.json  {'wall_seconds': 49.7, 'cpu_user_seconds': 49.2, 'cpu_system_seconds': 2.5, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.893, 'threads': 16}
+H 31 tensors 798 ranges 48.6s
+payload bytes to date 7272755052 (6.773 GiB)
+tc F5 1 tensors 32 pieces 4.2s payload GiB to date 7.273
+tc F5 1 tensors 64 pieces 7.4s payload GiB to date 8.273
+wrote posttraining_anatomy/results/acq_F5.json  {'wall_seconds': 12.68, 'cpu_user_seconds': 9.8, 'cpu_system_seconds': 2.7, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.343, 'threads': 16}
+payload bytes to date 8883367788 (8.273 GiB)
+swift F4 2 tensors 122 pieces 11.9s payload GiB to date 10.168
+tc F4 2 tensors 7 pieces 1.1s payload GiB to date 10.251
+payload bytes to date 11006947021 (10.251 GiB)
+swift F6 0 tensors 0 pieces 0.0s payload GiB to date 10.251
+tc F6 0 tensors 0 pieces 0.0s payload GiB to date 10.251
+payload bytes to date 11006947021 (10.251 GiB)
+wrote posttraining_anatomy/results/acq_F7.json  {'wall_seconds': 331.95, 'cpu_user_seconds': 54.9, 'cpu_system_seconds': 23.6, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.663, 'threads': 16}
+F7 23082 blocks 328.0s
+payload bytes to date 12616512673 (11.750 GiB)
+wrote posttraining_anatomy/results/acq_H.json  {'wall_seconds': 9.08, 'cpu_user_seconds': 5.6, 'cpu_system_seconds': 4.5, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 1.97, 'threads': 16}
+H 31 tensors 798 ranges 0.1s
+payload bytes to date 12616512673 (11.750 GiB)

@@ -1,0 +1,195 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/scripts/stage_z_summary.py",
+  "script_sha256": "36e4a848e0e6cfb1ba6779f23a661ca81f0a03d923da5017021a123b6acdfa8e",
+  "repos": {
+   "project-cartography": "6d63119708832c4520eaea7b7d9001f32d5c9b65",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T17:08:19+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 0.79,
+   "cpu_user_seconds": 1.4,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.225,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V (posttraining_anatomy)",
+  "protocol_sha256_at_run": "a47e89ea6191fbf47c6e9e1b788f9630eb80d52f9ecfe28eb61ea0a7b43766a3",
+  "protocol_frozen_prefix_ok": true,
+  "remote_payload_bytes_to_date": 12616512673
+ },
+ "per_script": {
+  "stage_a_registry.py": {
+   "runs": 2,
+   "wall_seconds": 208.13,
+   "cpu_seconds": 102.8,
+   "peak_rss_gib": 0.219,
+   "outputs": [
+    "ARTIFACT_REGISTRY.json",
+    "stage_a_xet_plans_summary.json"
+   ]
+  },
+  "identity_map.py": {
+   "runs": 2,
+   "wall_seconds": 1258.34,
+   "cpu_seconds": 9.0,
+   "peak_rss_gib": 0.235,
+   "outputs": [
+    "identity_map_swift.json",
+    "identity_map_tc.json"
+   ]
+  },
+  "stage_b_correspondence.py": {
+   "runs": 2,
+   "wall_seconds": 189.07999999999998,
+   "cpu_seconds": 1054.2,
+   "peak_rss_gib": 135.838,
+   "outputs": [
+    "stage_b_verification.json",
+    "TENSOR_CORRESPONDENCE.json"
+   ]
+  },
+  "acquisition_plan.py": {
+   "runs": 1,
+   "wall_seconds": 634.43,
+   "cpu_seconds": 2.6,
+   "peak_rss_gib": 0.262,
+   "outputs": [
+    "acquisition_plan.json"
+   ]
+  },
+  "acquire.py": {
+   "runs": 7,
+   "wall_seconds": 1165.3500000000001,
+   "cpu_seconds": 922.4,
+   "peak_rss_gib": 2.801,
+   "outputs": [
+    "acq_V_swift.json",
+    "acq_V_tc.json",
+    "acq_P_swift.json",
+    "acq_P_tc.json",
+    "acq_H.json",
+    "acq_F5.json",
+    "acq_F7.json"
+   ]
+  },
+  "stage_cd_scope.py": {
+   "runs": 1,
+   "wall_seconds": 44.05,
+   "cpu_seconds": 43.8,
+   "peak_rss_gib": 16.544,
+   "outputs": [
+    "scope_swift.json",
+    "scope_tc.json",
+    "scope_summary.json",
+    "scope_expert_units.json"
+   ]
+  },
+  "stage_e_anatomy.py": {
+   "runs": 1,
+   "wall_seconds": 1352.63,
+   "cpu_seconds": 17044.0,
+   "peak_rss_gib": 3.863,
+   "outputs": [
+    "delta_atlas_swift.json",
+    "delta_atlas_tc.json",
+    "gdn_head_deltas.json",
+    "concentration_atlas.json"
+   ]
+  },
+  "stage_lr_lowrank.py": {
+   "runs": 1,
+   "wall_seconds": 837.97,
+   "cpu_seconds": 12586.0,
+   "peak_rss_gib": 3.742,
+   "outputs": [
+    "lowrank.json"
+   ]
+  },
+  "stage_g_temporal.py": {
+   "runs": 1,
+   "wall_seconds": 219.46,
+   "cpu_seconds": 229.5,
+   "peak_rss_gib": 1.296,
+   "outputs": [
+    "gdn_temporal.json",
+    "gdn_temporal_heads.json",
+    "timescale_dependence.json"
+   ]
+  },
+  "stage_q_quant.py": {
+   "runs": 1,
+   "wall_seconds": 60.1,
+   "cpu_seconds": 256.2,
+   "peak_rss_gib": 3.107,
+   "outputs": [
+    "quant_controls.json"
+   ]
+  },
+  "stage_f_alignment.py": {
+   "runs": 1,
+   "wall_seconds": 1482.89,
+   "cpu_seconds": 9095.4,
+   "peak_rss_gib": 0.283,
+   "outputs": [
+    "alignment.json"
+   ]
+  }
+ },
+ "totals_last_runs": {
+  "wall_seconds_sum": 7452.43,
+  "cpu_seconds_sum": 41345.9,
+  "peak_rss_gib_max": 135.838
+ },
+ "remote_bytes": {
+  "payload_total": 12616512673,
+  "payload_budget": 12884901888,
+  "payload_fraction_of_budget": 0.9791702554405978,
+  "payload_by_phase": {
+   "V": 6291456,
+   "P": 55944052,
+   "F1": 5117050880,
+   "F2": 19151991,
+   "F3": 1964534145,
+   "H": 109782528,
+   "F5": 1610612736,
+   "F4": 2123579233,
+   "F7": 1609565652
+  },
+  "payload_by_repo_key": {
+   "swift": 6974070857,
+   "tc": 5532659288,
+   "stock_849378c8": 109782528
+  },
+  "metadata_and_headers": {
+   "meta": 72390884,
+   "header": 560344,
+   "xet_meta": 27324449
+  },
+  "ledger_rows": 45078,
+  "xet_reconstruction_queries_logged": 3691
+ },
+ "range_policy": "every payload response verified HTTP 206 with exact Content-Range before the body was read; no whole-shard transfer",
+ "cache_bytes": {
+  "external/bytes": 12689267293,
+  "external/xet": 5547381,
+  "external/cache": 3985488467,
+  "results": 39014663
+ },
+ "notes": [
+  "peak_rss counts file-backed mmap pages of the read-only local stock / GGUF (page cache), not anonymous allocations alone.",
+  "No GPU was used; no subject-model inference; no dense F32 copy of any subject model was created."
+ ]
+}
