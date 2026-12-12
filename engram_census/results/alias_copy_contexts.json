@@ -1,0 +1,1028 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/minimal_pairs.py",
+    "script_sha256": "0cfb5f19956fdf4c4424c56435bbfaf15ee091e407f95fb6e1705a1a3073783c",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:30:15.962386+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "distinct_pair_specific_trigram_contexts": 255,
+  "with_identifier": 244,
+  "n_renderings_histogram": {
+    "1": 13,
+    "3": 205,
+    "4": 37
+  },
+  "contexts_in_both_python_and_javascript": 0,
+  "cross_language_examples": [],
+  "top_recurring": [
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        ".copy",
+        "()",
+        "\u23ce"
+      ],
+      "contains_identifier": false,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 2496
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423shelf",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 244
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423shelf",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 244
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423shelf",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 244
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423batch",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 224
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423batch",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 224
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423crew",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 224
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423crew",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 224
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423batch",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 224
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423crew",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 224
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423group",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423group",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423deck",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423deck",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423lineup",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423lineup",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423group",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423deck",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423lineup",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 216
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423slots",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 212
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423slots",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 212
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423slots",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 212
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423stock",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 200
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423stock",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 200
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423stock",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 200
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423cart",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 192
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423cart",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 192
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423queue",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 192
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423queue",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 192
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423cart",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 192
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423queue",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 192
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423tray",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 180
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423tray",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 180
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423items",
+        ".copy"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 180
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423items",
+        ".copy",
+        "()"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 180
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423tray",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 180
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423items",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw",
+        "python|doctest|raw"
+      ],
+      "n_renderings": 4,
+      "occurrences": 180
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        ".slice",
+        "();",
+        "\u23ce"
+      ],
+      "contains_identifier": false,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 1872
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "();",
+        "\u23ce",
+        "let"
+      ],
+      "contains_identifier": false,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 576
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        ";",
+        "\u23ce",
+        "let"
+      ],
+      "contains_identifier": false,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 432
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423shelf",
+        ".slice"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 183
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423shelf",
+        ".slice",
+        "();"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 183
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423shelf",
+        ";"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 183
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423shelf",
+        ";",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 183
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "()",
+        "\u23ce",
+        "crew"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 177
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "()",
+        "\u23ce",
+        "deck"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 171
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "()",
+        "\u23ce",
+        "batch"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423batch",
+        ".slice"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423batch",
+        ".slice",
+        "();"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423crew",
+        ".slice"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423crew",
+        ".slice",
+        "();"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423batch",
+        ";"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423batch",
+        ";",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423crew",
+        ";"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "alias",
+      "context_pieces_oldest_first": [
+        "\u2423crew",
+        ";",
+        "\u23ce"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 168
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "()",
+        "\u23ce",
+        "group"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 165
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "()",
+        "\u23ce",
+        "line"
+      ],
+      "contains_identifier": false,
+      "renderings": [
+        "python|chat|chat_cue_historical",
+        "python|chat|chat_nothink",
+        "python|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 162
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423group",
+        ".slice"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 162
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423group",
+        ".slice",
+        "();"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 162
+    },
+    {
+      "binding_side": "copy",
+      "context_pieces_oldest_first": [
+        "\u2423=",
+        "\u2423deck",
+        ".slice"
+      ],
+      "contains_identifier": true,
+      "renderings": [
+        "javascript|chat|chat_cue_historical",
+        "javascript|chat|chat_nothink",
+        "javascript|comment|raw"
+      ],
+      "n_renderings": 3,
+      "occurrences": 162
+    }
+  ]
+}

@@ -4,6 +4,7 @@ This is a bounded, CPU-only architectural investigation of stock Qwen4-35B-A3B (
 
 - **Findings:** [REPORT.md](REPORT.md)
 - **Prioritized next experiments:** [HYPOTHESES.md](HYPOTHESES.md)
+- **Cartography II, the Engram address census** (distribution, redundancy, PLE25 coverage, retention simulation, LoGebo addendum): [engram_census/REPORT.md](engram_census/REPORT.md), handoff [engram_census/HANDOFF.md](engram_census/HANDOFF.md)
 - **Machine-readable inventory:** [`inventory/tensor_inventory.json`](inventory/tensor_inventory.json) (all 912 tensors: component, layer, Q4/BF16 type, shape, offset), [`inventory/components.json`](inventory/components.json) (present / loaded / executed, with source citations), [`inventory/gguf_metadata.json`](inventory/gguf_metadata.json), [`inventory/hf_checkpoint_summary.json`](inventory/hf_checkpoint_summary.json)
 
 ## Restrictions honoured

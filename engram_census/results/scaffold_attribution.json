@@ -1,0 +1,638 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/access_stats.py",
+    "script_sha256": "a888e5a2815f29622191877236bc9d445d15322f5d6a905453c862610a3e9ce6",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:21:44.931358+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "populations": {
+    "assays|raw": {
+      "population": "assays|raw",
+      "positions": 5644994,
+      "regions": {
+        "format_marker": {
+          "scaffold": true,
+          "token_share": 0.03955646365611726,
+          "lookup_share": 0.03955646365611726,
+          "distinct_rows": 3128,
+          "share_of_cross_origin_reuse_lookups": 0.040305512046828716,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9991843785826885
+        },
+        "header_comment": {
+          "scaffold": true,
+          "token_share": 0.005469624945571244,
+          "lookup_share": 0.005469624945571244,
+          "distinct_rows": 256,
+          "share_of_cross_origin_reuse_lookups": 0.005577748089211769,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "layout": {
+          "scaffold": true,
+          "token_share": 0.20331996809916894,
+          "lookup_share": 0.20331996809916894,
+          "distinct_rows": 25691,
+          "share_of_cross_origin_reuse_lookups": 0.2070468228995996,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9985899463293081
+        },
+        "program_statement": {
+          "scaffold": false,
+          "token_share": 0.7365184090541106,
+          "lookup_share": 0.7365184090541106,
+          "distinct_rows": 401476,
+          "share_of_cross_origin_reuse_lookups": 0.7354523746476437,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9791959300488113
+        },
+        "query_expression": {
+          "scaffold": false,
+          "token_share": 0.01140585800445492,
+          "lookup_share": 0.01140585800445492,
+          "distinct_rows": 88521,
+          "share_of_cross_origin_reuse_lookups": 0.009909914721139073,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.8520019880098157
+        },
+        "sequence_content": {
+          "scaffold": false,
+          "token_share": 0.0037296762405770495,
+          "lookup_share": 0.0037296762405770495,
+          "distinct_rows": 82816,
+          "share_of_cross_origin_reuse_lookups": 0.0017076275955771787,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.44897347297425666
+        }
+      },
+      "cross_origin_reused_rows": 198878,
+      "lookups_on_cross_origin_rows": 0.9806152694759286,
+      "scaffold_lookup_share": 0.24834605670085744,
+      "scaffold_share_of_cross_origin_reuse": 0.2529300830356401,
+      "distinct_rows_all": 560133,
+      "distinct_rows_scaffold_only": 28933,
+      "distinct_rows_content": 531200
+    },
+    "assays|chat_nothink": {
+      "population": "assays|chat_nothink",
+      "positions": 3990641,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.02512278102690771,
+          "lookup_share": 0.02512278102690771,
+          "distinct_rows": 184,
+          "share_of_cross_origin_reuse_lookups": 0.02554636160997678,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "system_message": {
+          "scaffold": true,
+          "token_share": 0.015460172939635513,
+          "lookup_share": 0.015460172939635513,
+          "distinct_rows": 128,
+          "share_of_cross_origin_reuse_lookups": 0.015720837913831866,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "empty_think": {
+          "scaffold": true,
+          "token_share": 0.0038650432349088782,
+          "lookup_share": 0.0038650432349088782,
+          "distinct_rows": 32,
+          "share_of_cross_origin_reuse_lookups": 0.0039302094784579664,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "instruction": {
+          "scaffold": true,
+          "token_share": 0.03812470227214124,
+          "lookup_share": 0.03812470227214124,
+          "distinct_rows": 672,
+          "share_of_cross_origin_reuse_lookups": 0.03876750067891285,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "code_fence": {
+          "scaffold": true,
+          "token_share": 0.005797564852363317,
+          "lookup_share": 0.005797564852363317,
+          "distinct_rows": 104,
+          "share_of_cross_origin_reuse_lookups": 0.005895314217686949,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "format_marker": {
+          "scaffold": true,
+          "token_share": 0.0006094259042594911,
+          "lookup_share": 0.0006094259042594911,
+          "distinct_rows": 32,
+          "share_of_cross_origin_reuse_lookups": 0.0006197010795908827,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "header_comment": {
+          "scaffold": true,
+          "token_share": 0.005158068590985759,
+          "lookup_share": 0.005158068590985759,
+          "distinct_rows": 176,
+          "share_of_cross_origin_reuse_lookups": 0.0052450357821952,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "layout": {
+          "scaffold": true,
+          "token_share": 0.1960061052848402,
+          "lookup_share": 0.1960061052848402,
+          "distinct_rows": 27963,
+          "share_of_cross_origin_reuse_lookups": 0.19896867037744115,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9982831856710006
+        },
+        "program_statement": {
+          "scaffold": false,
+          "token_share": 0.6976986905111234,
+          "lookup_share": 0.6976986905111234,
+          "distinct_rows": 389226,
+          "share_of_cross_origin_reuse_lookups": 0.6946045013307839,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9790578258535018
+        },
+        "query_expression": {
+          "scaffold": false,
+          "token_share": 0.012157445382834487,
+          "lookup_share": 0.012157445382834487,
+          "distinct_rows": 69001,
+          "share_of_cross_origin_reuse_lookups": 0.010701867531122494,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.865677044686289
+        }
+      },
+      "cross_origin_reused_rows": 175042,
+      "lookups_on_cross_origin_rows": 0.9834191424385206,
+      "scaffold_lookup_share": 0.2901438641060421,
+      "scaffold_share_of_cross_origin_reuse": 0.29469363113809366,
+      "distinct_rows_all": 459088,
+      "distinct_rows_scaffold_only": 29174,
+      "distinct_rows_content": 429914
+    },
+    "assays|chat_cue_historical": {
+      "population": "assays|chat_cue_historical",
+      "positions": 3921233,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.015733826579547812,
+          "lookup_share": 0.015733826579547812,
+          "distinct_rows": 128,
+          "share_of_cross_origin_reuse_lookups": 0.016003881646864688,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "empty_think": {
+          "scaffold": true,
+          "token_share": 0.005900184967330429,
+          "lookup_share": 0.005900184967330429,
+          "distinct_rows": 48,
+          "share_of_cross_origin_reuse_lookups": 0.0060014556175742575,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "answer_cue": {
+          "scaffold": true,
+          "token_share": 0.005900184967330429,
+          "lookup_share": 0.005900184967330429,
+          "distinct_rows": 48,
+          "share_of_cross_origin_reuse_lookups": 0.0060014556175742575,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "instruction": {
+          "scaffold": true,
+          "token_share": 0.03879953065783135,
+          "lookup_share": 0.03879953065783135,
+          "distinct_rows": 672,
+          "share_of_cross_origin_reuse_lookups": 0.03946548498309918,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "code_fence": {
+          "scaffold": true,
+          "token_share": 0.005900184967330429,
+          "lookup_share": 0.005900184967330429,
+          "distinct_rows": 104,
+          "share_of_cross_origin_reuse_lookups": 0.0060014556175742575,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "format_marker": {
+          "scaffold": true,
+          "token_share": 0.000620213080936532,
+          "lookup_share": 0.000620213080936532,
+          "distinct_rows": 32,
+          "share_of_cross_origin_reuse_lookups": 0.0006308584051668652,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "header_comment": {
+          "scaffold": true,
+          "token_share": 0.0052493692672687395,
+          "lookup_share": 0.0052493692672687395,
+          "distinct_rows": 176,
+          "share_of_cross_origin_reuse_lookups": 0.0053394693305735,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "layout": {
+          "scaffold": true,
+          "token_share": 0.19947552211256,
+          "lookup_share": 0.19947552211256,
+          "distinct_rows": 27963,
+          "share_of_cross_origin_reuse_lookups": 0.20255097531111507,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9982831856710006
+        },
+        "program_statement": {
+          "scaffold": false,
+          "token_share": 0.7100483444875629,
+          "lookup_share": 0.7100483444875629,
+          "distinct_rows": 389226,
+          "share_of_cross_origin_reuse_lookups": 0.7071104155902959,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9790578258535018
+        },
+        "query_expression": {
+          "scaffold": false,
+          "token_share": 0.01237263891230131,
+          "lookup_share": 0.01237263891230131,
+          "distinct_rows": 69001,
+          "share_of_cross_origin_reuse_lookups": 0.010894547880162064,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.865677044686289
+        }
+      },
+      "cross_origin_reused_rows": 174921,
+      "lookups_on_cross_origin_rows": 0.9831256520589314,
+      "scaffold_lookup_share": 0.27757901660013573,
+      "scaffold_share_of_cross_origin_reuse": 0.28199503652954205,
+      "distinct_rows_all": 458967,
+      "distinct_rows_scaffold_only": 29053,
+      "distinct_rows_content": 429914
+    },
+    "assays|all": {
+      "population": "assays|all",
+      "positions": 13556868,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.01194612206890264,
+          "lookup_share": 0.01194612206890264,
+          "distinct_rows": 192,
+          "share_of_cross_origin_reuse_lookups": 0.012162194605054716,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "system_message": {
+          "scaffold": true,
+          "token_share": 0.004550903645296244,
+          "lookup_share": 0.004550903645296244,
+          "distinct_rows": 128,
+          "share_of_cross_origin_reuse_lookups": 0.004633216992401797,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "empty_think": {
+          "scaffold": true,
+          "token_share": 0.0028443147783101526,
+          "lookup_share": 0.0028443147783101526,
+          "distinct_rows": 48,
+          "share_of_cross_origin_reuse_lookups": 0.002895760620251123,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "answer_cue": {
+          "scaffold": true,
+          "token_share": 0.0017065888669860914,
+          "lookup_share": 0.0017065888669860914,
+          "distinct_rows": 48,
+          "share_of_cross_origin_reuse_lookups": 0.0017374563721506736,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "instruction": {
+          "scaffold": true,
+          "token_share": 0.022445007209629834,
+          "lookup_share": 0.022445007209629834,
+          "distinct_rows": 672,
+          "share_of_cross_origin_reuse_lookups": 0.02285097574098788,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "code_fence": {
+          "scaffold": true,
+          "token_share": 0.003413177733972183,
+          "lookup_share": 0.003413177733972183,
+          "distinct_rows": 104,
+          "share_of_cross_origin_reuse_lookups": 0.0034749127443013473,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "format_marker": {
+          "scaffold": true,
+          "token_share": 0.0168298459496692,
+          "lookup_share": 0.0168298459496692,
+          "distinct_rows": 3128,
+          "share_of_cross_origin_reuse_lookups": 0.017120574499832286,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9992017663043479
+        },
+        "header_comment": {
+          "scaffold": true,
+          "token_share": 0.005314206791716199,
+          "lookup_share": 0.005314206791716199,
+          "distinct_rows": 336,
+          "share_of_cross_origin_reuse_lookups": 0.005410326196197404,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "layout": {
+          "scaffold": true,
+          "token_share": 0.20005505696448472,
+          "lookup_share": 0.20005505696448472,
+          "distinct_rows": 28723,
+          "share_of_cross_origin_reuse_lookups": 0.20335040573902807,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9984136487323569
+        },
+        "program_statement": {
+          "scaffold": false,
+          "token_share": 0.7174350299789007,
+          "lookup_share": 0.7174350299789007,
+          "distinct_rows": 401476,
+          "share_of_cross_origin_reuse_lookups": 0.7152255377023964,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9792090865758903
+        },
+        "query_expression": {
+          "scaffold": false,
+          "token_share": 0.011906732439970648,
+          "lookup_share": 0.011906732439970648,
+          "distinct_rows": 88521,
+          "share_of_cross_origin_reuse_lookups": 0.010428723095401762,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.8603071683455377
+        },
+        "sequence_content": {
+          "scaffold": false,
+          "token_share": 0.0015530135721613576,
+          "lookup_share": 0.0015530135721613576,
+          "distinct_rows": 82816,
+          "share_of_cross_origin_reuse_lookups": 0.0007099156919966008,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.4490001899876508
+        }
+      },
+      "cross_origin_reused_rows": 201584,
+      "lookups_on_cross_origin_rows": 0.9822340833074424,
+      "scaffold_lookup_share": 0.26910522400896725,
+      "scaffold_share_of_cross_origin_reuse": 0.2736358235102053,
+      "distinct_rows_all": 564417,
+      "distinct_rows_scaffold_only": 33217,
+      "distinct_rows_content": 531200
+    },
+    "historical|all": {
+      "population": "historical|all",
+      "positions": 1337303,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.0317063522627258,
+          "lookup_share": 0.0317063522627258,
+          "distinct_rows": 3072,
+          "share_of_cross_origin_reuse_lookups": 0.03529050473474215,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9973629749298366
+        },
+        "system_message": {
+          "scaffold": true,
+          "token_share": 0.002159570418970121,
+          "lookup_share": 0.002159570418970121,
+          "distinct_rows": 160,
+          "share_of_cross_origin_reuse_lookups": 0.002410048139939679,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "empty_think": {
+          "scaffold": true,
+          "token_share": 0.008461807084856611,
+          "lookup_share": 0.008461807084856611,
+          "distinct_rows": 48,
+          "share_of_cross_origin_reuse_lookups": 0.009443249567713783,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "think_delimiter": {
+          "scaffold": true,
+          "token_share": 0.00031855159227190847,
+          "lookup_share": 0.00031855159227190847,
+          "distinct_rows": 208,
+          "share_of_cross_origin_reuse_lookups": 0.00033693107219551433,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9477699530516432
+        },
+        "answer_cue": {
+          "scaffold": true,
+          "token_share": 0.009709093601076196,
+          "lookup_share": 0.009709093601076196,
+          "distinct_rows": 328,
+          "share_of_cross_origin_reuse_lookups": 0.010835202579285592,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "reasoning_content": {
+          "scaffold": false,
+          "token_share": 0.25870128160932865,
+          "lookup_share": 0.25870128160932865,
+          "distinct_rows": 953434,
+          "share_of_cross_origin_reuse_lookups": 0.22897376689095184,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.7931015545059862
+        },
+        "answer_content": {
+          "scaffold": false,
+          "token_share": 0.06398101253044373,
+          "lookup_share": 0.06398101253044373,
+          "distinct_rows": 356759,
+          "share_of_cross_origin_reuse_lookups": 0.051796319846893514,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.725419870970758
+        },
+        "user_content": {
+          "scaffold": false,
+          "token_share": 0.624962330900327,
+          "lookup_share": 0.624962330900327,
+          "distinct_rows": 112057,
+          "share_of_cross_origin_reuse_lookups": 0.6609139771682779,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9476167913430107
+        }
+      },
+      "cross_origin_reused_rows": 362073,
+      "lookups_on_cross_origin_rows": 0.8960694117189597,
+      "scaffold_lookup_share": 0.052355374959900634,
+      "scaffold_share_of_cross_origin_reuse": 0.05831593609387672,
+      "distinct_rows_all": 1347806,
+      "distinct_rows_scaffold_only": 3656,
+      "distinct_rows_content": 1344150
+    },
+    "historical|viv_p7o_collections": {
+      "population": "historical|viv_p7o_collections",
+      "positions": 278229,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.026762127599926678,
+          "lookup_share": 0.026762127599926678,
+          "distinct_rows": 1088,
+          "share_of_cross_origin_reuse_lookups": 0.027701754590770594,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9959038409884502
+        },
+        "empty_think": {
+          "scaffold": true,
+          "token_share": 0.00621071132053093,
+          "lookup_share": 0.00621071132053093,
+          "distinct_rows": 32,
+          "share_of_cross_origin_reuse_lookups": 0.006455212990742578,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "think_delimiter": {
+          "scaffold": true,
+          "token_share": 3.5941616438257696e-06,
+          "lookup_share": 3.5941616438257696e-06,
+          "distinct_rows": 16,
+          "share_of_cross_origin_reuse_lookups": 0.0,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.0
+        },
+        "answer_cue": {
+          "scaffold": true,
+          "token_share": 0.00897102746298912,
+          "lookup_share": 0.00897102746298912,
+          "distinct_rows": 184,
+          "share_of_cross_origin_reuse_lookups": 0.009324196542183725,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "answer_content": {
+          "scaffold": false,
+          "token_share": 0.0717179014408994,
+          "lookup_share": 0.0717179014408994,
+          "distinct_rows": 133939,
+          "share_of_cross_origin_reuse_lookups": 0.050357338812294976,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.6755631702916708
+        },
+        "user_content": {
+          "scaffold": false,
+          "token_share": 0.88633463801401,
+          "lookup_share": 0.88633463801401,
+          "distinct_rows": 38179,
+          "share_of_cross_origin_reuse_lookups": 0.9061614970640082,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9836455917178959
+        }
+      },
+      "cross_origin_reused_rows": 54723,
+      "lookups_on_cross_origin_rows": 0.9621233767867476,
+      "scaffold_lookup_share": 0.041947460545090555,
+      "scaffold_share_of_cross_origin_reuse": 0.043481164123696896,
+      "distinct_rows_all": 161757,
+      "distinct_rows_scaffold_only": 1312,
+      "distinct_rows_content": 160445
+    },
+    "historical|viv_p8_membership": {
+      "population": "historical|viv_p8_membership",
+      "positions": 382657,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.06300681811648552,
+          "lookup_share": 0.06300681811648552,
+          "distinct_rows": 2016,
+          "share_of_cross_origin_reuse_lookups": 0.07112957086619928,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9966015138946496
+        },
+        "empty_think": {
+          "scaffold": true,
+          "token_share": 0.021450019207802287,
+          "lookup_share": 0.021450019207802287,
+          "distinct_rows": 48,
+          "share_of_cross_origin_reuse_lookups": 0.024297902407643714,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "think_delimiter": {
+          "scaffold": true,
+          "token_share": 1.0453225734796437e-05,
+          "lookup_share": 1.0453225734796437e-05,
+          "distinct_rows": 64,
+          "share_of_cross_origin_reuse_lookups": 0.0,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.0
+        },
+        "answer_cue": {
+          "scaffold": true,
+          "token_share": 0.021450019207802287,
+          "lookup_share": 0.021450019207802287,
+          "distinct_rows": 128,
+          "share_of_cross_origin_reuse_lookups": 0.024297902407643714,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "answer_content": {
+          "scaffold": false,
+          "token_share": 0.09934484407707163,
+          "lookup_share": 0.09934484407707163,
+          "distinct_rows": 136953,
+          "share_of_cross_origin_reuse_lookups": 0.08026330128285183,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.7132316190977246
+        },
+        "user_content": {
+          "scaffold": false,
+          "token_share": 0.7947378461651035,
+          "lookup_share": 0.7947378461651035,
+          "distinct_rows": 29408,
+          "share_of_cross_origin_reuse_lookups": 0.8000113230356615,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.8886508095701584
+        }
+      },
+      "cross_origin_reused_rows": 47395,
+      "lookups_on_cross_origin_rows": 0.8827930431169428,
+      "scaffold_lookup_share": 0.10591730975782489,
+      "scaffold_share_of_cross_origin_reuse": 0.11972537568148671,
+      "distinct_rows_all": 157549,
+      "distinct_rows_scaffold_only": 2167,
+      "distinct_rows_content": 155382
+    },
+    "historical|viv_p4_math": {
+      "population": "historical|viv_p4_math",
+      "positions": 20787,
+      "regions": {
+        "chat_delimiter": {
+          "scaffold": true,
+          "token_share": 0.016163948621734738,
+          "lookup_share": 0.016163948621734738,
+          "distinct_rows": 288,
+          "share_of_cross_origin_reuse_lookups": 0.035440356054508806,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.9583333333333334
+        },
+        "system_message": {
+          "scaffold": true,
+          "token_share": 0.009236542069562707,
+          "lookup_share": 0.009236542069562707,
+          "distinct_rows": 128,
+          "share_of_cross_origin_reuse_lookups": 0.021132137771632583,
+          "fraction_of_region_lookups_on_cross_origin_rows": 1.0
+        },
+        "think_delimiter": {
+          "scaffold": true,
+          "token_share": 0.0023091355173906767,
+          "lookup_share": 0.0023091355173906767,
+          "distinct_rows": 88,
+          "share_of_cross_origin_reuse_lookups": 0.0037421493970599363,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.7083333333333334
+        },
+        "reasoning_content": {
+          "scaffold": false,
+          "token_share": 0.424688507240102,
+          "lookup_share": 0.424688507240102,
+          "distinct_rows": 36569,
+          "share_of_cross_origin_reuse_lookups": 0.39278122871824506,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.404246431807884
+        },
+        "answer_content": {
+          "scaffold": false,
+          "token_share": 0.49487660557078944,
+          "lookup_share": 0.49487660557078944,
+          "distinct_rows": 42356,
+          "share_of_cross_origin_reuse_lookups": 0.4967978482640967,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.4387819578108292
+        },
+        "user_content": {
+          "scaffold": false,
+          "token_share": 0.052725260980420456,
+          "lookup_share": 0.052725260980420456,
+          "distinct_rows": 3096,
+          "share_of_cross_origin_reuse_lookups": 0.05010627979445694,
+          "fraction_of_region_lookups_on_cross_origin_rows": 0.4153740875912409
+        }
+      },
+      "cross_origin_reused_rows": 8080,
+      "lookups_on_cross_origin_rows": 0.43708507721171885,
+      "scaffold_lookup_share": 0.027709626208688123,
+      "scaffold_share_of_cross_origin_reuse": 0.06031464322320133,
+      "distinct_rows_all": 72558,
+      "distinct_rows_scaffold_only": 504,
+      "distinct_rows_content": 72054
+    }
+  }
+}

@@ -1,0 +1,23 @@
+assays:all                   ev=0.278 bi=0.289 tri=0.267 distinct=0.252 all16=0.0201 anymiss=0.980 origin=0.345
+historical:all               ev=0.428 bi=0.526 tri=0.330 distinct=0.299 all16=0.1134 anymiss=0.887 origin=0.425
+reference:all                ev=0.507 bi=0.591 tri=0.422 distinct=0.422 all16=0.2279 anymiss=0.772 origin=0.420
+reference:ref_prose          ev=0.689 bi=0.815 tri=0.564 distinct=0.519 all16=0.4182 anymiss=0.582 origin=0.682
+reference:ref_python         ev=0.339 bi=0.394 tri=0.284 distinct=0.302 all16=0.0428 anymiss=0.957 origin=0.334
+reference:ref_javascript     ev=0.287 bi=0.312 tri=0.263 distinct=0.287 all16=0.0143 anymiss=0.986 origin=0.284
+assays:list_state            ev=0.336 bi=0.370 tri=0.301 distinct=0.251 all16=0.0680 anymiss=0.932 origin=0.342
+assays:variable_tracing      ev=0.454 bi=0.531 tri=0.377 distinct=0.330 all16=0.1702 anymiss=0.830 origin=0.458
+assays:kv_lookup             ev=0.261 bi=0.266 tri=0.257 distinct=0.254 all16=0.0063 anymiss=0.994 origin=0.273
+assays:induction             ev=0.247 bi=0.252 tri=0.243 distinct=0.248 all16=0.0000 anymiss=1.000 origin=0.246
+assays:bracket_closure       ev=0.280 bi=0.301 tri=0.258 distinct=0.254 all16=0.0000 anymiss=1.000 origin=0.293
+assays scaffold 0.31 content 0.266
+historical scaffold 0.76 content 0.41
+pair bracket_closure {'changed_head_lookups': 6896, 'intact': 0.074, 'one_side': 0.385, 'collapsed': 0.541, 'pairs': 336, 'pairs_with_any_collapsed_head': 0.75}
+pair induction {'changed_head_lookups': 4800, 'intact': 0.061, 'one_side': 0.379, 'collapsed': 0.56, 'pairs': 120, 'pairs_with_any_collapsed_head': 1.0}
+pair kv_lookup {'changed_head_lookups': 165424, 'intact': 0.062, 'one_side': 0.379, 'collapsed': 0.559, 'pairs': 4256, 'pairs_with_any_collapsed_head': 1.0}
+pair list_state {'changed_head_lookups': 131200, 'intact': 0.039, 'one_side': 0.341, 'collapsed': 0.62, 'pairs': 5040, 'pairs_with_any_collapsed_head': 1.0}
+pair variable_tracing {'changed_head_lookups': 168000, 'intact': 0.477, 'one_side': 0.243, 'collapsed': 0.28, 'pairs': 4200, 'pairs_with_any_collapsed_head': 1.0}
+pair reference_uniform_25 {'intact': 0.062, 'one_side': 0.375, 'collapsed': 0.562, 'note': 'independent retention with p = 0.25 per row'}
+
+real	1m55.374s
+user	1m53.271s
+sys	0m2.290s

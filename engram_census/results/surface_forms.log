@@ -1,0 +1,26 @@
+list_state        semantic_minimal       n= 48 changed_tok=  2.0 novel_pooled=0.030 novel_pos=0.037 jacc_tri=0.920 far=0.00
+list_state        rename_k0              n= 48 changed_tok=  9.0 novel_pooled=0.220 novel_pos=0.261 jacc_tri=0.605 far=0.00
+list_state        rename_k1              n= 48 changed_tok= 11.0 novel_pooled=0.232 novel_pos=0.274 jacc_tri=0.586 far=0.00
+list_state        format_doctest         n= 48 changed_tok= 22.0 novel_pooled=0.363 novel_pos=0.413 jacc_tri=0.462 far=0.00
+list_state        channel_chat_nothink   n= 48 changed_tok= 48.5 novel_pooled=0.399 novel_pos=0.403 jacc_tri=0.559 far=0.00
+list_state        python_to_js           n= 48 changed_tok= 37.5 novel_pooled=0.594 novel_pos=0.659 jacc_tri=0.218 far=0.00
+list_state        construction_constructor n= 26 changed_tok=  3.0 novel_pooled=0.057 novel_pos=0.063 jacc_tri=0.878 far=0.00
+list_state        construction_slice     n= 26 changed_tok=  2.0 novel_pooled=0.030 novel_pos=0.035 jacc_tri=0.916 far=0.00
+variable_tracing  semantic_minimal       n= 48 changed_tok=  1.0 novel_pooled=0.055 novel_pos=0.068 jacc_tri=0.862 far=0.00
+variable_tracing  rename_k0              n= 48 changed_tok= 12.0 novel_pooled=0.417 novel_pos=0.509 jacc_tri=0.335 far=0.00
+variable_tracing  rename_k1              n= 48 changed_tok= 11.5 novel_pooled=0.417 novel_pos=0.503 jacc_tri=0.346 far=0.00
+variable_tracing  format_doctest         n= 48 changed_tok= 21.0 novel_pooled=0.595 novel_pos=0.671 jacc_tri=0.210 far=0.00
+variable_tracing  channel_chat_nothink   n= 48 changed_tok= 50.0 novel_pooled=0.573 novel_pos=0.579 jacc_tri=0.363 far=0.00
+variable_tracing  python_to_js           n= 48 changed_tok= 18.5 novel_pooled=0.666 novel_pos=0.741 jacc_tri=0.162 far=0.00
+kv_lookup         semantic_minimal       n= 48 changed_tok=  1.0 novel_pooled=0.007 novel_pos=0.010 jacc_tri=0.972 far=0.00
+kv_lookup         rename_k0              n= 48 changed_tok=  3.0 novel_pooled=0.030 novel_pos=0.036 jacc_tri=0.923 far=0.00
+kv_lookup         rename_k1              n= 48 changed_tok=  3.0 novel_pooled=0.030 novel_pos=0.036 jacc_tri=0.923 far=0.00
+kv_lookup         format_doctest         n= 48 changed_tok=112.5 novel_pooled=0.374 novel_pos=0.425 jacc_tri=0.605 far=0.00
+kv_lookup         channel_chat_nothink   n= 48 changed_tok= 47.0 novel_pooled=0.140 novel_pos=0.141 jacc_tri=0.802 far=0.00
+kv_lookup         python_to_js           n= 48 changed_tok= 59.0 novel_pooled=0.306 novel_pos=0.362 jacc_tri=0.602 far=0.00
+{'list_state|semantic_minimal': (96, 0.509), 'list_state|rename': (400, 0.133), 'list_state|format_doctest': (400, 0.424), 'list_state|channel_chat_nothink': (96, 0.52), 'list_state|python_to_js': (400, 0.645), 'list_state|construction': (104, 0.675), 'variable_tracing|semantic_minimal': (96, 0.846), 'variable_tracing|rename': (400, 0.435), 'variable_tracing|format_doctest': (400, 0.665), 'variable_tracing|channel_chat_nothink': (96, 0.52), 'variable_tracing|python_to_js': (400, 0.7), 'kv_lookup|semantic_minimal': (97, 0.176), 'kv_lookup|rename': (400, 0.371), 'kv_lookup|format_doctest': (400, 0.529), 'kv_lookup|channel_chat_nothink': (96, 0.52), 'kv_lookup|python_to_js': (400, 0.554)}
+{}
+
+real	0m38.419s
+user	0m38.365s
+sys	0m1.255s

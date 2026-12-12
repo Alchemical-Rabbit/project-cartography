@@ -1,0 +1,211 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/build_assays_corpus.py",
+    "script_sha256": "ed67ecbdd252907f3d8d4a6a77263dfdaf436065a94664901e1d2efaeeb77aeb",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:06:28.587454+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "store": {
+    "name": "assays",
+    "npz": "data/assays.npz",
+    "records": "data/assays.records.jsonl.gz",
+    "npz_sha256": "53a27e2c8adcc15e7bb2b20e2331377629e9c240f5bab3a587459fba765f5677",
+    "records_sha256": "9ab39e141ac996217e4a5e00065dc08e4352c76d980bd56b802318b4e75d078e",
+    "token_sha256": "386345c20fb21781b9d0e715f382d141f8f773ec56368ccf3947af7dfa7f4b75",
+    "n_sequences": 27904,
+    "n_tokens": 13556868,
+    "population": "computational-assays dev panels",
+    "source_repo": "malzzz/computational-assays",
+    "source_commit": "67bc34da2d2cbb76bb12580458aa386e786a8328",
+    "tokenizer": "native llama.cpp vocab (realizations' prompt_ids, unchanged)",
+    "panels": {
+      "bracket_closure-curve-dev": {
+        "items_sha256": "05a5035f45211b4e71fe0c7c0713101a32e74a034979f8057024f3e33908c0a8",
+        "realizations_sha256": "b855ad3f40b105d2afd1285dca82ed6102ced891a8729ba646ba5299549a7fb2"
+      },
+      "bracket_closure-qual-dev": {
+        "items_sha256": "75d0c23a289ac3eb895163a5fc532d57279312d22283fc41dd74ec345c6fb8c0",
+        "realizations_sha256": "f90220460b8d8e79103c71f9970237da55b29bc35294961189360bea69c40062"
+      },
+      "induction-curve-dev": {
+        "items_sha256": "be01dcbf0e9f1440ffff068013e4121974f740b1d3768425f6603f1e81b588e5",
+        "realizations_sha256": "6e3338b8ad92cea426cdf6fdeb25d8739277992e1ac113b2b03232bb6951a15e"
+      },
+      "induction-qual-dev": {
+        "items_sha256": "98a96abea5030b668059b14fd47617ef48cb23598cb5b87e3797b982f611268e",
+        "realizations_sha256": "481b9c61fbd589dfb47b07f9348b521aef4a73c22eb2f4822c2f14853b792f3e"
+      },
+      "kv_lookup-budget-dev": {
+        "items_sha256": "18de81a1493aceaed2c916a8746e5410a8146a4bbdef79ebbd0c72efe7bc4e7d",
+        "realizations_sha256": "ed4560e4803c7e24896e5cb7f2b4cd5dfc677291be3e8eae8f81948a6d07b402"
+      },
+      "kv_lookup-overwrite-dev": {
+        "items_sha256": "516a2f1bd98756ca720d1fb546c603ce6285045b59721c63645c7723d5e7715a",
+        "realizations_sha256": "1488808f35d19a76a1c2868b336c64554414cf9baf61b936d3cfa3acb35d890c"
+      },
+      "kv_lookup-qual-dev": {
+        "items_sha256": "1aa8674930e0d8c9f7f2cde343a6ff62ef27e3229a59a89a65974dffbdf49e19",
+        "realizations_sha256": "d5a0e8c2a10369cdd4729fe44b40508d95dc7ed2296ae5d228a569bca6be2e44"
+      },
+      "kv_lookup-similar-dev": {
+        "items_sha256": "0f204319cd58ca70dc862c439a8111f5fc6960fc8bc38b78f4e7172e44da195b",
+        "realizations_sha256": "007068cc0ddc0519a28d419be275bfc0b95192efa932527707c02688060ed683"
+      },
+      "list_state-aliasing-dev": {
+        "items_sha256": "07f27c4db021c234a512ab431dadea5c04953acfff2e86857d69bcd66e6d1977",
+        "realizations_sha256": "ce145537a07fd25d267538566004b05caea28971ffa05c2ae80ed73eff868539"
+      },
+      "list_state-curve-dev": {
+        "items_sha256": "bab1cbc595b8b216455982ebbaea1f102f92c025f4cb0dbacc75afdf060f2873",
+        "realizations_sha256": "b6d6190d729758bf9d09d992ed3eeabb53ba5a581265c0cde6c4b0a273258f57"
+      },
+      "list_state-qual-dev": {
+        "items_sha256": "b8a9e33c8f1af1b49f75e0ead4ea75f48493e53fba71037fce5c1cdfd6b7cbe0",
+        "realizations_sha256": "05afb4b71961143bfd3f74f2c052e02b7acdb97c6f1900a5ff3f026c01aed42e"
+      },
+      "variable_tracing-curve-dev-v2": {
+        "items_sha256": "5a632c7ff4a26045fb1667abd5fb40f59772a86025cd07ebcf344c6cf16edd52",
+        "realizations_sha256": "46545dda72fbd7c4a051f954554669455268df73102d7bf530dbda4904fa5209"
+      },
+      "variable_tracing-distractors-dev-v2": {
+        "items_sha256": "f33f04f75943f8d89da30faf87de1069683fbc1ffda77e66e93be9655557d1f7",
+        "realizations_sha256": "86761cb83c3b3d0cba5570ee36a3ecd5ccf17d01fb1170ccbbf4b06138659c63"
+      },
+      "variable_tracing-qual-dev-v2": {
+        "items_sha256": "279388b479a28b9887b8a1b937c69eda36c99f80bc32e5075eee0bc247e13d78",
+        "realizations_sha256": "c7f26167b8f3bf39e64f2ba7eddba1a80bf2e59f61e510b1e89f3f423539c6cb"
+      },
+      "variable_tracing-reassignment-dev-v2": {
+        "items_sha256": "eb1de71d7edb2ccc59a4f8a7b5a1856c423957f76ee6a727e2e8c93ee05e9385",
+        "realizations_sha256": "fb8146e4214d8c8f70a648bade164a8e5a211f45fe341151211ebab1fab41419"
+      }
+    }
+  },
+  "per_panel": {
+    "bracket_closure-curve-dev": {
+      "sha_ok": 480,
+      "hf_equal": 480,
+      "roundtrip_ok": 480,
+      "n": 480,
+      "n_items": 240
+    },
+    "bracket_closure-qual-dev": {
+      "sha_ok": 192,
+      "hf_equal": 192,
+      "roundtrip_ok": 192,
+      "n": 192,
+      "n_items": 96
+    },
+    "induction-curve-dev": {
+      "sha_ok": 192,
+      "hf_equal": 192,
+      "roundtrip_ok": 192,
+      "n": 192,
+      "n_items": 192
+    },
+    "induction-qual-dev": {
+      "sha_ok": 48,
+      "hf_equal": 48,
+      "roundtrip_ok": 48,
+      "n": 48,
+      "n_items": 48
+    },
+    "kv_lookup-budget-dev": {
+      "sha_ok": 3584,
+      "hf_equal": 3584,
+      "roundtrip_ok": 3584,
+      "n": 3584,
+      "n_items": 512
+    },
+    "kv_lookup-overwrite-dev": {
+      "sha_ok": 1792,
+      "hf_equal": 1792,
+      "roundtrip_ok": 1792,
+      "n": 1792,
+      "n_items": 256
+    },
+    "kv_lookup-qual-dev": {
+      "sha_ok": 896,
+      "hf_equal": 896,
+      "roundtrip_ok": 896,
+      "n": 896,
+      "n_items": 128
+    },
+    "kv_lookup-similar-dev": {
+      "sha_ok": 2240,
+      "hf_equal": 2240,
+      "roundtrip_ok": 2240,
+      "n": 2240,
+      "n_items": 320
+    },
+    "list_state-aliasing-dev": {
+      "sha_ok": 4032,
+      "hf_equal": 4032,
+      "roundtrip_ok": 4032,
+      "n": 4032,
+      "n_items": 576
+    },
+    "list_state-curve-dev": {
+      "sha_ok": 3360,
+      "hf_equal": 3360,
+      "roundtrip_ok": 3360,
+      "n": 3360,
+      "n_items": 480
+    },
+    "list_state-qual-dev": {
+      "sha_ok": 2688,
+      "hf_equal": 2688,
+      "roundtrip_ok": 2688,
+      "n": 2688,
+      "n_items": 384
+    },
+    "variable_tracing-curve-dev-v2": {
+      "sha_ok": 2800,
+      "hf_equal": 2800,
+      "roundtrip_ok": 2800,
+      "n": 2800,
+      "n_items": 400
+    },
+    "variable_tracing-distractors-dev-v2": {
+      "sha_ok": 2800,
+      "hf_equal": 2800,
+      "roundtrip_ok": 2800,
+      "n": 2800,
+      "n_items": 400
+    },
+    "variable_tracing-qual-dev-v2": {
+      "sha_ok": 1120,
+      "hf_equal": 1120,
+      "roundtrip_ok": 1120,
+      "n": 1120,
+      "n_items": 160
+    },
+    "variable_tracing-reassignment-dev-v2": {
+      "sha_ok": 1680,
+      "hf_equal": 1680,
+      "roundtrip_ok": 1680,
+      "n": 1680,
+      "n_items": 240
+    }
+  },
+  "total": {
+    "sha_ok": 27904,
+    "hf_equal": 27904,
+    "roundtrip_ok": 27904,
+    "n": 27904,
+    "n_items": 4432
+  },
+  "all_ok": true
+}

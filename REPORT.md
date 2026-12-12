@@ -206,6 +206,7 @@ Stream differences come only from the per-token write weights, plus the stream-s
 
 - **Writes are lane-selective and nearly binary.** The 5–95% ranges of the closed lanes stay below 0.05. The open lanes are modulated by token: for example, block 35 stream 0 spans 0.44–1.47. Block 24 reads mostly streams 2 and 1 and writes back only to stream 2. Block 8's attention output is barely written at all.
 - **Static correlates.** In block 0's attention inject matrix, the stream-3 row has norm 0.18 vs 3.4–4.1 for the others. Stream 3's block-0 weight is therefore pinned near 1, a plain residual add.
+  - **Erratum (Cartography II, `engram_census/REPORT.md` §17):** the inference above is wrong. Reconstructed exactly from token embeddings, the block-0 write weight is a median 0.059 for stream 3 and < 0.001 for streams 0–2 at 99.7% of token events. A small row norm does not imply w ≈ 1.
 - **The final readout depends mostly on streams 0 and 3.** Exact decomposition of the native top-vs-runner-up margin gives shares of 0.43 / 0.08 / 0.15 / 0.34 (s0–s3). Read alone, stream 0 gives the native top-1 in 95% of frames, stream 3 in 90%, stream 1 in 77% and stream 2 in 67%. Stream 1, the high-variance mid-depth lane, is the weakest at the output.
 
 ### 3.3 Operation and query boundaries (Phase VII-O, descriptive)

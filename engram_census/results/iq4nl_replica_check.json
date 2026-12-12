@@ -1,0 +1,28 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/iq4nl_replica_check.py",
+    "script_sha256": "c3e92bf5b5641c4b0928ee2b2c3d41423fdaf296bdcb25dd82a6bd62f1fc5aac",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:34:02.712648+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "replica_equals_ggml": 216,
+  "vectors": 216,
+  "ggml_requant_blocks_equal_fallback_of_64": {
+    "mean": 0,
+    "mean_kept": 0,
+    "mean_drop": 0
+  },
+  "interpretation": "the replica reproduces ggml's reference IQ4_NL bytes; requantizing our Q4-derived per-head means (all / retained / omitted rows) does not reproduce the PLE25 fallback bytes, so the fallback's exact averaging set, precision or quantization recipe is not identified"
+}

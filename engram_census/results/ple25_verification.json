@@ -1,0 +1,1378 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/ple25_verify.py",
+    "script_sha256": "0837f833e7e90cc1ada5765898fcc431912cde4fb27d74e642fd18096bdebbc2",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:33:21.987306+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "sources": {
+    "ple25": {
+      "repo": "Cyronius/Qwen4-35B-A3B-PLE25-GGUF",
+      "revision": "29e34724eea409b6ec7cdb85a1c0f269f486561c",
+      "lfs_sha256": {
+        ".gitattributes": null,
+        "LICENSE": null,
+        "Qwen4-PLE-Tool-Prompts-25.gguf": "aa51d37bdea5f790c91336505cafd56f6c268d38f4fb8b3cb09bc7653e7ad220",
+        "README.md": null,
+        "donor-tool-prompts-25.bits": "42a97d010764c91be740c9b7463ddaa726871de61d4c8c8e654a9bb2d2ec657d",
+        "evaluation.json": null,
+        "patch_runtime.py": null
+      }
+    },
+    "unsloth": {
+      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+      "revision": "00b08184c5b2e4e98cb4c306ac95f86375950aa4",
+      "shard1": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"
+    }
+  },
+  "table_gguf": {
+    "version": 3,
+    "n_tensors": 1,
+    "tensor": "per_layer_token_embd.weight",
+    "type": "IQ4_NL",
+    "ne": [
+      128,
+      40000566
+    ],
+    "abs_offset": 224,
+    "kv": {
+      "general.architecture": "qwen4exp",
+      "split.no": 1,
+      "split.count": 2,
+      "split.tensors.count": 912
+    }
+  },
+  "stock_table": {
+    "type": "IQ4_NL",
+    "rows": 160003584,
+    "row_bytes": 72
+  },
+  "bitmap": {
+    "bytes": 20000386,
+    "sha256": "42a97d010764c91be740c9b7463ddaa726871de61d4c8c8e654a9bb2d2ec657d",
+    "bits": 160003088,
+    "hash_rows": 160003086,
+    "set_bits_beyond_hash_range": 0,
+    "retained_total": 40000550,
+    "retained_per_head": [
+      2500040,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034,
+      2500034
+    ],
+    "retained_fraction_per_head": [
+      0.25000352499330253,
+      0.2500014249887426,
+      0.2500008249915026,
+      0.25000037499546257,
+      0.24999992500104248,
+      0.24999987500176246,
+      0.24999917501394225,
+      0.24999867502504203,
+      0.24999782504850143,
+      0.24999767505324128,
+      0.2499972250685408,
+      0.24999707507400062,
+      0.24999687508156038,
+      0.24999662509146003,
+      0.24999582512649868,
+      0.24999492517203667
+    ],
+    "packed_rows_expected": 40000566,
+    "packed_rows_in_gguf": 40000566,
+    "loader_word_count_ok": true,
+    "loader_high_bits_zero": true,
+    "byte_order": "LSB-first within bytes; bytes read into little-endian uint64 words (bit b of bucket r = bit r%64 of word r/64 = bit r%8 of byte r/8)",
+    "loader_packed_count_ok": true
+  },
+  "packed_rows": {
+    "blocks": [
+      {
+        "packed_first": 16,
+        "n": 256,
+        "bucket_first": 2,
+        "bucket_last": 1076,
+        "head_first": 0,
+        "head_last": 0,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 1739159,
+        "n": 256,
+        "bucket_first": 6957940,
+        "bucket_last": 6958991,
+        "head_first": 0,
+        "head_last": 0,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 3478302,
+        "n": 256,
+        "bucket_first": 13909860,
+        "bucket_last": 13910861,
+        "head_first": 1,
+        "head_last": 1,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 5217445,
+        "n": 256,
+        "bucket_first": 20868262,
+        "bucket_last": 20869331,
+        "head_first": 2,
+        "head_last": 2,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 6956588,
+        "n": 256,
+        "bucket_first": 27821639,
+        "bucket_last": 27822581,
+        "head_first": 2,
+        "head_last": 2,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 8695732,
+        "n": 256,
+        "bucket_first": 34788025,
+        "bucket_last": 34789081,
+        "head_first": 3,
+        "head_last": 3,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 10434875,
+        "n": 256,
+        "bucket_first": 41739340,
+        "bucket_last": 41740460,
+        "head_first": 4,
+        "head_last": 4,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 12174018,
+        "n": 256,
+        "bucket_first": 48693297,
+        "bucket_last": 48694273,
+        "head_first": 4,
+        "head_last": 4,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 13913161,
+        "n": 256,
+        "bucket_first": 55652019,
+        "bucket_last": 55653004,
+        "head_first": 5,
+        "head_last": 5,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 15652304,
+        "n": 256,
+        "bucket_first": 62607483,
+        "bucket_last": 62608575,
+        "head_first": 6,
+        "head_last": 6,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 17391448,
+        "n": 256,
+        "bucket_first": 69567190,
+        "bucket_last": 69568203,
+        "head_first": 6,
+        "head_last": 6,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 19130591,
+        "n": 256,
+        "bucket_first": 76519850,
+        "bucket_last": 76520928,
+        "head_first": 7,
+        "head_last": 7,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 20869734,
+        "n": 256,
+        "bucket_first": 83475746,
+        "bucket_last": 83476682,
+        "head_first": 8,
+        "head_last": 8,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 22608877,
+        "n": 256,
+        "bucket_first": 90435210,
+        "bucket_last": 90436261,
+        "head_first": 9,
+        "head_last": 9,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 24348021,
+        "n": 256,
+        "bucket_first": 97390009,
+        "bucket_last": 97391148,
+        "head_first": 9,
+        "head_last": 9,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 26087164,
+        "n": 256,
+        "bucket_first": 104346522,
+        "bucket_last": 104347532,
+        "head_first": 10,
+        "head_last": 10,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 27826307,
+        "n": 256,
+        "bucket_first": 111307883,
+        "bucket_last": 111308952,
+        "head_first": 11,
+        "head_last": 11,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 29565450,
+        "n": 256,
+        "bucket_first": 118264066,
+        "bucket_last": 118265014,
+        "head_first": 11,
+        "head_last": 11,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 31304593,
+        "n": 256,
+        "bucket_first": 125220737,
+        "bucket_last": 125221840,
+        "head_first": 12,
+        "head_last": 12,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 33043737,
+        "n": 256,
+        "bucket_first": 132180539,
+        "bucket_last": 132181624,
+        "head_first": 13,
+        "head_last": 13,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 34782880,
+        "n": 256,
+        "bucket_first": 139133257,
+        "bucket_last": 139134219,
+        "head_first": 13,
+        "head_last": 13,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 36522023,
+        "n": 256,
+        "bucket_first": 146090611,
+        "bucket_last": 146091667,
+        "head_first": 14,
+        "head_last": 14,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 38261166,
+        "n": 256,
+        "bucket_first": 153041700,
+        "bucket_last": 153042734,
+        "head_first": 15,
+        "head_last": 15,
+        "rows_byte_identical": 256
+      },
+      {
+        "packed_first": 40000310,
+        "n": 256,
+        "bucket_first": 160002055,
+        "bucket_last": 160003081,
+        "head_first": 15,
+        "head_last": 15,
+        "rows_byte_identical": 256
+      }
+    ],
+    "rows_checked": 6144,
+    "rows_byte_identical": 6144,
+    "rows_mismatched": 0,
+    "forward_rank_checks_ok": 192,
+    "forward_rank_checks": 192
+  },
+  "fallbacks": {
+    "rows": [
+      {
+        "head": 0,
+        "fallback_norm": 0.35200696301551754,
+        "vs_mean": {
+          "cos": 0.9975288521439193,
+          "rel_l2_err": 0.07034976720029887,
+          "norm_ratio": 1.0011205933235388
+        },
+        "vs_mean_kept": {
+          "cos": 0.9955316281970514,
+          "rel_l2_err": 0.09878658215604548,
+          "norm_ratio": 0.9665141928392269
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972010475716119,
+          "rel_l2_err": 0.07625100575846384,
+          "norm_ratio": 1.0121725256916134
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.09546711178276329,
+            "requant_floor_rel_l2": 0.07447741750243407
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.12361206746745233,
+            "requant_floor_rel_l2": 0.07692012112983301
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.1039815031157079,
+            "requant_floor_rel_l2": 0.07344400587592281
+          }
+        }
+      },
+      {
+        "head": 1,
+        "fallback_norm": 0.34908746176644306,
+        "vs_mean": {
+          "cos": 0.9973658514105704,
+          "rel_l2_err": 0.07253990559183873,
+          "norm_ratio": 0.9965415558295554
+        },
+        "vs_mean_kept": {
+          "cos": 0.9952027516669048,
+          "rel_l2_err": 0.10307082945971655,
+          "norm_ratio": 0.9627664631786583
+        },
+        "vs_mean_drop": {
+          "cos": 0.9970571399189051,
+          "rel_l2_err": 0.07733769555989684,
+          "norm_ratio": 1.0072580917265754
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.06902721030778178,
+            "requant_floor_rel_l2": 0.07319540577172479
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.11946169836030823,
+            "requant_floor_rel_l2": 0.07149165303745339
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.06943501465504506,
+            "requant_floor_rel_l2": 0.07425328734319359
+          }
+        }
+      },
+      {
+        "head": 2,
+        "fallback_norm": 0.3512972290363312,
+        "vs_mean": {
+          "cos": 0.997303496376384,
+          "rel_l2_err": 0.07340230882217331,
+          "norm_ratio": 0.9987741509877571
+        },
+        "vs_mean_kept": {
+          "cos": 0.995067570859162,
+          "rel_l2_err": 0.10248828716214659,
+          "norm_ratio": 0.9693125794791575
+        },
+        "vs_mean_drop": {
+          "cos": 0.9969882611770743,
+          "rel_l2_err": 0.07831562724820823,
+          "norm_ratio": 1.0078937825385816
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.09735732832559442,
+            "requant_floor_rel_l2": 0.07414598209359828
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.1269136650753832,
+            "requant_floor_rel_l2": 0.07864520570519634
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.0925006674061301,
+            "requant_floor_rel_l2": 0.0752091691021822
+          }
+        }
+      },
+      {
+        "head": 3,
+        "fallback_norm": 0.3433104374832052,
+        "vs_mean": {
+          "cos": 0.9967029157362676,
+          "rel_l2_err": 0.08118309530443998,
+          "norm_ratio": 0.9994226952102633
+        },
+        "vs_mean_kept": {
+          "cos": 0.9936837011058486,
+          "rel_l2_err": 0.1156236903106349,
+          "norm_ratio": 0.9658244906994728
+        },
+        "vs_mean_drop": {
+          "cos": 0.9965738689090256,
+          "rel_l2_err": 0.08378198573316961,
+          "norm_ratio": 1.0099491194000179
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08197079555310927,
+            "requant_floor_rel_l2": 0.08105348931000976
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.13163727338768139,
+            "requant_floor_rel_l2": 0.08548873642466426
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.101921837110083,
+            "requant_floor_rel_l2": 0.07634576352091789
+          }
+        }
+      },
+      {
+        "head": 4,
+        "fallback_norm": 0.3500177224015475,
+        "vs_mean": {
+          "cos": 0.9974748835997722,
+          "rel_l2_err": 0.07118294886400638,
+          "norm_ratio": 1.0022869124187852
+        },
+        "vs_mean_kept": {
+          "cos": 0.9949767507376707,
+          "rel_l2_err": 0.10279201830679749,
+          "norm_ratio": 0.9716329392220376
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972958408508829,
+          "rel_l2_err": 0.07492403447991694,
+          "norm_ratio": 1.0118768257701987
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.0860199370974612,
+            "requant_floor_rel_l2": 0.07217938701776584
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.12176256679395836,
+            "requant_floor_rel_l2": 0.07355033620841164
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.09432563978114807,
+            "requant_floor_rel_l2": 0.07005037013589982
+          }
+        }
+      },
+      {
+        "head": 5,
+        "fallback_norm": 0.36384373822592814,
+        "vs_mean": {
+          "cos": 0.9972797197890692,
+          "rel_l2_err": 0.07405552665432666,
+          "norm_ratio": 1.0044253849515081
+        },
+        "vs_mean_kept": {
+          "cos": 0.9944011937400472,
+          "rel_l2_err": 0.10757014113170245,
+          "norm_ratio": 0.9742748583874455
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972066056778696,
+          "rel_l2_err": 0.07651445643213596,
+          "norm_ratio": 1.0138040889413993
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08843943101352479,
+            "requant_floor_rel_l2": 0.07459009592875901
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.13184302802598816,
+            "requant_floor_rel_l2": 0.07301567569231172
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08189086546752163,
+            "requant_floor_rel_l2": 0.07172485990613557
+          }
+        }
+      },
+      {
+        "head": 6,
+        "fallback_norm": 0.35768335365652626,
+        "vs_mean": {
+          "cos": 0.9972189763096212,
+          "rel_l2_err": 0.0746294548883665,
+          "norm_ratio": 1.0011231086003887
+        },
+        "vs_mean_kept": {
+          "cos": 0.9953314660909042,
+          "rel_l2_err": 0.09940045888099594,
+          "norm_ratio": 0.9715579805151371
+        },
+        "vs_mean_drop": {
+          "cos": 0.9969056132795107,
+          "rel_l2_err": 0.07975784500941015,
+          "norm_ratio": 1.010400635648597
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.0954318471299635,
+            "requant_floor_rel_l2": 0.07870796749976294
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.12060655637555112,
+            "requant_floor_rel_l2": 0.06892899601934707
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.11021764001295768,
+            "requant_floor_rel_l2": 0.07943870483208894
+          }
+        }
+      },
+      {
+        "head": 7,
+        "fallback_norm": 0.34780005961816574,
+        "vs_mean": {
+          "cos": 0.9975803621128136,
+          "rel_l2_err": 0.06960053411383978,
+          "norm_ratio": 1.0008687085155088
+        },
+        "vs_mean_kept": {
+          "cos": 0.9950806494410526,
+          "rel_l2_err": 0.1031217659087953,
+          "norm_ratio": 0.9664520361987876
+        },
+        "vs_mean_drop": {
+          "cos": 0.9973228151681572,
+          "rel_l2_err": 0.07453321479321004,
+          "norm_ratio": 1.0117449426932135
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08060033328894636,
+            "requant_floor_rel_l2": 0.06807470421171086
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.11738586446859413,
+            "requant_floor_rel_l2": 0.07192545090075954
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.09105068268493327,
+            "requant_floor_rel_l2": 0.07165253418388425
+          }
+        }
+      },
+      {
+        "head": 8,
+        "fallback_norm": 0.41360859876490147,
+        "vs_mean": {
+          "cos": 0.997163872471844,
+          "rel_l2_err": 0.07528955491338038,
+          "norm_ratio": 0.999238876592095
+        },
+        "vs_mean_kept": {
+          "cos": 0.9968707940249197,
+          "rel_l2_err": 0.07906305847211409,
+          "norm_ratio": 0.9953387382690028
+        },
+        "vs_mean_drop": {
+          "cos": 0.9971131545909164,
+          "rel_l2_err": 0.07600089453169549,
+          "norm_ratio": 1.0003962975769638
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.084711594260996,
+            "requant_floor_rel_l2": 0.07713637210106326
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08976185749876353,
+            "requant_floor_rel_l2": 0.07833365642960516
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08403973558702073,
+            "requant_floor_rel_l2": 0.07616381576386425
+          }
+        }
+      },
+      {
+        "head": 9,
+        "fallback_norm": 0.4116470840445654,
+        "vs_mean": {
+          "cos": 0.9970611712120697,
+          "rel_l2_err": 0.07707713606520677,
+          "norm_ratio": 1.0055384374458851
+        },
+        "vs_mean_kept": {
+          "cos": 0.9964488263089604,
+          "rel_l2_err": 0.0843195348777177,
+          "norm_ratio": 1.0009262602280136
+        },
+        "vs_mean_drop": {
+          "cos": 0.9971137291485345,
+          "rel_l2_err": 0.076554484398033,
+          "norm_ratio": 1.0069309557398682
+        },
+        "closest": "mean_drop",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08846987884680936,
+            "requant_floor_rel_l2": 0.0797079539888488
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.10991189257262413,
+            "requant_floor_rel_l2": 0.07997479963237794
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.09235584740006049,
+            "requant_floor_rel_l2": 0.07944585176174905
+          }
+        }
+      },
+      {
+        "head": 10,
+        "fallback_norm": 0.40405979542520887,
+        "vs_mean": {
+          "cos": 0.9973585816320117,
+          "rel_l2_err": 0.07267333843613155,
+          "norm_ratio": 0.9997153748921102
+        },
+        "vs_mean_kept": {
+          "cos": 0.9971335313592166,
+          "rel_l2_err": 0.07567265528768886,
+          "norm_ratio": 0.9958567701477512
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972897550348094,
+          "rel_l2_err": 0.07366081655326034,
+          "norm_ratio": 1.0008634635684477
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08104499083775984,
+            "requant_floor_rel_l2": 0.0779897528635233
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08546764512521378,
+            "requant_floor_rel_l2": 0.07909533106130025
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08094837572473554,
+            "requant_floor_rel_l2": 0.07794568600490656
+          }
+        }
+      },
+      {
+        "head": 11,
+        "fallback_norm": 0.4146398566501522,
+        "vs_mean": {
+          "cos": 0.9974734258343729,
+          "rel_l2_err": 0.07107269007484016,
+          "norm_ratio": 0.9996094315072699
+        },
+        "vs_mean_kept": {
+          "cos": 0.9971959995864086,
+          "rel_l2_err": 0.07487350713312475,
+          "norm_ratio": 0.9947662544246738
+        },
+        "vs_mean_drop": {
+          "cos": 0.9974085753180729,
+          "rel_l2_err": 0.07203875580660295,
+          "norm_ratio": 1.0010757890003368
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.07061502144425474,
+            "requant_floor_rel_l2": 0.07292481136445701
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08281024025152084,
+            "requant_floor_rel_l2": 0.07223451838532646
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.07281619623031296,
+            "requant_floor_rel_l2": 0.07368388728920125
+          }
+        }
+      },
+      {
+        "head": 12,
+        "fallback_norm": 0.4019010452280656,
+        "vs_mean": {
+          "cos": 0.997202721591433,
+          "rel_l2_err": 0.0748325883458593,
+          "norm_ratio": 1.000833730804008
+        },
+        "vs_mean_kept": {
+          "cos": 0.9964598922929028,
+          "rel_l2_err": 0.08406959899534135,
+          "norm_ratio": 0.9963397939126741
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972889872796944,
+          "rel_l2_err": 0.07374665604030224,
+          "norm_ratio": 1.0021770775494079
+        },
+        "closest": "mean_drop",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.03802208684324408,
+            "requant_floor_rel_l2": 0.07518880430458562
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.09354191040616314,
+            "requant_floor_rel_l2": 0.07678323227679328
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.029990976891866902,
+            "requant_floor_rel_l2": 0.07341016298053257
+          }
+        }
+      },
+      {
+        "head": 13,
+        "fallback_norm": 0.4169580861545763,
+        "vs_mean": {
+          "cos": 0.9973050020063273,
+          "rel_l2_err": 0.07342175051569366,
+          "norm_ratio": 1.0001370464320118
+        },
+        "vs_mean_kept": {
+          "cos": 0.997062746513897,
+          "rel_l2_err": 0.07659179407316266,
+          "norm_ratio": 0.9964120505931026
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972459177003103,
+          "rel_l2_err": 0.07427358198601733,
+          "norm_ratio": 1.001244086151923
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08298072389655961,
+            "requant_floor_rel_l2": 0.07739297163218295
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08159036103060946,
+            "requant_floor_rel_l2": 0.07683992806636604
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.07515855233908156,
+            "requant_floor_rel_l2": 0.07684370777776164
+          }
+        }
+      },
+      {
+        "head": 14,
+        "fallback_norm": 0.42138664649803165,
+        "vs_mean": {
+          "cos": 0.9973056939611589,
+          "rel_l2_err": 0.07347214953846555,
+          "norm_ratio": 1.0014049579379458
+        },
+        "vs_mean_kept": {
+          "cos": 0.9969856242283188,
+          "rel_l2_err": 0.07758785957452831,
+          "norm_ratio": 0.9974448314660789
+        },
+        "vs_mean_drop": {
+          "cos": 0.9972651412212998,
+          "rel_l2_err": 0.07409805463769431,
+          "norm_ratio": 1.0025833736560446
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.049705864702719635,
+            "requant_floor_rel_l2": 0.07235670391026376
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.08125776271762962,
+            "requant_floor_rel_l2": 0.07273705837058352
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.05402141884523691,
+            "requant_floor_rel_l2": 0.0724186384269028
+          }
+        }
+      },
+      {
+        "head": 15,
+        "fallback_norm": 0.40970327527888634,
+        "vs_mean": {
+          "cos": 0.9971513684182841,
+          "rel_l2_err": 0.07543009552674135,
+          "norm_ratio": 0.9964091759705126
+        },
+        "vs_mean_kept": {
+          "cos": 0.9966990667486956,
+          "rel_l2_err": 0.0813244286111267,
+          "norm_ratio": 0.9919354182890259
+        },
+        "vs_mean_drop": {
+          "cos": 0.997144602788558,
+          "rel_l2_err": 0.07551826698421467,
+          "norm_ratio": 0.9977508359534709
+        },
+        "closest": "mean",
+        "requantized": {
+          "mean": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.06046674618651471,
+            "requant_floor_rel_l2": 0.07710667339111976
+          },
+          "mean_kept": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.0769111691861924,
+            "requant_floor_rel_l2": 0.07871721980114131
+          },
+          "mean_drop": {
+            "bytes_equal_fallback": false,
+            "blocks_equal": 0,
+            "fallback_vs_requant_rel_l2": 0.06434817260215143,
+            "requant_floor_rel_l2": 0.07643230118686377
+          }
+        }
+      }
+    ],
+    "requant_noise_floor_rel_l2": [
+      0.07447741750243407,
+      0.07319540577172479,
+      0.07414598209359828,
+      0.08105348931000976,
+      0.07217938701776584,
+      0.07459009592875901,
+      0.07870796749976294,
+      0.06807470421171086,
+      0.07713637210106326,
+      0.0797079539888488,
+      0.0779897528635233,
+      0.07292481136445701,
+      0.07518880430458562,
+      0.07739297163218295,
+      0.07235670391026376,
+      0.07710667339111976
+    ],
+    "requant_note": "numpy replica of ggml quantize_iq4_nl (ntry 7, no imatrix) applied to our float64 head means",
+    "blocks_equal_of_4": [
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      },
+      {
+        "mean": 0,
+        "mean_kept": 0,
+        "mean_drop": 0
+      }
+    ]
+  },
+  "runtime_patch": {
+    "sha256": "df4d41fb1ec606bf89fffb0d2b5e6b964cbd4adb681b5f5a9f7b8fdd0b11af71",
+    "executed": false,
+    "method": "ast + string analysis only",
+    "files_modified_by_patch": [
+      "src/models/qwen4exp.cpp",
+      "tools/perplexity/perplexity.cpp"
+    ],
+    "anchor_counts_in_our_qwen4exp_cpp": {
+      "LOADER": 1,
+      "GATHER": 1,
+      "HELPERS_ANCHOR": 1
+    },
+    "anchor_lines": {
+      "LOADER": 209,
+      "GATHER": 1376,
+      "HELPERS_ANCHOR": 9
+    },
+    "perplexity_anchor_counts": {
+      "kld_sort": 1,
+      "tokenize": 2
+    },
+    "our_gather_layout_token_major_head_minor": true,
+    "patch_head_index": "i % n_heads over the flat idx vector -> head (consistent with idx[i*n_heads + h])",
+    "packed_mode_condition": "ple->ne[1] < hash_rows",
+    "missing_bucket_packed": "row = head (packed rows 0..15 are the head fallbacks)",
+    "missing_bucket_unpacked": "row = table_rows - n_heads + head",
+    "kept_bucket_packed": "row = n_heads + prefix[row/64] + popcount(word & (bit-1))",
+    "kept_bucket_unpacked": "row unchanged",
+    "mask_env": "QWEN4_PLE_ROW_MASK (no mask -> patch inactive, stock behaviour)",
+    "other_env": [
+      "QWEN4_PLE_CHAT_KL (perplexity: parse special tokens)",
+      "QWEN4_PLE_TOKEN_KL (perplexity: dump per-token KL)"
+    ],
+    "cxx": "std::popcount replaced by __builtin_popcountll; adds #include <fstream>",
+    "stock_table_unpacked_mode": {
+      "loader_accepts": true,
+      "fallback_rows": [
+        160003568,
+        160003569,
+        160003570,
+        160003571,
+        160003572,
+        160003573,
+        160003574,
+        160003575,
+        160003576,
+        160003577,
+        160003578,
+        160003579,
+        160003580,
+        160003581,
+        160003582,
+        160003583
+      ],
+      "fallback_rows_are_converter_padding": true,
+      "fallback_row_norms": [
+        0.14339999854564667,
+        0.14730000495910645,
+        0.13539999723434448,
+        0.149399995803833,
+        0.1526000052690506,
+        0.15039999783039093,
+        0.15850000083446503,
+        0.14259999990463257,
+        0.14820000529289246,
+        0.14630000293254852,
+        0.14740000665187836,
+        0.1468999981880188,
+        0.1388999968767166,
+        0.1404999941587448,
+        0.13330000638961792,
+        0.14259999990463257
+      ],
+      "fallback_rows_cos_to_head_mean": [
+        -0.007860942431106943,
+        -0.015705469589254763,
+        0.08380169332497503,
+        0.02853795674738059,
+        -0.08745886507581078,
+        -0.03146502030419375,
+        0.10330918057781785,
+        0.052951808481892716,
+        0.1651756411404194,
+        0.046307380633574736,
+        -0.09916923410720384,
+        -0.00492454582025338,
+        0.07014052883402679,
+        -0.05773312273297605,
+        -0.1307092454789907,
+        0.007536208915394745
+      ],
+      "consequence": "on our stock 160,003,584-row table the mask alone would be accepted in unpacked mode and missing buckets would read converter padding rows, not head means"
+    }
+  },
+  "main_decoder": {
+    "unsloth_revision_named_by_ple25": "00b08184c5b2e4e98cb4c306ac95f86375950aa4",
+    "our_shard1": "/data/repos/qwen4-research/models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    "our_shard1_note": "identical to unsloth main (sha d37d1909\u2026)",
+    "headers_equal": true,
+    "kv_keys_differing": [],
+    "tensors_compared": 911,
+    "windows_compared": 2205,
+    "tensors_with_differing_windows": [
+      "blk.40.attn_k.weight",
+      "blk.40.attn_k_norm.weight",
+      "blk.40.attn_output.weight",
+      "blk.40.attn_q.weight",
+      "blk.40.attn_q_norm.weight",
+      "blk.40.attn_v.weight",
+      "blk.40.ffn_down_exps.weight",
+      "blk.40.ffn_down_shexp.weight",
+      "blk.40.ffn_gate_exps.weight",
+      "blk.40.ffn_gate_inp.weight",
+      "blk.40.ffn_gate_inp_shexp.weight",
+      "blk.40.ffn_gate_shexp.weight",
+      "blk.40.ffn_up_exps.weight",
+      "blk.40.ffn_up_shexp.weight",
+      "blk.40.hc_attn_down_inject.weight",
+      "blk.40.hc_attn_norm.weight",
+      "blk.40.hc_attn_up.weight",
+      "blk.40.hc_ffn_down_inject.weight",
+      "blk.40.hc_ffn_norm.weight",
+      "blk.40.hc_ffn_up.weight",
+      "blk.40.indexer.k_norm.weight",
+      "blk.40.indexer.k_proj.weight",
+      "blk.40.indexer.q_norm.weight",
+      "blk.40.indexer.q_proj.weight",
+      "blk.40.nextn.eh_proj.weight",
+      "blk.40.nextn.enorm.weight",
+      "blk.40.nextn.hc_head_down.weight",
+      "blk.40.nextn.hc_head_norm.weight",
+      "blk.40.nextn.hc_head_up.weight",
+      "blk.40.nextn.hnorm.weight"
+    ],
+    "differing_windows": {
+      "blk.40.attn_k.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.attn_k_norm.weight": [
+        "all"
+      ],
+      "blk.40.attn_output.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.attn_q.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.attn_q_norm.weight": [
+        "all"
+      ],
+      "blk.40.attn_v.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_down_exps.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_down_shexp.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_gate_exps.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_gate_inp.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_gate_inp_shexp.weight": [
+        "all"
+      ],
+      "blk.40.ffn_gate_shexp.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_up_exps.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.ffn_up_shexp.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.hc_attn_down_inject.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.hc_attn_norm.weight": [
+        "all"
+      ],
+      "blk.40.hc_attn_up.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.hc_ffn_down_inject.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.hc_ffn_norm.weight": [
+        "all"
+      ],
+      "blk.40.hc_ffn_up.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.indexer.k_norm.weight": [
+        "all"
+      ],
+      "blk.40.indexer.k_proj.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.indexer.q_norm.weight": [
+        "all"
+      ],
+      "blk.40.indexer.q_proj.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.nextn.eh_proj.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.nextn.enorm.weight": [
+        "all"
+      ],
+      "blk.40.nextn.hc_head_down.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.nextn.hc_head_norm.weight": [
+        "all"
+      ],
+      "blk.40.nextn.hc_head_up.weight": [
+        "start",
+        "mid",
+        "end"
+      ],
+      "blk.40.nextn.hnorm.weight": [
+        "all"
+      ]
+    },
+    "differing_tensor_blocks": [
+      "blk.40"
+    ],
+    "differing_types": {
+      "Q5_K": 17,
+      "F32": 11,
+      "BF16": 2
+    },
+    "caveat": "windows are 16 KiB at start/mid/end of each tensor; a tensor whose three windows match could still differ elsewhere (bounded check, not a full-shard hash)"
+  },
+  "llama_cpp": {
+    "ours": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "ple25_pinned": "0a069810e605f3d5486bfea489164dba46647614",
+    "compare": {
+      "ahead_by": 0,
+      "base": "2026-12-10T03:05:52Z",
+      "behind_by": 146,
+      "files": 0,
+      "merge_base": "0a069810e605f3d5486bfea489164dba46647614",
+      "status": "behind",
+      "total_commits": 0
+    },
+    "ple25_commit": {
+      "date": "2026-12-05T07:45:20Z",
+      "msg": "qwen4exp : normalize the MTP hidden input over the full hc*n_embd width (#33778)",
+      "sha": "0a069810e605f3d5486bfea489164dba46647614"
+    },
+    "relation": "PLE25's pinned commit is an ancestor of ours (merge base = 0a069810; ours is 146 commits ahead)"
+  }
+}

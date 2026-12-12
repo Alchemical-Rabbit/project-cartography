@@ -1,0 +1,152 @@
+{
+ "schema": "mri.engram_census/1",
+ "census_version": "engram-census/1.0",
+ "section": "addressing",
+ "census_class": "verified_static_fact",
+ "evidence_class": "static_checkpoint_parameter",
+ "sources": [
+  {
+   "path": "engram_census/results/address_verification.json",
+   "sha256": "0c2c2e1f3fd6a6ce3bbadd6a0a218b2c33802950f1b1d6a0d7c0e397aa3924ab"
+  }
+ ],
+ "data": {
+  "scalar_vs_vectorised": {
+   "assays": {
+    "positions": 39306,
+    "sequences": 150,
+    "rows_equal": true
+   },
+   "historical": {
+    "positions": 37168,
+    "sequences": 150,
+    "rows_equal": true
+   },
+   "reference": {
+    "positions": 97172,
+    "sequences": 150,
+    "rows_equal": true
+   },
+   "edge_cases": {
+    "positions": 15,
+    "sequences": 6,
+    "rows_equal": true
+   }
+  },
+  "native_fixtures": {
+   "snapshot_files": 829,
+   "distinct_prefix_positions": 6445,
+   "census_rows_min_cos": 0.9999985126608539,
+   "census_rows_median_1_minus_cos": 4.218847493575595e-15,
+   "per_stream_min_cos": [
+    0.9999985126640948,
+    0.9999985126614589,
+    0.9999985126608539,
+    0.9999985126654375
+   ],
+   "shifted_control_median_cos": 0.21379768611385755,
+   "shifted_control_max_cos": 0.8823975589367458,
+   "snapshot_tapes_joined_to_historical_store_by_exact_prefix": 816,
+   "note": "snapshots are Phase IV/V/VI prefixes; a join means the snapshot's full token tape is an exact prefix of an archived historical sequence"
+  },
+  "enumeration": {
+   "assays": {
+    "store": "assays",
+    "positions": 13556868,
+    "lookup_events": 216909888,
+    "distinct_exact_prefixes": 9155054,
+    "rows_within_head_bounds": true,
+    "eos_in_corpus": 0,
+    "positions_with_cut_context": 27904
+   },
+   "historical": {
+    "store": "historical",
+    "positions": 1337303,
+    "lookup_events": 21396848,
+    "distinct_exact_prefixes": 655626,
+    "rows_within_head_bounds": true,
+    "eos_in_corpus": 0,
+    "positions_with_cut_context": 4651
+   },
+   "reference": {
+    "store": "reference",
+    "positions": 584892,
+    "lookup_events": 9358272,
+    "distinct_exact_prefixes": 584107,
+    "rows_within_head_bounds": true,
+    "eos_in_corpus": 0,
+    "positions_with_cut_context": 197
+   }
+  },
+  "addressing": {
+   "multipliers": [
+    23703573157769,
+    20109073645365,
+    8052911324071
+   ],
+   "head_offsets": [
+    0,
+    10000019,
+    20000098,
+    30000201,
+    40000322,
+    50000461,
+    60000602,
+    70000771,
+    80000960,
+    90001183,
+    100001412,
+    110001659,
+    120001912,
+    130002173,
+    140002444,
+    150002747
+   ],
+   "head_sizes": [
+    10000019,
+    10000079,
+    10000103,
+    10000121,
+    10000139,
+    10000141,
+    10000169,
+    10000189,
+    10000223,
+    10000229,
+    10000247,
+    10000253,
+    10000261,
+    10000271,
+    10000303,
+    10000339
+   ],
+   "hash_rows": 160003086,
+   "table_rows": 160003584,
+   "padding_rows": 498,
+   "eos_token": 248044,
+   "orders": {
+    "bigram_heads": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "trigram_heads": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  "all_ok": true
+ }
+}

@@ -1,0 +1,20 @@
+assays:all                         seen_dev=0.980 | full25: ph=0.985 task=0.985 cross=0.485 rnd=0.256 ple25=0.278 all16 ph=0.972 ple=0.021 | obs25: ph=0.972 task=0.980 rnd=0.251
+assays:list_state                  seen_dev=0.800 | full25: ph=0.850 task=0.849 cross=0.512 rnd=0.253 ple25=0.336 all16 ph=0.740 ple=0.068 | obs25: ph=0.728 task=0.800 rnd=0.204
+assays:variable_tracing            seen_dev=1.000 | full25: ph=1.000 task=1.000 cross=0.784 rnd=0.252 ple25=0.454 all16 ph=1.000 ple=0.169 | obs25: ph=0.999 task=1.000 rnd=0.252
+assays:kv_lookup                   seen_dev=0.998 | full25: ph=0.999 task=0.999 cross=0.502 rnd=0.256 ple25=0.262 all16 ph=0.996 ple=0.007 | obs25: ph=0.996 task=0.998 rnd=0.256
+assays:induction                   seen_dev=0.081 | full25: ph=0.312 task=0.312 cross=0.252 rnd=0.249 ple25=0.246 all16 ph=0.012 ple=0.000 | obs25: ph=0.006 task=0.081 rnd=0.025
+assays:bracket_closure             seen_dev=0.545 | full25: ph=0.674 task=0.657 cross=0.407 rnd=0.258 ple25=0.279 all16 ph=0.378 ple=0.000 | obs25: ph=0.306 task=0.545 rnd=0.151
+historical:all                     seen_dev=0.849 | full25: ph=0.890 task=0.887 cross=0.416 rnd=0.250 ple25=0.425 all16 ph=0.800 ple=0.113 | obs25: ph=0.817 task=0.849 rnd=0.214
+historical:viv_p7o_collections     seen_dev=0.946 | full25: ph=0.962 task=0.959 cross=0.614 rnd=0.247 ple25=0.371 all16 ph=0.930 ple=0.047 | obs25: ph=0.931 task=0.946 rnd=0.235
+historical:viv_p8_membership       seen_dev=0.839 | full25: ph=0.884 task=0.881 cross=0.474 rnd=0.251 ple25=0.448 all16 ph=0.804 ple=0.166 | obs25: ph=0.828 task=0.839 rnd=0.213
+historical:viv_p3_math             seen_dev=0.570 | full25: ph=0.732 task=0.677 cross=0.632 rnd=0.251 ple25=0.463 all16 ph=0.509 ple=0.144 | obs25: ph=0.559 task=0.570 rnd=0.163
+reference:all                      seen_dev=0.425 | full25: ph=0.566 task=0.562 cross=0.329 rnd=0.250 ple25=0.512 all16 ph=0.293 ple=0.235 | obs25: ph=0.357 task=0.368 rnd=0.108
+reference:ref_prose                seen_dev=0.351 | full25: ph=0.515 task=0.509 cross=0.346 rnd=0.249 ple25=0.684 all16 ph=0.221 ple=0.412 | obs25: ph=0.292 task=0.321 rnd=0.091
+reference:ref_python               seen_dev=0.388 | full25: ph=0.562 task=0.539 cross=0.400 rnd=0.249 ple25=0.324 all16 ph=0.276 ple=0.029 | obs25: ph=0.356 task=0.388 rnd=0.107
+reference:ref_javascript           seen_dev=0.579 | full25: ph=0.702 task=0.684 cross=0.414 rnd=0.252 ple25=0.287 all16 ph=0.498 ple=0.015 | obs25: ph=0.527 task=0.579 rnd=0.155
+assays:content_only                seen_dev=0.973 | full25: ph=0.980 task=0.980 cross=0.402 rnd=0.254 ple25=0.266 all16 ph=0.964 ple=0.004 | obs25: ph=0.963 task=0.973 rnd=0.248
+historical:content_only            seen_dev=0.842 | full25: ph=0.884 task=0.881 cross=0.393 rnd=0.249 ple25=0.408 all16 ph=0.791 ple=0.089 | obs25: ph=0.808 task=0.842 rnd=0.211
+
+real	5m51.617s
+user	5m49.459s
+sys	0m2.559s

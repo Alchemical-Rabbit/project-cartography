@@ -1,0 +1,229 @@
+{
+ "schema": "mri.engram_census/1",
+ "census_version": "engram-census/1.0",
+ "section": "table_head_stats",
+ "census_class": "verified_static_fact",
+ "evidence_class": "static_checkpoint_parameter",
+ "sources": [
+  {
+   "path": "engram_census/results/table_head_stats.json",
+   "sha256": "8ba75dc0cbf4b403fcb4ad94f0ee717525d5f00177794f89c48e98564c86775d"
+  }
+ ],
+ "data": {
+  "table": {
+   "rows": 160003584,
+   "hash_rows": 160003086,
+   "type": "IQ4_NL",
+   "row_dim": 128,
+   "source": "/data/repos/qwen4-research/models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf"
+  },
+  "per_head": {
+   "0": {
+    "rows": 10000019,
+    "retained_ple25": 2500040,
+    "omitted_ple25": 7499979,
+    "mean_row_norm": 2.780178279169953,
+    "rms_row_norm": 2.7901584460826743,
+    "norm_of_head_mean": 0.3516129478936381,
+    "head_mean_norm_over_mean_row_norm": 0.12647136715225876,
+    "mean_row_norm_retained": 2.781841517049949,
+    "mean_row_norm_omitted": 2.779623856120301,
+    "per_dim_variance_mean": 0.05985431632109435
+   },
+   "1": {
+    "rows": 10000079,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500045,
+    "mean_row_norm": 2.7797520683832433,
+    "rms_row_norm": 2.7897115225894487,
+    "norm_of_head_mean": 0.350298951131898,
+    "head_mean_norm_over_mean_row_norm": 0.1260180557525904,
+    "mean_row_norm_retained": 2.7813556687536702,
+    "mean_row_norm_omitted": 2.7792175308640044,
+    "per_dim_variance_mean": 0.05984203925065924
+   },
+   "2": {
+    "rows": 10000103,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500069,
+    "mean_row_norm": 2.779533074760288,
+    "rms_row_norm": 2.789445553743709,
+    "norm_of_head_mean": 0.35172839494184843,
+    "head_mean_norm_over_mean_row_norm": 0.1265422592505693,
+    "mean_row_norm_retained": 2.7808819026634013,
+    "mean_row_norm_omitted": 2.779083463480988,
+    "per_dim_variance_mean": 0.0598226065115015
+   },
+   "3": {
+    "rows": 10000121,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500087,
+    "mean_row_norm": 2.7783791136541853,
+    "rms_row_norm": 2.7883752187871655,
+    "norm_of_head_mean": 0.34350874672800774,
+    "head_mean_norm_over_mean_row_norm": 0.1236363839045052,
+    "mean_row_norm_retained": 2.7803927142948477,
+    "mean_row_norm_omitted": 2.777707912098246,
+    "per_dim_variance_mean": 0.05982061016912348
+   },
+   "4": {
+    "rows": 10000139,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500105,
+    "mean_row_norm": 2.7800356439410536,
+    "rms_row_norm": 2.7899781281315454,
+    "norm_of_head_mean": 0.34921908893019615,
+    "head_mean_norm_over_mean_row_norm": 0.12561676670991662,
+    "mean_row_norm_retained": 2.781408012544936,
+    "mean_row_norm_omitted": 2.77957818792274,
+    "per_dim_variance_mean": 0.05985956236999375
+   },
+   "5": {
+    "rows": 10000141,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500107,
+    "mean_row_norm": 2.780569663003652,
+    "rms_row_norm": 2.7905106567990448,
+    "norm_of_head_mean": 0.3622406837552138,
+    "head_mean_norm_over_mean_row_norm": 0.1302757088142546,
+    "mean_row_norm_retained": 2.7819806686824577,
+    "mean_row_norm_omitted": 2.7800993280909365,
+    "per_dim_variance_mean": 0.05981040166188853
+   },
+   "6": {
+    "rows": 10000169,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500135,
+    "mean_row_norm": 2.780879152717502,
+    "rms_row_norm": 2.790810446276447,
+    "norm_of_head_mean": 0.35728208707177117,
+    "head_mean_norm_over_mean_row_norm": 0.12847810618545996,
+    "mean_row_norm_retained": 2.782006823894973,
+    "mean_row_norm_omitted": 2.7805032639789,
+    "per_dim_variance_mean": 0.059851347322526935
+   },
+   "7": {
+    "rows": 10000189,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500155,
+    "mean_row_norm": 2.7790927196793427,
+    "rms_row_norm": 2.7890155633519615,
+    "norm_of_head_mean": 0.34749818498574475,
+    "head_mean_norm_over_mean_row_norm": 0.12504015520066555,
+    "mean_row_norm_retained": 2.780748100174885,
+    "mean_row_norm_omitted": 2.778540930080089,
+    "per_dim_variance_mean": 0.05982697518774373
+   },
+   "8": {
+    "rows": 10000223,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500189,
+    "mean_row_norm": 2.7820920838301446,
+    "rms_row_norm": 2.789160669758804,
+    "norm_of_head_mean": 0.4139236457407601,
+    "head_mean_norm_over_mean_row_norm": 0.14878143255808618,
+    "mean_row_norm_retained": 2.7802544228208874,
+    "mean_row_norm_omitted": 2.7827046303944534,
+    "per_dim_variance_mean": 0.05943815982192794
+   },
+   "9": {
+    "rows": 10000229,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500195,
+    "mean_row_norm": 2.7806522861313647,
+    "rms_row_norm": 2.7877118316671536,
+    "norm_of_head_mean": 0.409379759853008,
+    "head_mean_norm_over_mean_row_norm": 0.14722436238964828,
+    "mean_row_norm_retained": 2.7788226409401324,
+    "mean_row_norm_omitted": 2.7812621602994376,
+    "per_dim_variance_mean": 0.059404261473597716
+   },
+   "10": {
+    "rows": 10000247,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500213,
+    "mean_row_norm": 2.778475058779121,
+    "rms_row_norm": 2.785521707701389,
+    "norm_of_head_mean": 0.4041748337308659,
+    "head_mean_norm_over_mean_row_norm": 0.14546642499229875,
+    "mean_row_norm_retained": 2.776697305191147,
+    "mean_row_norm_omitted": 2.779067634538444,
+    "per_dim_variance_mean": 0.05934198349871014
+   },
+   "11": {
+    "rows": 10000253,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500219,
+    "mean_row_norm": 2.781264428000966,
+    "rms_row_norm": 2.7883324749418,
+    "norm_of_head_mean": 0.41480186518942086,
+    "head_mean_norm_over_mean_row_norm": 0.14914146997794084,
+    "mean_row_norm_retained": 2.7795108548265874,
+    "mean_row_norm_omitted": 2.7818489432741114,
+    "per_dim_variance_mean": 0.059396385964306436
+   },
+   "12": {
+    "rows": 10000261,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500227,
+    "mean_row_norm": 2.778639925174889,
+    "rms_row_norm": 2.78570219573454,
+    "norm_of_head_mean": 0.40156624707802674,
+    "head_mean_norm_over_mean_row_norm": 0.14451899414522087,
+    "mean_row_norm_retained": 2.7771543195547213,
+    "mean_row_norm_omitted": 2.7791351187951627,
+    "per_dim_variance_mean": 0.05936625994147299
+   },
+   "13": {
+    "rows": 10000271,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500237,
+    "mean_row_norm": 2.782287299706885,
+    "rms_row_norm": 2.789359309985684,
+    "norm_of_head_mean": 0.41690095136668914,
+    "head_mean_norm_over_mean_row_norm": 0.14984108629278142,
+    "mean_row_norm_retained": 2.780634422330452,
+    "mean_row_norm_omitted": 2.7828382489154113,
+    "per_dim_variance_mean": 0.05942749185104811
+   },
+   "14": {
+    "rows": 10000303,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500269,
+    "mean_row_norm": 2.7817449906389338,
+    "rms_row_norm": 2.7888127222992347,
+    "norm_of_head_mean": 0.42079544659508644,
+    "head_mean_norm_over_mean_row_norm": 0.1512703170172456,
+    "mean_row_norm_retained": 2.7799261421554036,
+    "mean_row_norm_omitted": 2.782351259967364,
+    "per_dim_variance_mean": 0.059378184313778934
+   },
+   "15": {
+    "rows": 10000339,
+    "retained_ple25": 2500034,
+    "omitted_ple25": 7500305,
+    "mean_row_norm": 2.7809587648027203,
+    "rms_row_norm": 2.788034954550483,
+    "norm_of_head_mean": 0.41117974940348295,
+    "head_mean_norm_over_mean_row_norm": 0.14785539239473472,
+    "mean_row_norm_retained": 2.779371856564838,
+    "mean_row_norm_omitted": 2.7814877198984918,
+    "per_dim_variance_mean": 0.05940679782387888
+   },
+   "padding": {
+    "rows": 498,
+    "retained_ple25": 0,
+    "omitted_ple25": 498,
+    "mean_row_norm": 0.14680405507606195,
+    "rms_row_norm": 0.147050050662911,
+    "norm_of_head_mean": 0.006083554732119801,
+    "head_mean_norm_over_mean_row_norm": 0.04143996382775528,
+    "mean_row_norm_retained": 0.0,
+    "mean_row_norm_omitted": 0.14680405507606195,
+    "per_dim_variance_mean": 0.00016864615438895304
+   }
+  },
+  "method": "full streaming pass, 1M-row blocks, float64 accumulation"
+ }
+}

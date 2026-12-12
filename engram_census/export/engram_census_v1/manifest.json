@@ -1,0 +1,176 @@
+{
+ "schema": "mri.engram_census/1",
+ "census_version": "engram-census/1.0",
+ "files": [
+  {
+   "file": "corpora.json",
+   "section": "corpora",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "5f35d4e396efdda03cb861d907e6ccc489501eb61987b9de1bf06add8d0c823e",
+   "bytes": 19478
+  },
+  {
+   "file": "addressing.json",
+   "section": "addressing",
+   "census_class": "verified_static_fact",
+   "evidence_class": "static_checkpoint_parameter",
+   "sha256": "5c184a5e599c1c07c85a0de1a02bce00babebce571a4b74824379a06c078d6f2",
+   "bytes": 3114
+  },
+  {
+   "file": "table_head_stats.json",
+   "section": "table_head_stats",
+   "census_class": "verified_static_fact",
+   "evidence_class": "static_checkpoint_parameter",
+   "sha256": "741f0bf1f834a99e6390124a1feb5573987844db1e6721fdd46aa4da7ac8ca8c",
+   "bytes": 8031
+  },
+  {
+   "file": "per_head_and_concentration.json",
+   "section": "per_head_and_concentration",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "ffca0bb6e9acf80c0e985d12a8ecf658f8745d14082babab1c65b8ef83f9d28d",
+   "bytes": 367750
+  },
+  {
+   "file": "frequency_curves.json",
+   "section": "frequency_curves",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "391d3d42128a4781f449ab4fcb65be87fcf70de8fa169699e08f2989f83cd64b",
+   "bytes": 357903
+  },
+  {
+   "file": "scaffold_attribution.json",
+   "section": "scaffold_attribution",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "2635ab333a09f71b231aae9055805fdb5aed96e931ce827a18f9ff3ebd702a8c",
+   "bytes": 23527
+  },
+  {
+   "file": "collisions.json",
+   "section": "collisions",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "cecdb018a942d26e2e152bd17341bcb54d2e6b9494a2f70a6bac1d1781f871cc",
+   "bytes": 42046
+  },
+  {
+   "file": "overlap_matrices.json",
+   "section": "overlap_matrices",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "cca6927effcf7a1a4970f24c5be324eb028acd2b65c662144ac7df7ad4fa5155",
+   "bytes": 794738
+  },
+  {
+   "file": "minimal_pairs.json",
+   "section": "minimal_pairs",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "566368f369149042ae85694ec1fbf4e9e5809606f3d666b28b19850c56f7bb58",
+   "bytes": 57946
+  },
+  {
+   "file": "surface_forms.json",
+   "section": "surface_forms",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "37acec556b71741e7606229ad5c620ba49b234d94ed10219e3d7b6a8ab904f83",
+   "bytes": 38493
+  },
+  {
+   "file": "row_geometry.json",
+   "section": "row_geometry",
+   "census_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "sha256": "f8b5238095802dfdff11e6585874cc3bcf595e00ce993ed7ad383b402b44f305",
+   "bytes": 12997
+  },
+  {
+   "file": "projected_values.json",
+   "section": "projected_values",
+   "census_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "sha256": "56e01bd62823353728e1f4a7a841acafc4cc265b3d95184d6a53cd55d8af247e",
+   "bytes": 16268
+  },
+  {
+   "file": "replacement_diagnostics.json",
+   "section": "replacement_diagnostics",
+   "census_class": "hypothetical_replacement_diagnostic",
+   "evidence_class": "exploratory_interpretation",
+   "sha256": "7fe4c83dd3984d96a337fda81974e5740da51f2d77d52b7477f25902f79640bd",
+   "bytes": 127233
+  },
+  {
+   "file": "ple25_verification.json",
+   "section": "ple25_verification",
+   "census_class": "verified_static_fact",
+   "evidence_class": "static_checkpoint_parameter",
+   "sha256": "e6f7089bbda3f23a3a82860d0eb2c7b3a0e06ce7ca1dd593a0f358f27e510a74",
+   "bytes": 37452
+  },
+  {
+   "file": "ple25_coverage.json",
+   "section": "ple25_coverage",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "93e0be410dbd79a5793c17bb4f16607ccc8af022c299f77be27995413cb63ca1",
+   "bytes": 113023
+  },
+  {
+   "file": "retention_simulation.json",
+   "section": "retention_simulation",
+   "census_class": "measured_distribution",
+   "evidence_class": "descriptive_statistic",
+   "sha256": "1bb2b23af8239f4cf468a83473355a245b176d86ff41c019be78c0ab137c2666",
+   "bytes": 244896
+  },
+  {
+   "file": "logebo_static_check.json",
+   "section": "logebo_static_check",
+   "census_class": "reconstructed_static_value",
+   "evidence_class": "reconstructed_computation",
+   "sha256": "53dba57dade146c73d6775b1139a7e901dd11363b13988057d737e9d2c246cbe",
+   "bytes": 3842
+  },
+  {
+   "file": "future_experiments.json",
+   "section": "future_experiments",
+   "census_class": "proposed_experiment",
+   "evidence_class": "proposed_experiment",
+   "sha256": "2d6591b2bce91157c4b9de2e16f47ae85ab49ffb7a9cd1ae91e80433b0accb8a",
+   "bytes": 149506
+  }
+ ],
+ "evidence_class_mapping": {
+  "verified_static_fact": "static_checkpoint_parameter",
+  "measured_distribution": "descriptive_statistic",
+  "reconstructed_static_value": "reconstructed_computation",
+  "hypothetical_replacement_diagnostic": "exploratory_interpretation",
+  "proposed_experiment": "proposed_experiment",
+  "oracle_label": "oracle_ground_truth"
+ },
+ "implementation_sha256": {
+  "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+  "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+  "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+ },
+ "provenance": {
+  "script": "engram_census/scripts/mri_export.py",
+  "script_sha256": "e3177117b0995e459142569f0be99a46642db46b6badfd4b84f6ed9b429d01f4",
+  "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+  "utc": "2026-12-12T03:01:39.166187+00:00",
+  "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+  "numpy": "2.5.5",
+  "python": "3.13.12",
+  "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+  "gpu_used": false,
+  "model_inference_used": false
+ },
+ "mri_repository_modified": false
+}

@@ -1,0 +1,1214 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/access_stats.py",
+    "script_sha256": "a888e5a2815f29622191877236bc9d445d15322f5d6a905453c862610a3e9ce6",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:23:44.218125+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "groups": {
+    "assays:all": {
+      "group": "assays:all",
+      "per_head": {
+        "0": {
+          "distinct_rows": 20081,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 13,
+          "lookup_share_at_collided_rows": 0.0006733856226969238,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.17488806541587,
+          "observed_collided_contexts": 13
+        },
+        "1": {
+          "distinct_rows": 20068,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 26,
+          "lookup_share_at_collided_rows": 0.0013832841036735034,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.174767097440053,
+          "observed_collided_contexts": 26
+        },
+        "2": {
+          "distinct_rows": 20080,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 14,
+          "lookup_share_at_collided_rows": 0.0013441157647916908,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.174718711514288,
+          "observed_collided_contexts": 14
+        },
+        "3": {
+          "distinct_rows": 20079,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 15,
+          "lookup_share_at_collided_rows": 0.002951197872546963,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.174682421289617,
+          "observed_collided_contexts": 15
+        },
+        "4": {
+          "distinct_rows": 20070,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 24,
+          "lookup_share_at_collided_rows": 0.002558334270127879,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.17464613222546,
+          "observed_collided_contexts": 24
+        },
+        "5": {
+          "distinct_rows": 20081,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 13,
+          "lookup_share_at_collided_rows": 0.0001407404719143094,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.174642100231722,
+          "observed_collided_contexts": 13
+        },
+        "6": {
+          "distinct_rows": 20078,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 16,
+          "lookup_share_at_collided_rows": 0.0006191695604028895,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.174585649812798,
+          "observed_collided_contexts": 16
+        },
+        "7": {
+          "distinct_rows": 20078,
+          "distinct_contexts": 20094,
+          "rows_with_multiple_contexts": 16,
+          "lookup_share_at_collided_rows": 0.0004653729755279759,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 20.174545328518434,
+          "observed_collided_contexts": 16
+        },
+        "8": {
+          "distinct_rows": 50466,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 135,
+          "lookup_share_at_collided_rows": 0.0026315812767373705,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80455120530678,
+          "observed_collided_contexts": 135
+        },
+        "9": {
+          "distinct_rows": 50476,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 125,
+          "lookup_share_at_collided_rows": 0.0037362612072345913,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80447465277393,
+          "observed_collided_contexts": 125
+        },
+        "10": {
+          "distinct_rows": 50483,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 118,
+          "lookup_share_at_collided_rows": 0.0016489059272392413,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80424499837682,
+          "observed_collided_contexts": 118
+        },
+        "11": {
+          "distinct_rows": 50480,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 121,
+          "lookup_share_at_collided_rows": 0.0029815146094215863,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80416844761203,
+          "observed_collided_contexts": 121
+        },
+        "12": {
+          "distinct_rows": 50477,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 124,
+          "lookup_share_at_collided_rows": 0.0060852550898924445,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80406637857232,
+          "observed_collided_contexts": 124
+        },
+        "13": {
+          "distinct_rows": 50457,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 144,
+          "lookup_share_at_collided_rows": 0.0037293274523289596,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80393879407347,
+          "observed_collided_contexts": 144
+        },
+        "14": {
+          "distinct_rows": 50481,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 120,
+          "lookup_share_at_collided_rows": 0.0038951474632636387,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80353052302962,
+          "observed_collided_contexts": 120
+        },
+        "15": {
+          "distinct_rows": 50482,
+          "distinct_contexts": 50601,
+          "rows_with_multiple_contexts": 119,
+          "lookup_share_at_collided_rows": 0.0038100245572945017,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 127.80307122060185,
+          "observed_collided_contexts": 119
+        }
+      }
+    },
+    "historical:all": {
+      "group": "historical:all",
+      "per_head": {
+        "0": {
+          "distinct_rows": 49247,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 120,
+          "lookup_share_at_collided_rows": 0.0032715098971586843,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 121.65945491150342,
+          "observed_collided_contexts": 121
+        },
+        "1": {
+          "distinct_rows": 49241,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 126,
+          "lookup_share_at_collided_rows": 0.002345766067974124,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 121.65872616097477,
+          "observed_collided_contexts": 127
+        },
+        "2": {
+          "distinct_rows": 49254,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 114,
+          "lookup_share_at_collided_rows": 0.0054550090742337375,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 121.65843466277875,
+          "observed_collided_contexts": 114
+        },
+        "3": {
+          "distinct_rows": 49261,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 107,
+          "lookup_share_at_collided_rows": 0.006074165690198856,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 121.6582160410835,
+          "observed_collided_contexts": 107
+        },
+        "4": {
+          "distinct_rows": 49252,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 116,
+          "lookup_share_at_collided_rows": 0.004295212079835311,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 121.65799741906812,
+          "observed_collided_contexts": 116
+        },
+        "5": {
+          "distinct_rows": 49235,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 132,
+          "lookup_share_at_collided_rows": 0.0055006232693712645,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 121.6579731282618,
+          "observed_collided_contexts": 133
+        },
+        "6": {
+          "distinct_rows": 49266,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 102,
+          "lookup_share_at_collided_rows": 0.003047177789924946,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 121.65763305104338,
+          "observed_collided_contexts": 102
+        },
+        "7": {
+          "distinct_rows": 49245,
+          "distinct_contexts": 49368,
+          "rows_with_multiple_contexts": 123,
+          "lookup_share_at_collided_rows": 0.002784709224461472,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 121.65739014102292,
+          "observed_collided_contexts": 123
+        },
+        "8": {
+          "distinct_rows": 119228,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 697,
+          "lookup_share_at_collided_rows": 0.012215631012567832,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2541299971053,
+          "observed_collided_contexts": 700
+        },
+        "9": {
+          "distinct_rows": 119236,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 690,
+          "lookup_share_at_collided_rows": 0.00962833404247205,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2537019686133,
+          "observed_collided_contexts": 692
+        },
+        "10": {
+          "distinct_rows": 119238,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 689,
+          "lookup_share_at_collided_rows": 0.01142074757926962,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2524178876338,
+          "observed_collided_contexts": 690
+        },
+        "11": {
+          "distinct_rows": 119242,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 685,
+          "lookup_share_at_collided_rows": 0.006857832518135381,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2519898617757,
+          "observed_collided_contexts": 686
+        },
+        "12": {
+          "distinct_rows": 119192,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 735,
+          "lookup_share_at_collided_rows": 0.00721078170018313,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2514191608498,
+          "observed_collided_contexts": 736
+        },
+        "13": {
+          "distinct_rows": 119203,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 723,
+          "lookup_share_at_collided_rows": 0.00909666694832809,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2507057864714,
+          "observed_collided_contexts": 725
+        },
+        "14": {
+          "distinct_rows": 119245,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 683,
+          "lookup_share_at_collided_rows": 0.008810269624759684,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 716.2484229973343,
+          "observed_collided_contexts": 683
+        },
+        "15": {
+          "distinct_rows": 119221,
+          "distinct_contexts": 119928,
+          "rows_with_multiple_contexts": 704,
+          "lookup_share_at_collided_rows": 0.010980308875400713,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 716.2458548763243,
+          "observed_collided_contexts": 707
+        }
+      }
+    },
+    "reference:all": {
+      "group": "reference:all",
+      "per_head": {
+        "0": {
+          "distinct_rows": 193701,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1934,
+          "lookup_share_at_collided_rows": 0.016873200522489622,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 1901.5018572266563,
+          "observed_collided_contexts": 1948
+        },
+        "1": {
+          "distinct_rows": 193751,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1881,
+          "lookup_share_at_collided_rows": 0.016556902812826985,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 1901.49052246692,
+          "observed_collided_contexts": 1898
+        },
+        "2": {
+          "distinct_rows": 193725,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1910,
+          "lookup_share_at_collided_rows": 0.020911552902074228,
+          "max_contexts_per_row": 4,
+          "expected_collided_contexts_uniform_hash": 1901.485988601431,
+          "observed_collided_contexts": 1924
+        },
+        "3": {
+          "distinct_rows": 193717,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1923,
+          "lookup_share_at_collided_rows": 0.017039043105393815,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 1901.4825882166333,
+          "observed_collided_contexts": 1932
+        },
+        "4": {
+          "distinct_rows": 193761,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1876,
+          "lookup_share_at_collided_rows": 0.016678292744643455,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 1901.4791878438264,
+          "observed_collided_contexts": 1888
+        },
+        "5": {
+          "distinct_rows": 193774,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1860,
+          "lookup_share_at_collided_rows": 0.014284688455304569,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 1901.4788100248843,
+          "observed_collided_contexts": 1875
+        },
+        "6": {
+          "distinct_rows": 193762,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1873,
+          "lookup_share_at_collided_rows": 0.01795887103943976,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 1901.4735205824545,
+          "observed_collided_contexts": 1887
+        },
+        "7": {
+          "distinct_rows": 193713,
+          "distinct_contexts": 195649,
+          "rows_with_multiple_contexts": 1918,
+          "lookup_share_at_collided_rows": 0.020969683291958172,
+          "max_contexts_per_row": 4,
+          "expected_collided_contexts_uniform_hash": 1901.4697424260085,
+          "observed_collided_contexts": 1936
+        },
+        "8": {
+          "distinct_rows": 339845,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5976,
+          "lookup_share_at_collided_rows": 0.03472093993421008,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 5912.94220640033,
+          "observed_collided_contexts": 6029
+        },
+        "9": {
+          "distinct_rows": 339935,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5872,
+          "lookup_share_at_collided_rows": 0.03346771711700622,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 5912.938699381833,
+          "observed_collided_contexts": 5939
+        },
+        "10": {
+          "distinct_rows": 340052,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5757,
+          "lookup_share_at_collided_rows": 0.03152718792529219,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 5912.928178352071,
+          "observed_collided_contexts": 5822
+        },
+        "11": {
+          "distinct_rows": 339940,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5866,
+          "lookup_share_at_collided_rows": 0.03281631480683613,
+          "max_contexts_per_row": 4,
+          "expected_collided_contexts_uniform_hash": 5912.924671349872,
+          "observed_collided_contexts": 5934
+        },
+        "12": {
+          "distinct_rows": 339854,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5954,
+          "lookup_share_at_collided_rows": 0.03391053391053391,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 5912.919995354023,
+          "observed_collided_contexts": 6020
+        },
+        "13": {
+          "distinct_rows": 339881,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5920,
+          "lookup_share_at_collided_rows": 0.03444225600623705,
+          "max_contexts_per_row": 4,
+          "expected_collided_contexts_uniform_hash": 5912.914150368888,
+          "observed_collided_contexts": 5993
+        },
+        "14": {
+          "distinct_rows": 340029,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5760,
+          "lookup_share_at_collided_rows": 0.03129466636575641,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 5912.895446496201,
+          "observed_collided_contexts": 5845
+        },
+        "15": {
+          "distinct_rows": 340085,
+          "distinct_contexts": 345874,
+          "rows_with_multiple_contexts": 5728,
+          "lookup_share_at_collided_rows": 0.03451235441756769,
+          "max_contexts_per_row": 3,
+          "expected_collided_contexts_uniform_hash": 5912.874404779635,
+          "observed_collided_contexts": 5789
+        }
+      }
+    },
+    "assays:list_state": {
+      "group": "assays:list_state",
+      "per_head": {
+        "0": {
+          "distinct_rows": 12773,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 3,
+          "lookup_share_at_collided_rows": 8.625642244164264e-05,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157818787021824,
+          "observed_collided_contexts": 3
+        },
+        "1": {
+          "distinct_rows": 12767,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 9,
+          "lookup_share_at_collided_rows": 0.003803419985775828,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157769861394627,
+          "observed_collided_contexts": 9
+        },
+        "2": {
+          "distinct_rows": 12772,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 4,
+          "lookup_share_at_collided_rows": 0.00014972812952134196,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157750291913544,
+          "observed_collided_contexts": 4
+        },
+        "3": {
+          "distinct_rows": 12772,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 4,
+          "lookup_share_at_collided_rows": 0.00025063186898137673,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157735614395278,
+          "observed_collided_contexts": 4
+        },
+        "4": {
+          "distinct_rows": 12764,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 12,
+          "lookup_share_at_collided_rows": 0.002825304704880974,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.15772093628948,
+          "observed_collided_contexts": 12
+        },
+        "5": {
+          "distinct_rows": 12771,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 5,
+          "lookup_share_at_collided_rows": 0.0002905051208647776,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157719305805585,
+          "observed_collided_contexts": 5
+        },
+        "6": {
+          "distinct_rows": 12773,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 3,
+          "lookup_share_at_collided_rows": 0.00016925788554586482,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157696474067052,
+          "observed_collided_contexts": 3
+        },
+        "7": {
+          "distinct_rows": 12770,
+          "distinct_contexts": 12776,
+          "rows_with_multiple_contexts": 6,
+          "lookup_share_at_collided_rows": 0.0007095811355576641,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 8.157680166203136,
+          "observed_collided_contexts": 6
+        },
+        "8": {
+          "distinct_rows": 31391,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 48,
+          "lookup_share_at_collided_rows": 0.004849889412756511,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.367685909895954,
+          "observed_collided_contexts": 48
+        },
+        "9": {
+          "distinct_rows": 31386,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 53,
+          "lookup_share_at_collided_rows": 0.0034201485237945663,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.36765632108654,
+          "observed_collided_contexts": 53
+        },
+        "10": {
+          "distinct_rows": 31392,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 47,
+          "lookup_share_at_collided_rows": 0.0012922188569559295,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.36756755458191,
+          "observed_collided_contexts": 47
+        },
+        "11": {
+          "distinct_rows": 31392,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 47,
+          "lookup_share_at_collided_rows": 0.002620242266623484,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.36753796609628,
+          "observed_collided_contexts": 47
+        },
+        "12": {
+          "distinct_rows": 31392,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 47,
+          "lookup_share_at_collided_rows": 0.008601230049133612,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.367498513984174,
+          "observed_collided_contexts": 47
+        },
+        "13": {
+          "distinct_rows": 31388,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 51,
+          "lookup_share_at_collided_rows": 0.0015355270674281103,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.36744919946068,
+          "observed_collided_contexts": 51
+        },
+        "14": {
+          "distinct_rows": 31392,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 47,
+          "lookup_share_at_collided_rows": 0.0034762965723650696,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.367291394279164,
+          "observed_collided_contexts": 47
+        },
+        "15": {
+          "distinct_rows": 31388,
+          "distinct_contexts": 31439,
+          "rows_with_multiple_contexts": 51,
+          "lookup_share_at_collided_rows": 0.004045100716579298,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 49.36711386439856,
+          "observed_collided_contexts": 51
+        }
+      }
+    },
+    "assays:variable_tracing": {
+      "group": "assays:variable_tracing",
+      "per_head": {
+        "0": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864156829934018,
+          "observed_collided_contexts": 0
+        },
+        "1": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864133260435665,
+          "observed_collided_contexts": 0
+        },
+        "2": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864124329822971,
+          "observed_collided_contexts": 0
+        },
+        "3": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864117790499222,
+          "observed_collided_contexts": 0
+        },
+        "4": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864110832125789,
+          "observed_collided_contexts": 0
+        },
+        "5": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864109800076676,
+          "observed_collided_contexts": 0
+        },
+        "6": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.0038640987967824003,
+          "observed_collided_contexts": 0
+        },
+        "7": {
+          "distinct_rows": 278,
+          "distinct_contexts": 278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.003864090592401226,
+          "observed_collided_contexts": 0
+        },
+        "8": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.04004916173857964,
+          "observed_collided_contexts": 0
+        },
+        "9": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.04004913831761314,
+          "observed_collided_contexts": 0
+        },
+        "10": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.04004906636953365,
+          "observed_collided_contexts": 0
+        },
+        "11": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.04004904219505079,
+          "observed_collided_contexts": 0
+        },
+        "12": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.04004900948439172,
+          "observed_collided_contexts": 0
+        },
+        "13": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.04004897020683984,
+          "observed_collided_contexts": 0
+        },
+        "14": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.040048842112469174,
+          "observed_collided_contexts": 0
+        },
+        "15": {
+          "distinct_rows": 895,
+          "distinct_contexts": 895,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.0400486972911267,
+          "observed_collided_contexts": 0
+        }
+      }
+    },
+    "assays:kv_lookup": {
+      "group": "assays:kv_lookup",
+      "per_head": {
+        "0": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5372044789774009,
+          "observed_collided_contexts": 0
+        },
+        "1": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5372012563198041,
+          "observed_collided_contexts": 0
+        },
+        "2": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5371999667049749,
+          "observed_collided_contexts": 0
+        },
+        "3": {
+          "distinct_rows": 3277,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 1,
+          "lookup_share_at_collided_rows": 0.00010477487852823812,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.5371989998416211,
+          "observed_collided_contexts": 1
+        },
+        "4": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5371980331178747,
+          "observed_collided_contexts": 0
+        },
+        "5": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.537197925781129,
+          "observed_collided_contexts": 0
+        },
+        "6": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5371964217274581,
+          "observed_collided_contexts": 0
+        },
+        "7": {
+          "distinct_rows": 3278,
+          "distinct_contexts": 3278,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5371953472986206,
+          "observed_collided_contexts": 0
+        },
+        "8": {
+          "distinct_rows": 12302,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 7,
+          "lookup_share_at_collided_rows": 0.0005708424416366077,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.572297955724935,
+          "observed_collided_contexts": 7
+        },
+        "9": {
+          "distinct_rows": 12300,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 9,
+          "lookup_share_at_collided_rows": 0.0006234019250362411,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.572293413541047,
+          "observed_collided_contexts": 9
+        },
+        "10": {
+          "distinct_rows": 12305,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 4,
+          "lookup_share_at_collided_rows": 0.00021918422864527975,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.5722797901325976,
+          "observed_collided_contexts": 4
+        },
+        "11": {
+          "distinct_rows": 12304,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 5,
+          "lookup_share_at_collided_rows": 0.0003587120225474162,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.5722752478232,
+          "observed_collided_contexts": 5
+        },
+        "12": {
+          "distinct_rows": 12300,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 9,
+          "lookup_share_at_collided_rows": 0.0016513656347344721,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.572269193338798,
+          "observed_collided_contexts": 9
+        },
+        "13": {
+          "distinct_rows": 12303,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 6,
+          "lookup_share_at_collided_rows": 0.0010803511489623503,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.572261624045495,
+          "observed_collided_contexts": 6
+        },
+        "14": {
+          "distinct_rows": 12305,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 4,
+          "lookup_share_at_collided_rows": 0.00014451707383205257,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.572237403430336,
+          "observed_collided_contexts": 4
+        },
+        "15": {
+          "distinct_rows": 12303,
+          "distinct_contexts": 12309,
+          "rows_with_multiple_contexts": 6,
+          "lookup_share_at_collided_rows": 0.001308911782993162,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 7.5722101551546075,
+          "observed_collided_contexts": 6
+        }
+      }
+    },
+    "assays:induction": {
+      "group": "assays:induction",
+      "per_head": {
+        "0": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.37233747197660705,
+          "observed_collided_contexts": 0
+        },
+        "1": {
+          "distinct_rows": 2728,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 1,
+          "lookup_share_at_collided_rows": 0.0004761904761904762,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.3723352378397067,
+          "observed_collided_contexts": 1
+        },
+        "2": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.3723343441183715,
+          "observed_collided_contexts": 0
+        },
+        "3": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.37233367391309,
+          "observed_collided_contexts": 0
+        },
+        "4": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.3723330036227708,
+          "observed_collided_contexts": 0
+        },
+        "5": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.372332929127424,
+          "observed_collided_contexts": 0
+        },
+        "6": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.3723318868997012,
+          "observed_collided_contexts": 0
+        },
+        "7": {
+          "distinct_rows": 2729,
+          "distinct_contexts": 2729,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.37233114231366926,
+          "observed_collided_contexts": 0
+        },
+        "8": {
+          "distinct_rows": 3440,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5915989680465827,
+          "observed_collided_contexts": 0
+        },
+        "9": {
+          "distinct_rows": 3440,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5915986136619722,
+          "observed_collided_contexts": 0
+        },
+        "10": {
+          "distinct_rows": 3440,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5915975487100695,
+          "observed_collided_contexts": 0
+        },
+        "11": {
+          "distinct_rows": 3439,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 1,
+          "lookup_share_at_collided_rows": 0.0004761904761904762,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.5915971942367833,
+          "observed_collided_contexts": 1
+        },
+        "12": {
+          "distinct_rows": 3440,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5915967206456116,
+          "observed_collided_contexts": 0
+        },
+        "13": {
+          "distinct_rows": 3439,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 1,
+          "lookup_share_at_collided_rows": 0.00035714285714285714,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.5915961290179439,
+          "observed_collided_contexts": 1
+        },
+        "14": {
+          "distinct_rows": 3440,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5915942362807982,
+          "observed_collided_contexts": 0
+        },
+        "15": {
+          "distinct_rows": 3440,
+          "distinct_contexts": 3440,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.5915921075825281,
+          "observed_collided_contexts": 0
+        }
+      }
+    },
+    "assays:bracket_closure": {
+      "group": "assays:bracket_closure",
+      "per_head": {
+        "0": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785530013618882,
+          "observed_collided_contexts": 0
+        },
+        "1": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785471379541377,
+          "observed_collided_contexts": 0
+        },
+        "2": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785447881472464,
+          "observed_collided_contexts": 0
+        },
+        "3": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785430288434327,
+          "observed_collided_contexts": 0
+        },
+        "4": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785412602582255,
+          "observed_collided_contexts": 0
+        },
+        "5": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785410631752711,
+          "observed_collided_contexts": 0
+        },
+        "6": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785383326970987,
+          "observed_collided_contexts": 0
+        },
+        "7": {
+          "distinct_rows": 1399,
+          "distinct_contexts": 1399,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.09785363691344173,
+          "observed_collided_contexts": 0
+        },
+        "8": {
+          "distinct_rows": 2785,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 1,
+          "lookup_share_at_collided_rows": 0.000948316737790422,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.3880451087684378,
+          "observed_collided_contexts": 1
+        },
+        "9": {
+          "distinct_rows": 2786,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.38804487598008564,
+          "observed_collided_contexts": 0
+        },
+        "10": {
+          "distinct_rows": 2785,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 1,
+          "lookup_share_at_collided_rows": 0.005057689268215584,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.38804417854453277,
+          "observed_collided_contexts": 1
+        },
+        "11": {
+          "distinct_rows": 2786,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.38804394489579863,
+          "observed_collided_contexts": 0
+        },
+        "12": {
+          "distinct_rows": 2786,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.388043635372469,
+          "observed_collided_contexts": 0
+        },
+        "13": {
+          "distinct_rows": 2784,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 2,
+          "lookup_share_at_collided_rows": 0.000948316737790422,
+          "max_contexts_per_row": 2,
+          "expected_collided_contexts_uniform_hash": 0.3880432470978121,
+          "observed_collided_contexts": 2
+        },
+        "14": {
+          "distinct_rows": 2786,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.38804200474578465,
+          "observed_collided_contexts": 0
+        },
+        "15": {
+          "distinct_rows": 2786,
+          "distinct_contexts": 2786,
+          "rows_with_multiple_contexts": 0,
+          "lookup_share_at_collided_rows": 0.0,
+          "max_contexts_per_row": 1,
+          "expected_collided_contexts_uniform_hash": 0.38804060866186774,
+          "observed_collided_contexts": 0
+        }
+      }
+    }
+  }
+}

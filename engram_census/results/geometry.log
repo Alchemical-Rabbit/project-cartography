@@ -1,0 +1,22 @@
+frequent_shared 2000 q4/bf16 rel 0.0756 {'bigram': (2.994, 0.205, 0.143, 20.1, 8), 'trigram': (2.807, 0.164, 0.03, 53.2, 3)}
+rare_specific 2000 q4/bf16 rel 0.0758 {'bigram': (2.756, 0.148, 0.022, None, 0), 'trigram': (2.772, 0.155, 0.023, 53.9, 8)}
+scaffold 2000 q4/bf16 rel 0.0757 {'bigram': (3.066, 0.2, 0.131, None, 0), 'trigram': (2.786, 0.158, 0.025, 53.5, 8)}
+collision 2000 q4/bf16 rel 0.0758 {'bigram': (2.758, 0.168, 0.044, None, 0), 'trigram': (2.788, 0.157, 0.025, 53.5, 8)}
+unaddressed 2000 q4/bf16 rel 0.0759 {'bigram': (2.78, 0.124, 0.016, 53.2, 8), 'trigram': (2.778, 0.148, 0.022, 53.7, 8)}
+assays:list_state|content miss 11.74 {'ple25_fallback': 0.569, 'hyp_head_mean': 0.569, 'hyp_random_row': 0.32, 'hyp_zero': 0.521}
+assays:list_state|scaffold miss 8.24 {'ple25_fallback': 0.689, 'hyp_head_mean': 0.689, 'hyp_random_row': 0.47, 'hyp_zero': 0.659}
+assays:variable_tracing|content miss 9.71 {'ple25_fallback': 0.63, 'hyp_head_mean': 0.631, 'hyp_random_row': 0.378, 'hyp_zero': 0.58}
+assays:variable_tracing|scaffold miss 7.85 {'ple25_fallback': 0.68, 'hyp_head_mean': 0.68, 'hyp_random_row': 0.461, 'hyp_zero': 0.65}
+assays:kv_lookup|content miss 11.82 {'ple25_fallback': 0.576, 'hyp_head_mean': 0.577, 'hyp_random_row': 0.321, 'hyp_zero': 0.53}
+assays:kv_lookup|scaffold miss 11.9 {'ple25_fallback': 0.723, 'hyp_head_mean': 0.723, 'hyp_random_row': 0.481, 'hyp_zero': 0.69}
+assays:induction|content miss 12.02 {'ple25_fallback': 0.548, 'hyp_head_mean': 0.548, 'hyp_random_row': 0.301, 'hyp_zero': 0.504}
+assays:bracket_closure|content miss 11.52 {'ple25_fallback': 0.575, 'hyp_head_mean': 0.575, 'hyp_random_row': 0.325, 'hyp_zero': 0.527}
+historical:all|content miss 9.49 {'ple25_fallback': 0.651, 'hyp_head_mean': 0.651, 'hyp_random_row': 0.408, 'hyp_zero': 0.612}
+historical:all|scaffold miss 3.86 {'ple25_fallback': 0.746, 'hyp_head_mean': 0.746, 'hyp_random_row': 0.524, 'hyp_zero': 0.709}
+reference:ref_prose|content miss 5.03 {'ple25_fallback': 0.838, 'hyp_head_mean': 0.838, 'hyp_random_row': 0.701, 'hyp_zero': 0.823}
+reference:ref_python|content miss 10.54 {'ple25_fallback': 0.624, 'hyp_head_mean': 0.624, 'hyp_random_row': 0.372, 'hyp_zero': 0.581}
+gates joined 6328 {'all': (6328, [0.0003, 0.0113, 0.0145, 0.0178]), 'scaffold': (55, [0.0004, 0.0135, 0.0175, 0.0182]), 'content': (6273, [0.0003, 0.0112, 0.0145, 0.0178]), 'ple25_all16_retained': (1403, [0.0002, 0.0096, 0.0113, 0.0228]), 'ple25_ge8_missing': (3404, [0.0004, 0.0133, 0.0168, 0.0163]), 'trigram_row_freq_top_decile': (642, [0.0002, 0.0095, 0.0116, 0.0192]), 'trigram_row_freq_singleton': (965, [0.0004, 0.0131, 0.0171, 0.0156])}
+
+real	2m48.904s
+user	5m2.330s
+sys	0m8.073s

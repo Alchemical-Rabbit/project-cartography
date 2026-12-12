@@ -1,0 +1,157 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/enumerate_addresses.py",
+    "script_sha256": "cbdd92aa5af04b5b63901b29e38e2b9c23ba085401e49a20224dd3e20dad1d48",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:12:35.106678+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "scalar_vs_vectorised": {
+    "assays": {
+      "positions": 39306,
+      "sequences": 150,
+      "rows_equal": true
+    },
+    "historical": {
+      "positions": 37168,
+      "sequences": 150,
+      "rows_equal": true
+    },
+    "reference": {
+      "positions": 97172,
+      "sequences": 150,
+      "rows_equal": true
+    },
+    "edge_cases": {
+      "positions": 15,
+      "sequences": 6,
+      "rows_equal": true
+    }
+  },
+  "native_fixtures": {
+    "snapshot_files": 829,
+    "distinct_prefix_positions": 6445,
+    "census_rows_min_cos": 0.9999985126608539,
+    "census_rows_median_1_minus_cos": 4.218847493575595e-15,
+    "per_stream_min_cos": [
+      0.9999985126640948,
+      0.9999985126614589,
+      0.9999985126608539,
+      0.9999985126654375
+    ],
+    "shifted_control_median_cos": 0.21379768611385755,
+    "shifted_control_max_cos": 0.8823975589367458,
+    "snapshot_tapes_joined_to_historical_store_by_exact_prefix": 816,
+    "note": "snapshots are Phase IV/V/VI prefixes; a join means the snapshot's full token tape is an exact prefix of an archived historical sequence"
+  },
+  "enumeration": {
+    "assays": {
+      "store": "assays",
+      "positions": 13556868,
+      "lookup_events": 216909888,
+      "distinct_exact_prefixes": 9155054,
+      "rows_within_head_bounds": true,
+      "eos_in_corpus": 0,
+      "positions_with_cut_context": 27904
+    },
+    "historical": {
+      "store": "historical",
+      "positions": 1337303,
+      "lookup_events": 21396848,
+      "distinct_exact_prefixes": 655626,
+      "rows_within_head_bounds": true,
+      "eos_in_corpus": 0,
+      "positions_with_cut_context": 4651
+    },
+    "reference": {
+      "store": "reference",
+      "positions": 584892,
+      "lookup_events": 9358272,
+      "distinct_exact_prefixes": 584107,
+      "rows_within_head_bounds": true,
+      "eos_in_corpus": 0,
+      "positions_with_cut_context": 197
+    }
+  },
+  "addressing": {
+    "multipliers": [
+      23703573157769,
+      20109073645365,
+      8052911324071
+    ],
+    "head_offsets": [
+      0,
+      10000019,
+      20000098,
+      30000201,
+      40000322,
+      50000461,
+      60000602,
+      70000771,
+      80000960,
+      90001183,
+      100001412,
+      110001659,
+      120001912,
+      130002173,
+      140002444,
+      150002747
+    ],
+    "head_sizes": [
+      10000019,
+      10000079,
+      10000103,
+      10000121,
+      10000139,
+      10000141,
+      10000169,
+      10000189,
+      10000223,
+      10000229,
+      10000247,
+      10000253,
+      10000261,
+      10000271,
+      10000303,
+      10000339
+    ],
+    "hash_rows": 160003086,
+    "table_rows": 160003584,
+    "padding_rows": 498,
+    "eos_token": 248044,
+    "orders": {
+      "bigram_heads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "trigram_heads": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "all_ok": true
+}

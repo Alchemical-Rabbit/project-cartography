@@ -6,3 +6,7 @@
 __pycache__/
 *.pyc
 /.ignore
+
+# Cartography II derived data and cached external artifacts (large / third-party; regenerable)
+/engram_census/data/
+/engram_census/external/

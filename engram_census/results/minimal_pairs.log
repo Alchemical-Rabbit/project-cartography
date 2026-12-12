@@ -1,0 +1,19 @@
+bracket_closure 336 changed_b 2.0 ctx_d1 0.625 shift_mismatch 0 retok_pairs 140 conv_only 0.0
+   attribution {'a:other_bracket_or_atom': 0.434, 'b:other_bracket_or_atom': 0.413, 'b:answer_opener': 0.078, 'a:answer_opener': 0.075}
+   value cos d1 {'n': 88, 'mean': 0.11378983751141773, 'median': 0.09388860229939791, 'p10': 0.03209666683480054, 'p90': 0.23537773778113616, 'max': 0.37140941158590723}
+induction 120 changed_b 1.0 ctx_d1 1.0 shift_mismatch 0 retok_pairs 0 conv_only 9.0
+   attribution {'a:other_word': 0.333, 'b:other_word': 0.333, 'a:answer_source_word': 0.167, 'b:answer_source_word': 0.167}
+   value cos d1 {'n': 120, 'mean': 0.07678561560412814, 'median': 0.07660569437338256, 'p10': 0.03846531892639371, 'p90': 0.11995462096324544, 'max': 0.15236191187052703}
+kv_lookup 4256 changed_b 1.0 ctx_d1 1.0 shift_mismatch 0 retok_pairs 259 conv_only 9.0
+   attribution {'b:effective_binding': 0.209, 'a:effective_binding': 0.209, 'b:query': 0.149, 'a:query': 0.146, 'a:scaffold_or_format': 0.09, 'b:scaffold_or_format': 0.09, 'b:similar_key_binding': 0.053, 'a:similar_key_binding': 0.053}
+   value cos d1 {'n': 150, 'mean': 0.086138658621214, 'median': 0.08795349171929481, 'p10': 0.04603218747753899, 'p90': 0.1256251539610373, 'max': 0.21059933052206914}
+list_state 5040 changed_b 2.0 ctx_d1 1.0 shift_mismatch 0 retok_pairs 1885 conv_only 9.0
+   attribution {'b:query_relevant_stmt': 0.25, 'a:query_relevant_stmt': 0.249, 'a:scaffold_or_format': 0.153, 'b:scaffold_or_format': 0.153, 'a:query_irrelevant_stmt': 0.057, 'b:query_irrelevant_stmt': 0.057, 'a:query': 0.04, 'b:query': 0.04}
+   value cos d1 {'n': 150, 'mean': 0.4289394328286011, 'median': 0.21628619719021622, 'p10': 0.08798297711179383, 'p90': 0.8851476874005384, 'max': 0.8874341385362692}
+variable_tracing 4200 changed_b 1.0 ctx_d1 1.0 shift_mismatch 0 retok_pairs 0 conv_only 9.0
+   attribution {'a:edited_stmt': 0.242, 'b:edited_stmt': 0.242, 'a:scaffold_or_format': 0.19, 'b:scaffold_or_format': 0.19, 'a:downstream_of_edit': 0.043, 'b:downstream_of_edit': 0.043, 'a:unaffected_stmt': 0.016, 'b:unaffected_stmt': 0.016}
+   value cos d1 {'n': 150, 'mean': 0.7800100435904489, 'median': 0.8659850741289506, 'p10': 0.6644602702260815, 'p90': 0.8979374524261564, 'max': 0.9145878451724504}
+
+real	0m28.767s
+user	0m30.595s
+sys	0m0.883s

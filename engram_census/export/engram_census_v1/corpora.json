@@ -1,0 +1,280 @@
+{
+ "schema": "mri.engram_census/1",
+ "census_version": "engram-census/1.0",
+ "section": "corpora",
+ "census_class": "measured_distribution",
+ "evidence_class": "descriptive_statistic",
+ "sources": [
+  {
+   "path": "engram_census/manifest/corpus_manifest.v1.json",
+   "sha256": "8f02f6c7afe4ba7b1e268a18bbfdb3d2752492e640c025aae14b0d1218d35523"
+  }
+ ],
+ "data": {
+  "assays": {
+   "n_sequences": 27904,
+   "n_tokens": 13556868,
+   "npz_sha256": "53a27e2c8adcc15e7bb2b20e2331377629e9c240f5bab3a587459fba765f5677",
+   "panels": {
+    "bracket_closure-curve-dev": {
+     "items_sha256": "05a5035f45211b4e71fe0c7c0713101a32e74a034979f8057024f3e33908c0a8",
+     "realizations_sha256": "b855ad3f40b105d2afd1285dca82ed6102ced891a8729ba646ba5299549a7fb2"
+    },
+    "bracket_closure-qual-dev": {
+     "items_sha256": "75d0c23a289ac3eb895163a5fc532d57279312d22283fc41dd74ec345c6fb8c0",
+     "realizations_sha256": "f90220460b8d8e79103c71f9970237da55b29bc35294961189360bea69c40062"
+    },
+    "induction-curve-dev": {
+     "items_sha256": "be01dcbf0e9f1440ffff068013e4121974f740b1d3768425f6603f1e81b588e5",
+     "realizations_sha256": "6e3338b8ad92cea426cdf6fdeb25d8739277992e1ac113b2b03232bb6951a15e"
+    },
+    "induction-qual-dev": {
+     "items_sha256": "98a96abea5030b668059b14fd47617ef48cb23598cb5b87e3797b982f611268e",
+     "realizations_sha256": "481b9c61fbd589dfb47b07f9348b521aef4a73c22eb2f4822c2f14853b792f3e"
+    },
+    "kv_lookup-budget-dev": {
+     "items_sha256": "18de81a1493aceaed2c916a8746e5410a8146a4bbdef79ebbd0c72efe7bc4e7d",
+     "realizations_sha256": "ed4560e4803c7e24896e5cb7f2b4cd5dfc677291be3e8eae8f81948a6d07b402"
+    },
+    "kv_lookup-overwrite-dev": {
+     "items_sha256": "516a2f1bd98756ca720d1fb546c603ce6285045b59721c63645c7723d5e7715a",
+     "realizations_sha256": "1488808f35d19a76a1c2868b336c64554414cf9baf61b936d3cfa3acb35d890c"
+    },
+    "kv_lookup-qual-dev": {
+     "items_sha256": "1aa8674930e0d8c9f7f2cde343a6ff62ef27e3229a59a89a65974dffbdf49e19",
+     "realizations_sha256": "d5a0e8c2a10369cdd4729fe44b40508d95dc7ed2296ae5d228a569bca6be2e44"
+    },
+    "kv_lookup-similar-dev": {
+     "items_sha256": "0f204319cd58ca70dc862c439a8111f5fc6960fc8bc38b78f4e7172e44da195b",
+     "realizations_sha256": "007068cc0ddc0519a28d419be275bfc0b95192efa932527707c02688060ed683"
+    },
+    "list_state-aliasing-dev": {
+     "items_sha256": "07f27c4db021c234a512ab431dadea5c04953acfff2e86857d69bcd66e6d1977",
+     "realizations_sha256": "ce145537a07fd25d267538566004b05caea28971ffa05c2ae80ed73eff868539"
+    },
+    "list_state-curve-dev": {
+     "items_sha256": "bab1cbc595b8b216455982ebbaea1f102f92c025f4cb0dbacc75afdf060f2873",
+     "realizations_sha256": "b6d6190d729758bf9d09d992ed3eeabb53ba5a581265c0cde6c4b0a273258f57"
+    },
+    "list_state-qual-dev": {
+     "items_sha256": "b8a9e33c8f1af1b49f75e0ead4ea75f48493e53fba71037fce5c1cdfd6b7cbe0",
+     "realizations_sha256": "05afb4b71961143bfd3f74f2c052e02b7acdb97c6f1900a5ff3f026c01aed42e"
+    },
+    "variable_tracing-curve-dev-v2": {
+     "items_sha256": "5a632c7ff4a26045fb1667abd5fb40f59772a86025cd07ebcf344c6cf16edd52",
+     "realizations_sha256": "46545dda72fbd7c4a051f954554669455268df73102d7bf530dbda4904fa5209"
+    },
+    "variable_tracing-distractors-dev-v2": {
+     "items_sha256": "f33f04f75943f8d89da30faf87de1069683fbc1ffda77e66e93be9655557d1f7",
+     "realizations_sha256": "86761cb83c3b3d0cba5570ee36a3ecd5ccf17d01fb1170ccbbf4b06138659c63"
+    },
+    "variable_tracing-qual-dev-v2": {
+     "items_sha256": "279388b479a28b9887b8a1b937c69eda36c99f80bc32e5075eee0bc247e13d78",
+     "realizations_sha256": "c7f26167b8f3bf39e64f2ba7eddba1a80bf2e59f61e510b1e89f3f423539c6cb"
+    },
+    "variable_tracing-reassignment-dev-v2": {
+     "items_sha256": "eb1de71d7edb2ccc59a4f8a7b5a1856c423957f76ee6a727e2e8c93ee05e9385",
+     "realizations_sha256": "fb8146e4214d8c8f70a648bade164a8e5a211f45fe341151211ebab1fab41419"
+    }
+   },
+   "population": "computational-assays dev panels",
+   "records_sha256": "9ab39e141ac996217e4a5e00065dc08e4352c76d980bd56b802318b4e75d078e",
+   "source_commit": "67bc34da2d2cbb76bb12580458aa386e786a8328",
+   "source_repo": "malzzz/computational-assays",
+   "token_sha256": "386345c20fb21781b9d0e715f382d141f8f773ec56368ccf3947af7dfa7f4b75",
+   "tokenizer": "native llama.cpp vocab (realizations' prompt_ids, unchanged)"
+  },
+  "historical": {
+   "n_sequences": 4651,
+   "n_tokens": 1337303,
+   "npz_sha256": "12dbe29e576402e5744ea02515181dfb80e1496e92cd9502c538e620925d1085",
+   "population": "project-vivisection archived token tapes",
+   "records_sha256": "8178b15718ea5c3ed217641e8dbbe14d858999e0ffe555bf96313a13479ca23d",
+   "sealed_refused": [
+    "phase7/subjects/confirmation.jsonl",
+    "phase7r/subjects/stage-b-3.jsonl",
+    "phase7r/subjects/stage-b-4.jsonl",
+    "phase7r/subjects/stage-b-6.jsonl",
+    "phase7r/subjects/stage-b-8.jsonl",
+    "phase7r/subjects/causal-3.jsonl",
+    "phase7r/subjects/causal-4.jsonl",
+    "phase7r/subjects/causal-6.jsonl",
+    "phase7r/subjects/causal-8.jsonl",
+    "phase8/subjects/replication.jsonl"
+   ],
+   "source_commit": "c906b331ad153353d97bd6c0fe28e30d90a70ce7",
+   "source_repo": "malzzz/project-vivisection",
+   "token_sha256": "380cd0f72c2b71ef1db0c576a4fefec00b8a809c9b8171a8afb588c67e57a062"
+  },
+  "reference": {
+   "n_sequences": 197,
+   "n_tokens": 584892,
+   "npz_sha256": "31831087be8bdbe733f46d1bdd952c4e851d34f186fba42d4547380bebca5839",
+   "population": "general reference (prose + code)",
+   "purpose": "workload-relative frequency only; not the training distribution",
+   "records_sha256": "5b603734112ed70670f1b38a7bf5130545f76d75d031007b489fb96f33dfc2c6",
+   "sources": {
+    "javascript": {
+     "files_sha256": {
+      "arborist-cmd.js": "bd05b5b50041db9fc899670fb70e63a2b898a46cd03a3bee40784960666f5b8a",
+      "base-cmd.js": "286c3042a3d2762ba9a77a7dd2e01a9e3ce19ffe4ae99befabed83c62ee690e1",
+      "cli.js": "67666f06479f9b0bbc01412c198caadd4287d34d5ed74a02871ea78f186451e7",
+      "cli/entry.js": "1024d2511a619c857fd67f79c3fb4d509c690cf2430373953b94713f18020b26",
+      "cli/exit-handler.js": "2a511c59346c1e82457746be74d7ce4d83732973d691c06baf2fe2085f837f20",
+      "cli/update-notifier.js": "777c2519fcacf76c2e97260d1a6a8c4c9c3b2f5d33ae970e0caeb00123cabdae",
+      "cli/validate-engines.js": "020024abce0210bfd929526cfc3672317c7134ba6962b23109ab7e48cba40db7",
+      "commands/access.js": "524bc539ee3660104bfdd06536061f1fc54217e79c77fe62a4b929bf8ece90c7",
+      "commands/adduser.js": "ff7b4e4df1cd9fac36cdab6b2f1a7100cce42a4a39247aedfc8c2a21d177246b",
+      "commands/audit.js": "b218039de51814c5e52efe40bd39d692a18cf021ea65384f1d369b6b51b2c4f8",
+      "commands/bugs.js": "f27fcc94433f876f4e660994f2ca48c73b81bb4ef2f21fbe8c6577bcb94af91a",
+      "commands/cache.js": "c7aced5e5ab97d492529195f59db75e035a79f161a7939ed330a0eeff506184e",
+      "commands/ci.js": "76cacc0ed9bbee8a7c1e5d5656201403a4dd688d31ee141b531c9e85a7e75e9e",
+      "commands/completion.js": "b39a11c87c67d35f0bc5555a66c536defab8244dba78bf0e7e2185b5a0aae2e5",
+      "commands/config.js": "7b5f74387711742a179711f9717fc846974354e0c008adf2c88ad92549748637",
+      "commands/dedupe.js": "5261952e803312c4bc343d3f21702adfbbb219fe6f13fd2cb79e39383a09f03c",
+      "commands/deprecate.js": "f707adea712190858928fec01a394f80b60ff67d5cc1bd9e990c94fe1742d125",
+      "commands/diff.js": "0d7f3865473eb912c444c4e39a9f2486d0f357f7a6d5ca9ffd2222d28472dd31",
+      "commands/dist-tag.js": "a825d168247f4b6af454555f666001908eda15350b7fbdbfdddea75b9496a71e",
+      "commands/docs.js": "c382c4b51fe264adc5c77a4486fffb0614f63112e3531d692fbab3be55c9ab38",
+      "commands/doctor.js": "d5ae5b5a397acbb32dddfb33df9a55c197ec89c3cf051238792811037165a184",
+      "commands/edit.js": "78ab372ff6fc1964a8188e11322f12aa4a2a4fbf8069e5f4fdf64b83f0301d8d",
+      "commands/exec.js": "5f9ef1ac33a2e4191567061b9170945f781955b477161eb60f93761a33e5b4f1",
+      "commands/explain.js": "47361405adddf1870dca9d81dc18862e60476a31d9eaeef212f3d46ac310a933",
+      "commands/explore.js": "5e0a478ddeafe0f73dee5ab51f15d20554ccb7f3f91bf3dd2c8e2db9c492f903",
+      "commands/find-dupes.js": "a2ecfe2e7f16edfaf4c17505e8a525a1553528d04c3b585893f36f826349e0bb",
+      "commands/fund.js": "09b100c7bb9d5c6308dc4f7b05b888e7596a70b3f5e27e426537c86983d93f51",
+      "commands/get.js": "ffbc2a79dc077a8ee36c917b337da8e03a08c794c1f050543c649323cb2a6a7c",
+      "commands/help-search.js": "d8f25775372dcf339615c215370ceb2df9c883067d0f0dd8d08bb941d0c788c1",
+      "commands/help.js": "d47f007c57ebf7e34c78d0ca45a6a010d3fc792ba776174b23638d1c4459036e",
+      "commands/hook.js": "0bf08f69f287125f9d16db2080d8abcd4a76a5b57c0ed84cd8872f3d360d36d5",
+      "commands/init.js": "8d179ef5d224a0aa70fbb3c958bcc61b5c4162f85fd33433dcaeadaf968ff7fd",
+      "commands/install-ci-test.js": "85ccc55282eca2870b642cba958317b674e75005b681a94517af88f3bb1f7b7d",
+      "commands/install-test.js": "757e75b4cace52e4d5e7370c7e31b6080b2da774a54d2b8142a99b6f089d90f4",
+      "commands/install.js": "a8fac192d66e09fdf017ff9d48cd486948785309622c895a0c790c8cf691f829",
+      "commands/link.js": "6c9e843d90577cfe672d200efcb26cad22327c0f33fa27c9eb4590da4d659874",
+      "commands/ll.js": "8e757fdd4df21442479380d019cb34852f8b1db7489a12e39968851b1f48bb32",
+      "commands/login.js": "2aefa001aefabaf170695e322c99e8d8a40e9fad769c82eb34f4805ed0e6a038",
+      "commands/logout.js": "207bd8e7e577df61fd383a99da8bc1ed27917ad9b678b8471ef25968d126147b",
+      "commands/ls.js": "1cab6dab41a4fc8de98e13b5c844ddaa3c35d98a87f226c4b2dc31242b929724",
+      "commands/org.js": "8263760a20ac498f1f2e5b28246836d34e9d0b61de89b861a72623d06cb5ae66",
+      "commands/outdated.js": "d5aab0542524dec632b34d9b637f96150f7d50c8b6e476936ece14a7560bb7d3",
+      "commands/owner.js": "68880528e0888cd0eb3089b5f43fed3590fd9ba066cc3c6a0524ae57cbc51629",
+      "commands/pack.js": "57929264691500c4a5055c0ab1c28b82db6246a05910004b2b85c9f81b77ca7c",
+      "commands/ping.js": "a4b38d65d6bdbfd9f8d610134d18662c6cdb7963e15d171f7dc1a1fefeeb2580",
+      "commands/pkg.js": "72b1cb6fedc0321cd73ff4510ee70ec1fc6b95a0b040b91c0759b1da93e9d05e",
+      "commands/prefix.js": "d013b8cd73b3089d60de4d515bd2be4635cf3fbc8bb9fb11c9850b8649868d1c",
+      "commands/profile.js": "adbdcde3b2ef2fc35495a03060ffa4c0d151e039f704126d51b1c20c5a8c8b17",
+      "commands/prune.js": "3c7ebbd8d4b2f36835d25927f26eee3b6366e268d23d6f37fc82095644bf71e2",
+      "commands/publish.js": "4bd52a8f921707ced510dde83fd25e6379fb46d09c9c377d3fad5169b26f5723",
+      "commands/query.js": "78d63b1cb612b9b6d86be45a2b576104072adeb4a837e383967bbc3fcd312609",
+      "commands/rebuild.js": "8a4616e70380702f7fd5c76fc9e9fd7f3e10683bdd12fd643a83c65a8d6fbcad",
+      "commands/repo.js": "869adc55f5d2641d4e8b1bf8a6436fea0c41305df9b2788ee1f81569c2263384",
+      "commands/restart.js": "02ffbb04524773ce6e30e3e1362fceded3d6055cf5bc93d4d17c79d9ef33813a",
+      "commands/root.js": "ab2be783dcefe94fbb44c819db9103f32cb03895be75d12aeeb2fd167ee5c348",
+      "commands/run-script.js": "a4bf6e78c889ceb9111ba3b5ce691342834dc1c0b1774be483f54ebf6e379ce2",
+      "commands/sbom.js": "5399da11d6b51a261f2292d1a0bd4f7a279d7c4f265278791f28ff5c0231b810",
+      "commands/search.js": "15e5f454024daddeabb158802aa4609e83238f132797968c309f433b286b4b6f",
+      "commands/set.js": "862cad04e06f94920beec9651575dc54c97c4b7341649aa7d7965c09029f067a",
+      "commands/shrinkwrap.js": "06e20f88cb7441b2255f325863a33afd7f7527ee65b4d54b3620d6362cb5521f",
+      "commands/star.js": "b4b8bc32ffab91c7a8eaf981e38eadd315b3cd45b0a09e9c45213d251fe0cdee",
+      "commands/stars.js": "c763a6be5e318fd57af984ef103d843ce1e535f77c14f69f42ba5104ce8364c5",
+      "commands/start.js": "a359eb0adc520d1710fae732c815dfa2e78180cb335e45f0bc498d7a2be5a934",
+      "commands/stop.js": "63f585e765090aedeb5938dcb2fd4733c9c2bf998701d056646ef8fb2e5b6dbb",
+      "commands/team.js": "0b8d9fb6d7c7b51a4a514438a6108dd3bda1cfac6d15b5831da3948302c4d953",
+      "commands/test.js": "3d40f37bcd7635fb3e7e86fd407ff8301056fdbd09916b5ab8a35a583af049dc",
+      "commands/token.js": "ae27e6d635831267466cc821f5e0a18a9fdd754ceb6b90eb28fe4c999b173fea",
+      "commands/uninstall.js": "64fe2e9d71cf81ba4bce39dce6b282d69f79422efb3fc7bdb9a6d4a4215cf8ea",
+      "commands/unpublish.js": "1bea7b9d6d89ffec1ee9c171116c03a0ddf68a47e6ac9ec420f254b3b051bc4b",
+      "commands/unstar.js": "c292dc499fdbf528fb672b87704c28027dbffc3dd0cbce98531c8bdae30519e3",
+      "commands/update.js": "b95dbc9b5039044cd9950a94fba70a2ee15369aef5443a133eb6e3b21284f6ea",
+      "commands/version.js": "2af14158aa2beea69a7efb06aec65db03102a3fdea358a1b4dea2ef0e5df970e",
+      "commands/view.js": "b1b8b6b5fabcee8d32f94bb1ad735cde2967c1287bb4e6b97782b1240d4883e8",
+      "commands/whoami.js": "d76223c1a10cbc0fae7092c77fc2e7fbde74b8f0ed258ffafbc53b4f807e4656",
+      "lifecycle-cmd.js": "8a9e1bfa65d50eb453a0935cc405e762dfef17315dba5bad1e4d7ab65e163e1b",
+      "npm.js": "3800acd5f01f77e2f7efa874f02c33f1c40ea7d7baca14d718540c313c23f659",
+      "package-url-cmd.js": "7dddf73248ed53bfcd2f03a08bf46c10a8c36d6ab7ec6ccf3e4355642b2ccd13",
+      "utils/audit-error.js": "42229441d4bddb32c1cd54c2d1c9116d02943c9c679222edb497ce3ea2ea268f",
+      "utils/auth.js": "c13178cde84b223f94cf06e7a7a1c7e4fbcba9dc44e15a1acc731d8c6969cd7a",
+      "utils/cmd-list.js": "4045cea92a3d0efb18420c149d78dc12be2c680107a96dba57895dc261e9a757",
+      "utils/did-you-mean.js": "6d30e618482a3b92f76aaec8d16372adc6e03c953732bdf3eaea3691413214b2",
+      "utils/display.js": "d656e510c2bbfb1c51dc57a7ea0048c17879cb0473848381dcab4bf30f4c3525",
+      "utils/error-message.js": "faa38f504edb46890c330070a763c2f091e0a28fb1a93005cff1a08f9c3c1c67",
+      "utils/explain-dep.js": "edaa1e678284b7db35f605336335c9fa3bd9ed703e5b557f8325f850b6c98996",
+      "utils/explain-eresolve.js": "503d1ea958f01a9bd172f453cf45a6f99af737209b2a4bdc5e4df6da1d10f38f",
+      "utils/format-bytes.js": "fafd11ce6541acea8aab3920ef30a781cb9bb745b2978a8c29dfb6b74d41503b",
+      "utils/format-search-stream.js": "9a67976954e94ac052b60cdf3fb817938bfdc365f5d9a717b701a5eb2bbbc87d",
+      "utils/format.js": "d36ee8515c85db22881835743febe7e4441a3e4b34210ec10b909e1ca0389840",
+      "utils/get-identity.js": "dc52e857e6f06431df24c9fe5e2f7423df041cacf2f7b9156ed9cd706ddebd4e",
+      "utils/get-workspaces.js": "4fd2ce9974110875ddc6facca0d3d5b32431177f64fb5039900401d7cb074b5a",
+      "utils/installed-deep.js": "d45e1f1894ab8ae5d4d363008624c7e436c599262894ed1aa5054875986d7de2",
+      "utils/installed-shallow.js": "9ce217f5dff637215f6b39ba4e11935dc512149a7c08cbf99c014946d49b05a7",
+      "utils/is-windows.js": "caa3e47f0362dab075fa0d817a11f5040874fd80c79c4de867869e54eadc90bd",
+      "utils/log-file.js": "31f369934a85b7cc9a782c3374a227b7036e5eab536a57cfc86af3b2ecbfb2f2",
+      "utils/npm-usage.js": "376952e674039266f50afabb56ba4e4aa8346a86387ac98dba0d0b54330b9757",
+      "utils/open-url.js": "dc6d5da995fc6e6cb6bf6985e84ac3ddb660f2639ef1527cbc0aef7ce6c460e0",
+      "utils/output-error.js": "6287b5e2eac2590fb3898dd536bae06b876a2de4353ddb58583cf8f90a5744e6",
+      "utils/ping.js": "5d1f79e676575f78c8766f4474d1bf6fd4a098da44f1a3d0705af474e9fb588e",
+      "utils/queryable.js": "3f50ba9ae41af564cb4e25c289ba23e32d633b474695f61abaf8b5e2557e43a8",
+      "utils/read-user-info.js": "200d4b1ec62b47361dbed84d2a471d91399b929d491044f7b937cde0d3da0100",
+      "utils/reify-finish.js": "dbf72f99478080de94ce1bd10e82563b28339a99fae67d665157ad8a0691cbe6",
+      "utils/reify-output.js": "2ece4f85325f1a9720b81db9dceec26d636dea0ac6f36f577a5c4b317d61d971",
+      "utils/sbom-cyclonedx.js": "a8df7f7a0503f06cc69c46f606d9f6e50508d43ff814a6310a9ea42ea94a03b4",
+      "utils/sbom-spdx.js": "b49b8ecdee3f0d66ab34dde3bd64b4f43bfcef1f0b6545b8da88bc1b1d0ff5d9",
+      "utils/tar.js": "a57c83ece5dc3ecce4f3780ef0e3e0b96ddb272c2d385906e9f0ea54ef8021e6",
+      "utils/timers.js": "7460bb4f2d2ef8719ee2a52c9f84c24157a3b96e81e4d6e67d9f2c7b15f426ab",
+      "utils/update-workspaces.js": "0722812ee862a638f082d512da1e1b4eab3264b5ddbaf6911ded10f82eeb6425",
+      "utils/validate-lockfile.js": "2295e2dac1c5816e1eae2d417804960ebbef17b64a0a44db4f3483ce6e6d9526",
+      "utils/verify-signatures.js": "9337eb9cf9f4f2883e18a47dc0c1c678b20bb7e95a88deec8c4f0c9f532c5799"
+     },
+     "license": "Artistic License 2.0 (npm CLI)",
+     "root": "~/.local/share/pi-node/node-v22.23.2-linux-x64/lib/node_modules/npm/lib"
+    },
+    "prose": {
+     "citation": "Merity, Xiong, Bradbury, Socher (2016), Pointer Sentinel Mixture Models",
+     "file": "wikitext-2-raw/wiki.test.raw",
+     "license": "CC BY-SA 3.0",
+     "test_sha256": "173c87a53759e0201f33e0ccf978e510c2042d7f2cb78229d9a50d79b9e7dd08",
+     "url": "https://huggingface.co/datasets/ggml-org/ci/resolve/main/wikitext-2-raw-v1.zip",
+     "zip_sha256": "ef7edb566e3e2b2d31b29c1fdb0c89a4cc683597484c3dc2517919c615435a11"
+    },
+    "python": {
+     "files_sha256": {
+      "argparse.py": "951270b8601d50c8db96afa4bf9770488b024975735790413805db7cbe36c875",
+      "bisect.py": "f1cf7b85fc36b5da249813fc5ab97d9464f8cc1bc817f7146206fa2713e35999",
+      "calendar.py": "519c59b7a52e45f9c8056ed8cc8cede5be4bfa16d2179c1db1b01688ac1935b3",
+      "collections/__init__.py": "a090a33d65e65cda1a1098d9505f99f5ae0003caa4c1d0885bc1eebf0de0aa28",
+      "colorsys.py": "65e3dfbf7bad61d4d7d7731a69dd7e75a347fd350d91327a51010a94e6fd2f1d",
+      "copy.py": "d6b858961b91b48a4bf5a115b0420c890d677bdf058ab2323a8a75298eed47db",
+      "csv.py": "bd242c88ac4fd905cc64121e6fc9714c32b9e6031f52a03296aa8d28b32903df",
+      "dataclasses.py": "18b8b97f6c43ece379793745dfd505ed713a4c86bc6babdcdec593101b5f4399",
+      "difflib.py": "0fc85357cdf45c242079be40245466b7b014b6f5f35064eec3d1b951e00d31ca",
+      "fnmatch.py": "95391dac2ce9f60084d65eba2f4b9d9735e28136d55b684e1fde7d6342555963",
+      "fractions.py": "0669c58fc593177e76f879e92598886747dc69747223bf7f54a9c405aa91286d",
+      "functools.py": "df5f4d24f8b6d8fd40e1296fb4fc00f12803674b5707b222b0584155050caebe",
+      "glob.py": "7cb62aa95d960ef68997b153b32cc94ecd000637cf8c4c9c36556f4c110e510e",
+      "graphlib.py": "2a29e0adee584dc76251afef1236d7bedf250aca27911f91a4d442133ce81117",
+      "heapq.py": "6d43277e5c76fc0f073cd388fcff852d14d068f6bb6d4886c340f8b75a1229a9",
+      "json/decoder.py": "302ce57cb6f411122d7ef2ad2997c1fc0f184849fab3f1f585752f18f2195c73",
+      "json/encoder.py": "bfaf651515edeb7b8c4d4aef5fcd2a650d817e47ec85ac4606e5be2e4dd5bbb4",
+      "pprint.py": "1585c8d74d7f485590db2af46680ae0a73737ca9fb66022b2bcbbc4c4925e203",
+      "queue.py": "5c2a0057e95a12f5de3e5c7d3f8de747eaea7139a5eb64626f185d93f48f8b79",
+      "reprlib.py": "76003eea30d186a99d125decc9def6ae32c7b389d3db00f91aaf02229bf2714f",
+      "shlex.py": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+      "statistics.py": "80b677e786418c299ced99993f4a89804d4532e0b5e26971286713a6de538c18",
+      "string.py": "24aeae1f0526250f442022022bf98df9a823b1cb330543ee79e70e44907462e9",
+      "textwrap.py": "30f3d833950d53e168cc021961574b553f56aed84458712b2eb29c6495843d46"
+     },
+     "license": "PSF License 2.0",
+     "python": "3.13.12",
+     "stdlib": "~/miniconda3/lib/python3.13"
+    }
+   },
+   "token_sha256": "d622552aa50539f2b1569a05244579643e1e1558a9968b97facac295b5ccd6e4",
+   "tokenizer": {
+    "binary": "/data/repos/qwen4-research/computational-assays/native/batch_tokenize",
+    "fingerprint": "8b62a90c5880a0fe22370d016d59f0a7a3c7ac0611900ce078372490eb463444",
+    "gguf": "/data/repos/qwen4-research/models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"
+   }
+  }
+ }
+}

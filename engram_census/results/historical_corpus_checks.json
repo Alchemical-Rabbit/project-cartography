@@ -1,0 +1,116 @@
+{
+  "provenance": {
+    "script": "engram_census/scripts/build_historical_corpus.py",
+    "script_sha256": "f83a78a61c759c5cd693fb0f65e6e2b511940b2c50f7f1ee802e424a956d84a6",
+    "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+    "utc": "2026-12-12T02:09:30.209582+00:00",
+    "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+    "numpy": "2.5.5",
+    "python": "3.13.12",
+    "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+    "gpu_used": false,
+    "model_inference_used": false,
+    "census_version": "engram-census/1.0",
+    "implementation_sha256": {
+      "census_common.py": "9e78456635931c17f8805d9fcfb996265f3748ab17065f9ecf957cd98565634a",
+      "scripts/engram.py": "4dee2c9b5c54059951de538bd836131775c49ce9ece32ac6e5c8503fd9cec38a",
+      "scripts/carto_common.py": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724"
+    }
+  },
+  "store": {
+    "name": "historical",
+    "npz": "data/historical.npz",
+    "records": "data/historical.records.jsonl.gz",
+    "npz_sha256": "12dbe29e576402e5744ea02515181dfb80e1496e92cd9502c538e620925d1085",
+    "records_sha256": "8178b15718ea5c3ed217641e8dbbe14d858999e0ffe555bf96313a13479ca23d",
+    "token_sha256": "380cd0f72c2b71ef1db0c576a4fefec00b8a809c9b8171a8afb588c67e57a062",
+    "n_sequences": 4651,
+    "n_tokens": 1337303,
+    "population": "project-vivisection archived token tapes",
+    "source_repo": "malzzz/project-vivisection",
+    "source_commit": "c906b331ad153353d97bd6c0fe28e30d90a70ce7",
+    "source_files_sha256": {
+      "phase3/population/final/sites.jsonl": "1b8b0fd824c9f1687cf487117e1476e4d722789c8c0eddc619236cc3da97aaf7",
+      "phase4/native/sources.jsonl": "240e6ea7e5800ad312394173f57aa25a068d4854564f80bf1319f94f16299a0e",
+      "phase5/native/sources.jsonl": "4aefa40446dc8f7df9433d6d7d714c154835f3f55eb41b06fdb1a2ca7b255df2",
+      "phase55/panel/roster.jsonl": "e9d92312461302fae0b7baf6d8bfc1a09c437ff20e006f17a65ddfb0b7b1408d",
+      "phase55/panel/cpu-jobs.jsonl": "bb844c5dcd7ef652dd999dbe5e60b2367ff3add8d6d1408bf70e78d043ccfad7",
+      "phase6/native/discovery/results.jsonl": "a1c0e2f4a72ab3fa04cca0ca93997ec9a2b221e3fddf9313d10a6976bfa8990c",
+      "phase6/subjects/screen.jsonl": "597c14212b6a78cc709a975d3609bac5311c947b4bd112189d910b0c5d9e5914",
+      "phase6/subjects/reserve.jsonl": "83e2aa0b81ee1121433a738752412abef9821565b7e08db19cc75f8a8bb060d9",
+      "phase6/subjects/rescue/screen.jsonl": "ea4de64dc25e7525e4b38b8f4c93f9f2063be7e306bbbcd731d916054c26a0b3",
+      "phase6/subjects/rescue/reserve.jsonl": "2a2c3bbb89e56b89f317037b941f38df8cb26af11aa0aceae74697b2772d028f",
+      "phase7/native/discovery-stock/results.jsonl": "3b0995842df0a977ad5d02899c32790bf520927537f34db2020f275cf9e5b95d",
+      "phase7/subjects/discovery.jsonl": "ebd53f90d0706525f26a0369ab35f8e6bdc783e3091b1a288815e5c18d104564",
+      "phase7r/native/stage-a-count/results.jsonl": "fed0b5a67bf24bc08234b6e6b2940a91b38bcc4fe0add0ef40ef5c8abf90b2bd",
+      "phase7r/native/stage-a-assays/results.jsonl": "56e070adecaf6853f22cdf2e4dbd95e34b438e32a568fa8bcef76a07378b107d",
+      "phase7r/subjects/stage-a.jsonl": "7f4d7444355cb5c6cf7b9050b9d116906ae5d17428e473e94b451b6d7c0139f9",
+      "phase7r/assays/stage-a.jsonl": "507669eedaebcc085a53debdf6e1f315fd42dedb32d8c5bcd8ff5af3338c8d2d",
+      "phase7o/native/discovery/results.jsonl": "1f02e927217535371cd2e4a518d4b2d94c688d2b64c34c5aad696cdeed0e9f23",
+      "phase7o/subjects/discovery.jsonl": "879cc0aa4c9148ea1df3bfe9d05efaed8247ba3e846be6d4fd91fdbb93755713",
+      "phase7o/subjects/discovery-queries.jsonl": "8d352feb557d9124ed5cba2ee337b407069314ae40a87207f25b96d5a1c03d39",
+      "phase7o/native/validation/results.jsonl": "3b6d7c596b9a80d94830bac0e835b66cf7f0c213510b82ab90317ab643a56a49",
+      "phase7o/subjects/validation.jsonl": "5e10bc7366956308c30ad24e07abfe8ce04b01902fd2aa4dd34a92d3cd2516cf",
+      "phase7o/subjects/validation-queries.jsonl": "ce13682626e2d4e6f4ee7e9a8bb9516e82e45bef7e847b3ccf611a7c9a41d3c4",
+      "phase8/native/development/results.jsonl.gz": "28255d3328d471c8f3312bbee7820dd9b8ba0d0f8d221b57b6a9705e4c972b45",
+      "phase8/subjects/development.jsonl": "5e3cce9e7aecec58f64fb30c69401720aa5b05eb65772f479e42516ab1908680"
+    },
+    "source_files_clean_in_git": true,
+    "sealed_refused": [
+      "phase7/subjects/confirmation.jsonl",
+      "phase7r/subjects/stage-b-3.jsonl",
+      "phase7r/subjects/stage-b-4.jsonl",
+      "phase7r/subjects/stage-b-6.jsonl",
+      "phase7r/subjects/stage-b-8.jsonl",
+      "phase7r/subjects/causal-3.jsonl",
+      "phase7r/subjects/causal-4.jsonl",
+      "phase7r/subjects/causal-6.jsonl",
+      "phase7r/subjects/causal-8.jsonl",
+      "phase8/subjects/replication.jsonl"
+    ]
+  },
+  "checks": {
+    "viv_p3_math": {
+      "sequences": 106,
+      "tokens": 157701
+    },
+    "viv_p4_math": {
+      "sequences": 24,
+      "tokens": 20787
+    },
+    "viv_p5_reasoning": {
+      "sequences": 54,
+      "tokens": 114830
+    },
+    "viv_p55_closure": {
+      "site_join_ok": 31,
+      "sequences": 33,
+      "tokens": 23519
+    },
+    "viv_p6_retrieval": {
+      "prefix_sha_ok": 144,
+      "sequences": 144,
+      "tokens": 70932,
+      "with_stock_open": 12
+    },
+    "viv_p7_cardinality": {
+      "sequences": 60,
+      "tokens": 12237
+    },
+    "viv_p7r_cardinality": {
+      "with_stock_open": 630,
+      "sequences": 630,
+      "tokens": 276411
+    },
+    "viv_p7o_collections": {
+      "with_stock_open": 864,
+      "sequences": 864,
+      "tokens": 278229
+    },
+    "viv_p8_membership": {
+      "prompt_sha_ok": 2736,
+      "sequences": 2736,
+      "tokens": 382657
+    }
+  }
+}
