@@ -10,3 +10,6 @@ __pycache__/
 # Cartography II derived data and cached external artifacts (large / third-party; regenerable)
 /engram_census/data/
 /engram_census/external/
+
+# External-checkpoint addendum: downloaded third-party bytes (untrusted, re-fetchable)
+/external_checkpoint/external/

@@ -1,0 +1,1425 @@
+{
+ "provenance": {
+  "script": "external_checkpoint/scripts/xc_findings.py",
+  "script_sha256": "f783ef20dc0d06ec7caa2e4770757372275db6d9ede5e11327fe14024f3ee19a",
+  "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+  "utc": "2026-12-12T04:41:00.212037+00:00",
+  "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+  "numpy": "2.5.5",
+  "python": "3.13.12",
+  "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+  "gpu_used": false,
+  "model_inference_used": false,
+  "xc_version": "external-checkpoint/1.0",
+  "pinned_revisions": {
+   "davidau": [
+    "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+    "09af7728e89bf8479988fccb07bf40f27277b4dd"
+   ],
+   "daslab": [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "5ad37d0645bfce69cab202c1077fad1243e25bed"
+   ]
+  },
+  "implementation_sha256": {
+   "render_sandboxed.py": "6c2fa0db87b1d5b8f86426dc7d19cd236f40bb2bf01130082314f41aadd483fb",
+   "xc_common.py": "fc5a21e01d7c36af4ac4f26b21242bcbfbf0de8e09cd7662fa7b76bbe62e9d1d",
+   "xc_daslab.py": "f94642a4cccaaa07553b8d960d45c32553bf7cd67b1ad4b860f9578cc06e8d87",
+   "xc_engram.py": "0663dbb548027e98b87805dc5859d6df61342855e495c8973be0abc6f4bf6b68",
+   "xc_engram_fullhash.py": "70bb48b1618b618530869fbc1097401673bbe63a46b418017a959be0b90a1f02",
+   "xc_findings.py": "f783ef20dc0d06ec7caa2e4770757372275db6d9ede5e11327fe14024f3ee19a",
+   "xc_hc_precision.py": "44c798f6c7e5862e90f46109ae24cbafe15bebad6e3741206b4c34ad530862de",
+   "xc_headers.py": "faf4becaa2c0304ed9280b1416228a961a7bbda0b2c4fcb8828acb35db91269b",
+   "xc_payloads.py": "ff4e16e7530f23e3fd470009f3adcadcc9e5be805f3a3d87b343aed543678419",
+   "xc_template.py": "b0732f87d98f8694bb2634a75c62e0a8bbe796eaed23b230515a4b042f68c5ae",
+   "engram_census/scripts/gguf_head.py": "a9a163f6fe061031ca36b595ab94125b38bfeac0f32fc68e44451298103773b7"
+  }
+ },
+ "scope": "exploratory external-checkpoint addendum to Project Cartography; CPU only; no inference",
+ "targets": {
+  "davidau": {
+   "repo": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+   "revision": "09af7728e89bf8479988fccb07bf40f27277b4dd"
+  },
+  "daslab": {
+   "repo": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "revision": "5ad37d0645bfce69cab202c1077fad1243e25bed"
+  }
+ },
+ "evidence_classes": {
+  "byte_identity": "SHA-256 or byte equality of published bytes against local or other published bytes",
+  "exact_requantization": "published quantized blocks byte-equal to the pinned runtime's ggml_quantize_chunk (imatrix=NULL) of our immutable BF16 values",
+  "rendered_tape": "template rendered by the runtime's own engine (and a Jinja2 sandbox), tokenized by the pinned vocab-only tokenizer, compared with the official Qwen4ChatEncoder",
+  "static_parse": "parsed metadata, tensor tables or template text (no execution)",
+  "source_reading": "reading the pinned runtime's source (f7c9e791)",
+  "reconstructed_static_value": "a Cartography quantity recomputed exactly from weights on CPU",
+  "descriptive_correlation": "rank correlation between published allocation and Cartography observations",
+  "third_party_claim": "statement in a model card; not independently verified here"
+ },
+ "findings": [
+  {
+   "id": "T1",
+   "task": 1,
+   "statement": "DavidAU's chat template is one 253,127-byte template, byte-identical in all 7 DavidAU main shards checked; stock (unsloth) is 11,373 bytes; the official compat template, DASLab's and our BF16 GGUF's are 11,670 bytes and identical to each other.",
+   "evidence_class": "byte_identity",
+   "source": "headers.json:release_template_identity",
+   "davidau_sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653",
+   "stock_sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78",
+   "official_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+  },
+  {
+   "id": "T2",
+   "task": 1,
+   "statement": "The template adds a mode system: {REASON:<mode>} in a user message selects one of 58 modes (prefix x=xhigh, 0=low, i=off); kwargs default_effort_override / reasoning_effort_keep / enable_thinking_keep also select it. Plain effort names map to empty text. Outside the injection block the rendering tail equals the official template except that the unknown-role raise_exception is commented out.",
+   "evidence_class": "static_parse",
+   "source": "template_static.json:templates.davidau_structure"
+  },
+  {
+   "id": "T3",
+   "task": 1,
+   "statement": "Ordinary use adds no instructions: for 9 ordinary scenarios (user, system+user, multi-turn, tools, effort low/xhigh/off, enable_thinking true/false) DavidAU's token tape equals the official encoder's.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[class=ordinary]",
+   "ordinary_identical": "9/9"
+  },
+  {
+   "id": "T4",
+   "task": 1,
+   "statement": "A selected mode inserts its instruction text as an extra complete turn of the same role before every user, assistant (history) and tool message; a caller's system message instead gets the instruction prepended inside its own turn. The official effort system turn is unchanged. Added tokens for one user turn: omni +949, deeptree +738, hyper +705, socrates +118, logic +146, einstein +287, ultra +902; deeptree system+user +1472, deeptree 2-turn +2214, logic with a tool turn +438.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[class=mode]",
+   "turns_example": {
+    "official": [
+     [
+      "system",
+      157,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      33,
+      true
+     ],
+     [
+      "tool",
+      7,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "davidau": [
+     [
+      "system",
+      157,
+      false
+     ],
+     [
+      "user",
+      146,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      146,
+      false
+     ],
+     [
+      "assistant",
+      33,
+      true
+     ],
+     [
+      "tool",
+      146,
+      false
+     ],
+     [
+      "tool",
+      7,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T5",
+   "task": 1,
+   "statement": "Neutral computational modes differ in kind: logic and socrates are short (140/112 tokens) and carry no format, verbosity, multi-candidate or sampler directives; deeptree, hyper, omni and ultra are 700-950-token 'operating system' personas demanding exhaustive structured output (deeptree: three paths with confidence scores); 'einstein' is a brainstorming persona with in-text sampler settings ([Temperature: 1.25] [TopP: .2]) and 20 idea candidates.",
+   "evidence_class": "static_parse",
+   "source": "template_modes.json:modes",
+   "modes": {
+    "logic": {
+     "tokens_as_data": 140,
+     "flags": {
+      "sampler_settings_in_text": 0,
+      "reasoning_channel_directives": 0,
+      "output_format_directives": 0,
+      "verbosity_mandates": 0,
+      "multi_candidate_generation": 0,
+      "self_scoring": 0,
+      "persona_assignment": 0,
+      "short_answer_bypass": 0,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "You reason strictly from foundational First Principles. Do not rely on analogies, trends, or \"how things are normally do"
+    },
+    "socrates": {
+     "tokens_as_data": 112,
+     "flags": {
+      "sampler_settings_in_text": 0,
+      "reasoning_channel_directives": 0,
+      "output_format_directives": 0,
+      "verbosity_mandates": 0,
+      "multi_candidate_generation": 0,
+      "self_scoring": 0,
+      "persona_assignment": 0,
+      "short_answer_bypass": 0,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "Before you answer, you must interrogate the premise of the user's request using basic Socratic questioning. Break your r"
+    },
+    "einstein": {
+     "tokens_as_data": 281,
+     "flags": {
+      "sampler_settings_in_text": 2,
+      "reasoning_channel_directives": 0,
+      "output_format_directives": 0,
+      "verbosity_mandates": 0,
+      "multi_candidate_generation": 3,
+      "self_scoring": 0,
+      "persona_assignment": 0,
+      "short_answer_bypass": 0,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "[SYSTEM]"
+    },
+    "deeptree": {
+     "tokens_as_data": 732,
+     "flags": {
+      "sampler_settings_in_text": 0,
+      "reasoning_channel_directives": 1,
+      "output_format_directives": 1,
+      "verbosity_mandates": 2,
+      "multi_candidate_generation": 3,
+      "self_scoring": 4,
+      "persona_assignment": 1,
+      "short_answer_bypass": 0,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]"
+    },
+    "hyper": {
+     "tokens_as_data": 699,
+     "flags": {
+      "sampler_settings_in_text": 0,
+      "reasoning_channel_directives": 0,
+      "output_format_directives": 2,
+      "verbosity_mandates": 3,
+      "multi_candidate_generation": 0,
+      "self_scoring": 0,
+      "persona_assignment": 1,
+      "short_answer_bypass": 0,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "[SYSTEM OPERATING SYSTEM: MECE HYPER-STRUCTURE DECONSTRUCTOR v3.0]"
+    },
+    "ultra": {
+     "tokens_as_data": 896,
+     "flags": {
+      "sampler_settings_in_text": 0,
+      "reasoning_channel_directives": 0,
+      "output_format_directives": 3,
+      "verbosity_mandates": 4,
+      "multi_candidate_generation": 1,
+      "self_scoring": 0,
+      "persona_assignment": 1,
+      "short_answer_bypass": 2,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "# SYSTEM PROMPT: xULTRA (Omni-Cognitive Engine)"
+    },
+    "omni": {
+     "tokens_as_data": 943,
+     "flags": {
+      "sampler_settings_in_text": 0,
+      "reasoning_channel_directives": 2,
+      "output_format_directives": 6,
+      "verbosity_mandates": 4,
+      "multi_candidate_generation": 0,
+      "self_scoring": 0,
+      "persona_assignment": 1,
+      "short_answer_bypass": 0,
+      "promotion_links": 0,
+      "special_token_strings": 0
+     },
+     "title": "[SYSTEM OPERATING SYSTEM: OMNI-DIMENSIONAL QUANTUM FRAMEWORK v5.0]"
+    }
+   }
+  },
+  {
+   "id": "T6",
+   "task": 3,
+   "statement": "Answer boundary: at the effort the template resolves, the generation prefix equals the official encoder's in all 31 scenarios (<|im_start|>assistant\\n<think>, plus </think> when effort is off); <|im_end|> and the EOS ids are unchanged; instruction texts contain no special-token strings, so each injected turn adds exactly 2 special tokens (its delimiters). Boundary changes arise only through the effort switches in T8.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[].davidau_vs_official_intended.generation_prefix_identical",
+   "generation_prefix_identical": "31/31"
+  },
+  {
+   "id": "T7",
+   "task": 3,
+   "statement": "Response-channel differences: in multi-turn history the instruction appears as a fake assistant turn (rendered without <think>) before each real assistant turn, and as an extra tool-role turn before each tool result; the model therefore sees instructions attributed to itself and to tools.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[id=mode_deeptree_multiturn, mode_logic_tools_multiturn]"
+  },
+  {
+   "id": "T8",
+   "task": 3,
+   "statement": "Silent effort switches: any user text containing '{REASON:i' (e.g. a quoted log line '{REASON:invalid}') switches reasoning off (<think></think>), '{REASON:x' switches to xhigh; the tag text stays in the message. The documented {REASON:xhigh} renders effort 'high'; {REASON:007} renders effort 'low' and leaves the tag in the text. The single word 'help' (and 6 variants) is rewritten and replaced by a +3590-token help prompt with promotion and donation links.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[class=edge]"
+  },
+  {
+   "id": "T9",
+   "task": 2,
+   "statement": "Both template engines agree: every DavidAU render by the runtime's engine equals the Jinja2 ImmutableSandboxedEnvironment render; stock and official templates equal the official encoder on all 31 scenarios.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[].renders.davidau.jinja2_sandbox_identical",
+   "sandbox_identical": "31/31"
+  },
+  {
+   "id": "T10",
+   "task": 2,
+   "statement": "Prompt-position consequences of a mode: user content starts later by the inserted length, and inserted tokens address new Engram rows and enter the GDN recurrent state; all single-turn modes stay far below the QSA identity limit (rank 2050) for short prompts.",
+   "evidence_class": "rendered_tape",
+   "source": "token_tapes.json:scenarios[].davidau_vs_official_intended.last_user_turn_start"
+  },
+  {
+   "id": "W1",
+   "task": 4,
+   "statement": "Vocabulary, token types and merges are byte-identical across stock, BF16, DavidAU and DASLab files.",
+   "evidence_class": "byte_identity",
+   "source": "headers.json:files[].tokenizer_hashes"
+  },
+  {
+   "id": "W2",
+   "task": 4,
+   "statement": "DavidAU Q4_K_M metadata differs from stock only in naming/tags, an added bos_token_id (248044; add_bos stays false and the template never emits a BOS), the chat template, and the absence of imatrix keys.",
+   "evidence_class": "static_parse",
+   "source": "headers.json:kv_diffs.stock_main__vs__davidau_q4km"
+  },
+  {
+   "id": "W3",
+   "task": 4,
+   "statement": "Tensor inventory: same 911 names and shapes as stock; 412/911 tensor types agree. DavidAU uses plain Q4_K/Q6_K where stock UD uses Q8_0 (HC, GDN, attention, shared experts), BF16 (Engram ple_key/ple_value) or IQ4_XS/Q5_K (experts).",
+   "evidence_class": "static_parse",
+   "source": "tensor_inventory.json",
+   "bpw": {
+    "stock_main": {
+     "engram_module": {
+      "params": 21028864,
+      "bytes": 42106880,
+      "bits_per_weight": 16.0187,
+      "type_share": {
+       "BF16": 0.9973,
+       "F16": 0.0016,
+       "F32": 0.0012
+      }
+     },
+     "final_hc_reduction": {
+      "params": 4202496,
+      "bytes": 4489216,
+      "bits_per_weight": 8.5458,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "gated_deltanet": {
+      "params": 1011553920,
+      "bytes": 1077680640,
+      "bits_per_weight": 8.523,
+      "type_share": {
+       "Q8_0": 0.999,
+       "F32": 0.001
+      }
+     },
+     "gated_full_attention": {
+      "params": 272634880,
+      "bytes": 289689600,
+      "bits_per_weight": 8.5004,
+      "type_share": {
+       "Q8_0": 1.0,
+       "F32": 0.0
+      }
+     },
+     "hc_attn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "hc_ffn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "input_embedding": {
+      "params": 508559360,
+      "bytes": 349634560,
+      "bits_per_weight": 5.5,
+      "type_share": {
+       "Q5_K": 1.0
+      }
+     },
+     "mtp_block": {
+      "params": 858624768,
+      "bytes": 593886208,
+      "bits_per_weight": 5.5334,
+      "type_share": {
+       "Q5_K": 0.9978,
+       "BF16": 0.0015,
+       "F32": 0.0007
+      }
+     },
+     "qsa_indexer": {
+      "params": 13109760,
+      "bytes": 26224640,
+      "bits_per_weight": 16.0031,
+      "type_share": {
+       "BF16": 0.9998,
+       "F32": 0.0002
+      }
+     },
+     "routed_experts": {
+      "params": 32212254720,
+      "bytes": 20149436416,
+      "bits_per_weight": 5.0042,
+      "type_share": {
+       "Q4_K": 0.4,
+       "Q5_K": 0.4,
+       "IQ4_XS": 0.1333,
+       "Q6_K": 0.0667
+      }
+     },
+     "router": {
+      "params": 20971520,
+      "bytes": 83886080,
+      "bits_per_weight": 32.0,
+      "type_share": {
+       "F32": 1.0
+      }
+     },
+     "shared_expert": {
+      "params": 125911040,
+      "bytes": 134021120,
+      "bits_per_weight": 8.5153,
+      "type_share": {
+       "Q8_0": 0.9993,
+       "F32": 0.0007
+      }
+     },
+     "unembedding": {
+      "params": 508559360,
+      "bytes": 540344320,
+      "bits_per_weight": 8.5,
+      "type_share": {
+       "Q8_0": 1.0
+      }
+     }
+    },
+    "stock_bf16": {
+     "engram_module": {
+      "params": 21028864,
+      "bytes": 42106880,
+      "bits_per_weight": 16.0187,
+      "type_share": {
+       "BF16": 0.9988,
+       "F32": 0.0012
+      }
+     },
+     "engram_table": {
+      "params": 20480458752,
+      "bytes": 40960917504,
+      "bits_per_weight": 16.0,
+      "type_share": {
+       "BF16": 1.0
+      }
+     },
+     "final_hc_reduction": {
+      "params": 4202496,
+      "bytes": 8421376,
+      "bits_per_weight": 16.0312,
+      "type_share": {
+       "BF16": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "gated_deltanet": {
+      "params": 1011553920,
+      "bytes": 2025085440,
+      "bits_per_weight": 16.0156,
+      "type_share": {
+       "BF16": 0.999,
+       "F32": 0.001
+      }
+     },
+     "gated_full_attention": {
+      "params": 272634880,
+      "bytes": 545280000,
+      "bits_per_weight": 16.0003,
+      "type_share": {
+       "BF16": 1.0,
+       "F32": 0.0
+      }
+     },
+     "hc_attn_read_write": {
+      "params": 169410560,
+      "bytes": 339476480,
+      "bits_per_weight": 16.0309,
+      "type_share": {
+       "BF16": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "hc_ffn_read_write": {
+      "params": 169410560,
+      "bytes": 339476480,
+      "bits_per_weight": 16.0309,
+      "type_share": {
+       "BF16": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "input_embedding": {
+      "params": 508559360,
+      "bytes": 1017118720,
+      "bits_per_weight": 16.0,
+      "type_share": {
+       "BF16": 1.0
+      }
+     },
+     "mtp_block": {
+      "params": 858624768,
+      "bytes": 1718373376,
+      "bits_per_weight": 16.0105,
+      "type_share": {
+       "BF16": 0.9993,
+       "F32": 0.0007
+      }
+     },
+     "qsa_indexer": {
+      "params": 13109760,
+      "bytes": 26224640,
+      "bits_per_weight": 16.0031,
+      "type_share": {
+       "BF16": 0.9998,
+       "F32": 0.0002
+      }
+     },
+     "routed_experts": {
+      "params": 32212254720,
+      "bytes": 64424509440,
+      "bits_per_weight": 16.0,
+      "type_share": {
+       "BF16": 1.0
+      }
+     },
+     "router": {
+      "params": 20971520,
+      "bytes": 83886080,
+      "bits_per_weight": 32.0,
+      "type_share": {
+       "F32": 1.0
+      }
+     },
+     "shared_expert": {
+      "params": 125911040,
+      "bytes": 251985920,
+      "bits_per_weight": 16.0104,
+      "type_share": {
+       "BF16": 0.9993,
+       "F32": 0.0007
+      }
+     },
+     "unembedding": {
+      "params": 508559360,
+      "bytes": 1017118720,
+      "bits_per_weight": 16.0,
+      "type_share": {
+       "BF16": 1.0
+      }
+     }
+    },
+    "davidau_q4km": {
+     "engram_module": {
+      "params": 21028864,
+      "bytes": 11960320,
+      "bits_per_weight": 4.5501,
+      "type_share": {
+       "Q4_K": 0.9973,
+       "F16": 0.0016,
+       "F32": 0.0012
+      }
+     },
+     "final_hc_reduction": {
+      "params": 4202496,
+      "bytes": 2392064,
+      "bits_per_weight": 4.5536,
+      "type_share": {
+       "Q4_K": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "gated_deltanet": {
+      "params": 1011553920,
+      "bytes": 663230976,
+      "bits_per_weight": 5.2452,
+      "type_share": {
+       "Q4_K": 0.6507,
+       "Q6_K": 0.3483,
+       "F32": 0.001
+      }
+     },
+     "gated_full_attention": {
+      "params": 272634880,
+      "bytes": 154996736,
+      "bits_per_weight": 4.5481,
+      "type_share": {
+       "Q4_K": 0.9769,
+       "Q6_K": 0.0231,
+       "F32": 0.0
+      }
+     },
+     "hc_attn_read_write": {
+      "params": 169410560,
+      "bytes": 96419840,
+      "bits_per_weight": 4.5532,
+      "type_share": {
+       "Q4_K": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "hc_ffn_read_write": {
+      "params": 169410560,
+      "bytes": 107402240,
+      "bits_per_weight": 5.0718,
+      "type_share": {
+       "Q4_K": 0.7466,
+       "Q6_K": 0.2515,
+       "F32": 0.0019
+      }
+     },
+     "input_embedding": {
+      "params": 508559360,
+      "bytes": 286064640,
+      "bits_per_weight": 4.5,
+      "type_share": {
+       "Q4_K": 1.0
+      }
+     },
+     "mtp_block": {
+      "params": 858624768,
+      "bytes": 557088000,
+      "bits_per_weight": 5.1905,
+      "type_share": {
+       "Q4_K": 0.6803,
+       "Q6_K": 0.3176,
+       "BF16": 0.0015,
+       "F32": 0.0007
+      }
+     },
+     "qsa_indexer": {
+      "params": 13109760,
+      "bytes": 26224640,
+      "bits_per_weight": 16.0031,
+      "type_share": {
+       "BF16": 0.9998,
+       "F32": 0.0002
+      }
+     },
+     "routed_experts": {
+      "params": 32212254720,
+      "bytes": 19503513600,
+      "bits_per_weight": 4.8438,
+      "type_share": {
+       "Q4_K": 0.8333,
+       "Q6_K": 0.1667
+      }
+     },
+     "router": {
+      "params": 20971520,
+      "bytes": 83886080,
+      "bits_per_weight": 32.0,
+      "type_share": {
+       "F32": 1.0
+      }
+     },
+     "shared_expert": {
+      "params": 125911040,
+      "bytes": 76513280,
+      "bits_per_weight": 4.8614,
+      "type_share": {
+       "Q4_K": 0.8328,
+       "Q6_K": 0.1666,
+       "F32": 0.0007
+      }
+     },
+     "unembedding": {
+      "params": 508559360,
+      "bytes": 417177600,
+      "bits_per_weight": 6.5625,
+      "type_share": {
+       "Q6_K": 1.0
+      }
+     }
+    },
+    "davidau_q8_0": {
+     "engram_module": {
+      "params": 21028864,
+      "bytes": 22446080,
+      "bits_per_weight": 8.5392,
+      "type_share": {
+       "Q8_0": 0.9973,
+       "F16": 0.0016,
+       "F32": 0.0012
+      }
+     },
+     "final_hc_reduction": {
+      "params": 4202496,
+      "bytes": 4489216,
+      "bits_per_weight": 8.5458,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "gated_deltanet": {
+      "params": 1011553920,
+      "bytes": 1077680640,
+      "bits_per_weight": 8.523,
+      "type_share": {
+       "Q8_0": 0.999,
+       "F32": 0.001
+      }
+     },
+     "gated_full_attention": {
+      "params": 272634880,
+      "bytes": 289689600,
+      "bits_per_weight": 8.5004,
+      "type_share": {
+       "Q8_0": 1.0,
+       "F32": 0.0
+      }
+     },
+     "hc_attn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "hc_ffn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "input_embedding": {
+      "params": 508559360,
+      "bytes": 540344320,
+      "bits_per_weight": 8.5,
+      "type_share": {
+       "Q8_0": 1.0
+      }
+     },
+     "mtp_block": {
+      "params": 858624768,
+      "bytes": 915168256,
+      "bits_per_weight": 8.5268,
+      "type_share": {
+       "Q8_0": 0.9978,
+       "BF16": 0.0015,
+       "F32": 0.0007
+      }
+     },
+     "qsa_indexer": {
+      "params": 13109760,
+      "bytes": 26224640,
+      "bits_per_weight": 16.0031,
+      "type_share": {
+       "BF16": 0.9998,
+       "F32": 0.0002
+      }
+     },
+     "routed_experts": {
+      "params": 32212254720,
+      "bytes": 34225520640,
+      "bits_per_weight": 8.5,
+      "type_share": {
+       "Q8_0": 1.0
+      }
+     },
+     "router": {
+      "params": 20971520,
+      "bytes": 83886080,
+      "bits_per_weight": 32.0,
+      "type_share": {
+       "F32": 1.0
+      }
+     },
+     "shared_expert": {
+      "params": 125911040,
+      "bytes": 134021120,
+      "bits_per_weight": 8.5153,
+      "type_share": {
+       "Q8_0": 0.9993,
+       "F32": 0.0007
+      }
+     },
+     "unembedding": {
+      "params": 508559360,
+      "bytes": 540344320,
+      "bits_per_weight": 8.5,
+      "type_share": {
+       "Q8_0": 1.0
+      }
+     }
+    },
+    "davidau_gsq_iq2s": {
+     "engram_module": {
+      "params": 21028864,
+      "bytes": 42106880,
+      "bits_per_weight": 16.0187,
+      "type_share": {
+       "BF16": 0.9988,
+       "F32": 0.0012
+      }
+     },
+     "final_hc_reduction": {
+      "params": 4202496,
+      "bytes": 8421376,
+      "bits_per_weight": 16.0312,
+      "type_share": {
+       "BF16": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "gated_deltanet": {
+      "params": 1011553920,
+      "bytes": 596400640,
+      "bits_per_weight": 4.7167,
+      "type_share": {
+       "IQ4_XS": 0.5142,
+       "Q5_K": 0.2737,
+       "Q4_K": 0.2073,
+       "BF16": 0.0039,
+       "F32": 0.001
+      }
+     },
+     "gated_full_attention": {
+      "params": 272634880,
+      "bytes": 189943808,
+      "bits_per_weight": 5.5736,
+      "type_share": {
+       "IQ4_XS": 0.4923,
+       "Q4_K": 0.1846,
+       "Q5_K": 0.1846,
+       "BF16": 0.0769,
+       "Q6_K": 0.0615,
+       "F32": 0.0
+      }
+     },
+     "hc_attn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "hc_ffn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "input_embedding": {
+      "params": 508559360,
+      "bytes": 1017118720,
+      "bits_per_weight": 16.0,
+      "type_share": {
+       "BF16": 1.0
+      }
+     },
+     "mtp_block": {
+      "params": 858624768,
+      "bytes": 486792192,
+      "bits_per_weight": 4.5356,
+      "type_share": {
+       "Q4_K": 0.9978,
+       "BF16": 0.0015,
+       "F32": 0.0007
+      }
+     },
+     "qsa_indexer": {
+      "params": 13109760,
+      "bytes": 26224640,
+      "bits_per_weight": 16.0031,
+      "type_share": {
+       "BF16": 0.9998,
+       "F32": 0.0002
+      }
+     },
+     "routed_experts": {
+      "params": 32212254720,
+      "bytes": 10078912512,
+      "bits_per_weight": 2.5031,
+      "type_share": {
+       "IQ2_XXS": 0.275,
+       "IQ3_S": 0.25,
+       "IQ2_XS": 0.2333,
+       "IQ2_S": 0.125,
+       "IQ1_M": 0.05,
+       "IQ1_S": 0.05,
+       "IQ3_XXS": 0.0167
+      }
+     },
+     "router": {
+      "params": 20971520,
+      "bytes": 83886080,
+      "bits_per_weight": 32.0,
+      "type_share": {
+       "F32": 1.0
+      }
+     },
+     "shared_expert": {
+      "params": 125911040,
+      "bytes": 134021120,
+      "bits_per_weight": 8.5153,
+      "type_share": {
+       "Q8_0": 0.9993,
+       "F32": 0.0007
+      }
+     },
+     "unembedding": {
+      "params": 508559360,
+      "bytes": 349634560,
+      "bits_per_weight": 5.5,
+      "type_share": {
+       "Q5_K": 1.0
+      }
+     }
+    },
+    "daslab_gsq_iq2s": {
+     "engram_module": {
+      "params": 21028864,
+      "bytes": 42106880,
+      "bits_per_weight": 16.0187,
+      "type_share": {
+       "BF16": 0.9988,
+       "F32": 0.0012
+      }
+     },
+     "final_hc_reduction": {
+      "params": 4202496,
+      "bytes": 8421376,
+      "bits_per_weight": 16.0312,
+      "type_share": {
+       "BF16": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "gated_deltanet": {
+      "params": 1011553920,
+      "bytes": 596400640,
+      "bits_per_weight": 4.7167,
+      "type_share": {
+       "IQ4_XS": 0.5142,
+       "Q5_K": 0.2737,
+       "Q4_K": 0.2073,
+       "BF16": 0.0039,
+       "F32": 0.001
+      }
+     },
+     "gated_full_attention": {
+      "params": 272634880,
+      "bytes": 189943808,
+      "bits_per_weight": 5.5736,
+      "type_share": {
+       "IQ4_XS": 0.4923,
+       "Q4_K": 0.1846,
+       "Q5_K": 0.1846,
+       "BF16": 0.0769,
+       "Q6_K": 0.0615,
+       "F32": 0.0
+      }
+     },
+     "hc_attn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "hc_ffn_read_write": {
+      "params": 169410560,
+      "bytes": 180961280,
+      "bits_per_weight": 8.5455,
+      "type_share": {
+       "Q8_0": 0.9981,
+       "F32": 0.0019
+      }
+     },
+     "input_embedding": {
+      "params": 508559360,
+      "bytes": 1017118720,
+      "bits_per_weight": 16.0,
+      "type_share": {
+       "BF16": 1.0
+      }
+     },
+     "mtp_block": {
+      "params": 858624768,
+      "bytes": 486792192,
+      "bits_per_weight": 4.5356,
+      "type_share": {
+       "Q4_K": 0.9978,
+       "BF16": 0.0015,
+       "F32": 0.0007
+      }
+     },
+     "qsa_indexer": {
+      "params": 13109760,
+      "bytes": 26224640,
+      "bits_per_weight": 16.0031,
+      "type_share": {
+       "BF16": 0.9998,
+       "F32": 0.0002
+      }
+     },
+     "routed_experts": {
+      "params": 32212254720,
+      "bytes": 10078912512,
+      "bits_per_weight": 2.5031,
+      "type_share": {
+       "IQ2_XXS": 0.275,
+       "IQ3_S": 0.25,
+       "IQ2_XS": 0.2333,
+       "IQ2_S": 0.125,
+       "IQ1_M": 0.05,
+       "IQ1_S": 0.05,
+       "IQ3_XXS": 0.0167
+      }
+     },
+     "router": {
+      "params": 20971520,
+      "bytes": 83886080,
+      "bits_per_weight": 32.0,
+      "type_share": {
+       "F32": 1.0
+      }
+     },
+     "shared_expert": {
+      "params": 125911040,
+      "bytes": 134021120,
+      "bits_per_weight": 8.5153,
+      "type_share": {
+       "Q8_0": 0.9993,
+       "F32": 0.0007
+      }
+     },
+     "unembedding": {
+      "params": 508559360,
+      "bytes": 349634560,
+      "bits_per_weight": 5.5,
+      "type_share": {
+       "Q5_K": 1.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "W4",
+   "task": 4,
+   "statement": "No weight changes: 887/911 DavidAU Q4_K_M tensors and 887/911 Q8_0 tensors are byte-exact no-imatrix re-quantizations of our BF16 weights in the sampled windows. The 24 exceptions in both are all ssm_a (F32, converter-computed -exp(A_log)), relative error <= 6e-8; stock also differs from our BF16 on 11 ssm_a. 'NEO', '200x' and 'Turbo Brilliance' correspond to no weight change.",
+   "evidence_class": "exact_requantization",
+   "source": "payloads.json:A_davidau_q4km.summary, B_davidau_q8_0.summary",
+   "not_exact_kinds": {
+    "ssm_a": 24
+   },
+   "positive_control": "stock imatrix-quantized routed experts: 0/120 exact; all stock Q8_0/BF16/F32 tensors exact"
+  },
+  {
+   "id": "W5",
+   "task": 4,
+   "statement": "DavidAU's GSQ-RCO files are DASLab's files with the template replaced: 881/911 sampled tensors byte-identical, file size larger by exactly the template growth plus alignment (241,472 bytes in all four builds). The 30 differing tensors are exactly blk.40 (MTP): DavidAU carries the pre-7-December MTP, DASLab's current blk.40 equals our BF16 re-quantized. MTP is not loaded in stock inference (load_mtp=false); it matters only for --spec-type draft-mtp.",
+   "evidence_class": "byte_identity",
+   "source": "payloads.json:C_gsq_iq2s_pair; provenance.json",
+   "size_pairs": [
+    {
+     "quant": "IQ2_S",
+     "davidau_bytes": 13386633312,
+     "daslab_bytes": 13386391840,
+     "delta": 241472
+    },
+    {
+     "quant": "IQ3_S",
+     "davidau_bytes": 16614191200,
+     "daslab_bytes": 16613949728,
+     "delta": 241472
+    },
+    {
+     "quant": "IQ3_XXS",
+     "davidau_bytes": 15538155616,
+     "daslab_bytes": 15537914144,
+     "delta": 241472
+    },
+    {
+     "quant": "Q2_K_XL",
+     "davidau_bytes": 14463168608,
+     "daslab_bytes": 14462927136,
+     "delta": 241472
+    }
+   ]
+  },
+  {
+   "id": "W6",
+   "task": 4,
+   "statement": "Net precision of DavidAU's Q4_K_M versus our stock UD-Q4_K_M: lower on the components Cartography characterised (HC read/write 4.55-5.07 vs 8.55 bpw, Engram module 4.55 vs 16.0, GDN 5.25 vs 8.52, full attention 4.55 vs 8.50, shared experts 4.86 vs 8.52, unembedding 6.56 vs 8.5, embedding 4.5 vs 5.5), slightly lower on routed experts (4.84 vs 5.00) and without an importance matrix; QSA indexer BF16 and routers F32 in both.",
+   "evidence_class": "static_parse",
+   "source": "tensor_inventory.json:bits_per_weight_by_component"
+  },
+  {
+   "id": "E1",
+   "task": 5,
+   "statement": "Hot-swap Engram shard provenance: the BF16 shard (also DASLab ngram BF16) is byte-identical to our BF16 table over all 40,960,917,504 bytes (header + our table hashes to its LFS SHA-256). The Q8_0 shard (also DASLab's, also file 2 of all GSQ-TBrill and TBrill-Q8_0 builds), DavidAU's Q5_0 and Q4_0 shards are exact no-imatrix re-quantizations of our BF16 table in 64 sampled windows each (768 rows incl. head boundaries and padding). None of the external repos contains the stock IQ4_NL shard, which is also an exact requantization.",
+   "evidence_class": "byte_identity",
+   "source": "engram_bf16_fullhash.json; engram_shards.json:summary",
+   "full_hash_identical": true,
+   "window_summary": {
+    "davidau_q4_0": {
+     "type": "Q4_0",
+     "windows": 64,
+     "rows": 768,
+     "windows_exact": "64/64",
+     "min_rows_exact_fraction": 1.0,
+     "median_row_relerr": 0.08497415110468864,
+     "padding_rows_zero_in_ref_and_shard": false
+    },
+    "davidau_q5_0": {
+     "type": "Q5_0",
+     "windows": 64,
+     "rows": 768,
+     "windows_exact": "64/64",
+     "min_rows_exact_fraction": 1.0,
+     "median_row_relerr": 0.04240349680185318,
+     "padding_rows_zero_in_ref_and_shard": false
+    },
+    "q8_0_daslab_copy": {
+     "type": "Q8_0",
+     "windows": 64,
+     "rows": 768,
+     "windows_exact": "64/64",
+     "min_rows_exact_fraction": 1.0,
+     "median_row_relerr": 0.005267268046736717,
+     "padding_rows_zero_in_ref_and_shard": false
+    },
+    "bf16_daslab_copy": {
+     "type": "BF16",
+     "windows": 64,
+     "rows": 768,
+     "windows_exact": "64/64",
+     "min_rows_exact_fraction": 1.0,
+     "median_row_relerr": 0.0,
+     "padding_rows_zero_in_ref_and_shard": false
+    },
+    "stock_iq4_nl": {
+     "type": "IQ4_NL",
+     "windows": 64,
+     "rows": 768,
+     "windows_exact": "64/64",
+     "min_rows_exact_fraction": 1.0,
+     "median_row_relerr": 0.07566196471452713,
+     "padding_rows_zero_in_ref_and_shard": false
+    }
+   }
+  },
+  {
+   "id": "E2",
+   "task": 5,
+   "statement": "Compatibility: all five shards declare the same tensor name and shape (128 x 160,003,584 >= the 160,003,086 hash rows), split.no 1 / count 2 / tensors 912, and a type the CPU get_rows supports. Loaded as file 2 they must follow the split file-name prefix (rename or link); the pinned runtime's --ple/--shard option instead takes any PLE-only GGUF and overrides the model's own table, including in a single-file BF16 model.",
+   "evidence_class": "source_reading",
+   "source": "engram_shards.json:compatibility, loader_requirements",
+   "bytes_per_row": {
+    "davidau_q4_0": 72,
+    "davidau_q5_0": 88,
+    "q8_0_daslab_copy": 136,
+    "bf16_daslab_copy": 256,
+    "stock_iq4_nl": 72
+   },
+   "median_row_relerr": {
+    "davidau_q4_0": 0.08497415110468864,
+    "davidau_q5_0": 0.04240349680185318,
+    "q8_0_daslab_copy": 0.005267268046736717,
+    "bf16_daslab_copy": 0.0,
+    "stock_iq4_nl": 0.07566196471452713
+   }
+  },
+  {
+   "id": "D1",
+   "task": 7,
+   "statement": "DASLab's four published per-tensor allocations match the stored tensor types exactly (911/911 in each build) and reproduce the declared bpw targets (2.7505, 2.9999, 3.2490, 3.4983).",
+   "evidence_class": "static_parse",
+   "source": "daslab_allocation.json:allocation_vs_gguf"
+  },
+  {
+   "id": "D2",
+   "task": 7,
+   "statement": "Only 164 tensors change type across builds ({'unembedding': 1, 'gated_deltanet': 46, 'routed_experts': 102, 'gated_full_attention': 15}); 747 are fixed. Fixed at high precision in every build: HC read/write and shared experts Q8_0, Engram module, QSA indexer, final HC reduction and token embedding BF16, routers F32.",
+   "evidence_class": "static_parse",
+   "source": "daslab_allocation.json:fixed_tensors, searched_tensors",
+   "fixed": {
+    "engram_module": {
+     "BF16": 3,
+     "F32": 3
+    },
+    "final_hc_reduction": {
+     "BF16": 2,
+     "F32": 1
+    },
+    "gated_deltanet": {
+     "F32": 120,
+     "BF16": 30,
+     "IQ4_XS": 5,
+     "Q5_K": 8,
+     "Q4_K": 1
+    },
+    "gated_full_attention": {
+     "BF16": 20,
+     "F32": 20,
+     "IQ4_XS": 1,
+     "Q5_K": 3,
+     "Q4_K": 1
+    },
+    "hc_attn_read_write": {
+     "Q8_0": 80,
+     "F32": 40
+    },
+    "hc_ffn_read_write": {
+     "Q8_0": 80,
+     "F32": 40
+    },
+    "input_embedding": {
+     "BF16": 1
+    },
+    "mtp_block": {
+     "Q4_K": 17,
+     "F32": 11,
+     "BF16": 2
+    },
+    "qsa_indexer": {
+     "F32": 20,
+     "BF16": 20
+    },
+    "routed_experts": {
+     "IQ3_S": 18
+    },
+    "router": {
+     "F32": 40
+    },
+    "shared_expert": {
+     "Q8_0": 120,
+     "F32": 40
+    }
+   }
+  },
+  {
+   "id": "D3",
+   "task": 7,
+   "statement": "Searched expert bits rise with depth (Spearman IQ2_S 0.67, Q2_K_XL 0.61, IQ3_XXS 0.70, IQ3_S 0.73) and ffn_down gets more bits than gate/up (+0.50, 0.44, 0.36, 0.21 bpw); stock UD uses three monotone depth bands. GDN bits are unrelated to Cartography's per-layer median GDN half-life (Spearman 0.15, 0.28, 0.22, 0.18).",
+   "evidence_class": "descriptive_correlation",
+   "source": "daslab_allocation.json:relation_to_cartography, per_layer_bits"
+  },
+  {
+   "id": "D4",
+   "task": 7,
+   "statement": "Reproducibility: the allocation and the MTP patch (old/new SHA-256 per build) are auditable and match the files; the quantized values are not re-derivable: GSQ blocks are not round-to-nearest (DASLab Q8_0 0/280 exact against our requantization), and the GSQ variant database, imatrix and calibration token ids are not published. BF16 78/78 and F32 335/335 tensors are exact copies of our weights.",
+   "evidence_class": "exact_requantization",
+   "source": "payloads.json:C_gsq_iq2s_pair.daslab_exactness_by_type; daslab_allocation.json:artifact_scope"
+  },
+  {
+   "id": "D5",
+   "task": 7,
+   "statement": "HC block-0 write weights (exactly reconstructible from token embeddings, 29,529 census tokens): no closed lane opens under any file. Frequency-weighted 99.9th-percentile |dw| in stream 3: stock_ud_q4km 0.0060, davidau_q4km 0.0145, davidau_q8_0 0.0010, daslab_gsq 0.0002; maximum |dw| over all streams: stock_ud_q4km 0.088, davidau_q4km 0.320, davidau_q8_0 0.013, daslab_gsq 0.001. DASLab's GSQ Q8_0 HC tensors perturb this quantity least.",
+   "evidence_class": "reconstructed_static_value",
+   "source": "hc_block0_precision.json:variants"
+  },
+  {
+   "id": "M1",
+   "task": 0,
+   "statement": "Unverified third-party claims (not accepted): DavidAU 'over 200 t/s', 'improve 1st (and repeat) generation quality', 'upgrade the ngram to improve quality', GSQ-TBrill 'retain ALL BENCHMARKS'; DASLab benchmark recoveries (IQ3_XXS 100.2%, IQ3_S 98.4%, IQ2_S 95.3% at xhigh). DavidAU's benchmark image is byte-identical to DASLab's plot; its GSQ files differ from the benchmarked files in template and MTP; DASLab states the Q8_0 n-gram table was not benchmarked. DavidAU's own card says the Q4_K_M is 'non imatrix, no modifications', consistent with W4.",
+   "evidence_class": "third_party_claim",
+   "source": "external/davidau/README.md, external/daslab/README.md"
+  }
+ ],
+ "proposals": {
+  "P6_decoder_x_engram_precision": {
+   "status": "proposal only; requires GPU time (Astra holds exclusive access) and explicit authorization for whole-table Engram substitution",
+   "question": "How much of the native output change between our Q4 and BF16 files comes from the decoder weights versus the Engram table, and do the two interact?",
+   "design": "2 x 2 within-item factorial; the same token tapes in every cell",
+   "factors": {
+    "decoder": [
+     "UD-Q4_K_M main shard (local, immutable)",
+     "BF16 GGUF (local, immutable)"
+    ],
+    "engram": [
+     "IQ4_NL table (stock file 2, local)",
+     "BF16 table (inside our BF16 GGUF)"
+    ]
+   },
+   "cells": {
+    "Q4 x IQ4_NL": "-m UD-Q4_K_M-00001-of-00002.gguf  (stock configuration)",
+    "Q4 x BF16": "-m UD-Q4_K_M-00001-of-00002.gguf --ple <PLE-only BF16 GGUF>",
+    "BF16 x BF16": "-m Qwen4-35B-A3B-BF16.gguf  (reference)",
+    "BF16 x IQ4_NL": "-m Qwen4-35B-A3B-BF16.gguf --ple UD-Q4_K_M-00002-of-00002.gguf  (no new file)"
+   },
+   "only_new_file": "PLE-only BF16 GGUF = the 192-byte published shard header + our BF16 table bytes, written to a new derived-files directory; accept only if its SHA-256 equals 7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49 (proven equal by engram_bf16_fullhash.json). No download, no change to any existing file.",
+   "mechanism_controls": [
+    "BF16 + --ple <PLE-only BF16 GGUF> must equal BF16 alone bit-for-bit (override path changes nothing else)",
+    "UD-Q4_K_M-00001 + --ple UD-Q4_K_M-00002 must equal the stock load bit-for-bit",
+    "stock cell run twice: run-to-run floor for every metric",
+    "loader log must show 'tensor per_layer_token_embd.weight overridden' in --ple cells and 912 registered tensors"
+   ],
+   "fixed": [
+    "runtime f7c9e791 build",
+    "tokenizer (identical in all files)",
+    "n_ctx 2048, QSA identity regime (all prompts < 2050 tokens)",
+    "chat_nothink channel, effort off",
+    "single-position scoring, no sampling",
+    "load_mtp=false"
+   ],
+   "prompts": [
+    "computational-assays qualified dev panels (list_state-aliasing, variable_tracing-reassignment, kv_lookup-overwrite, induction, bracket_closure)",
+    "the 24 Cartography Phase III prompts"
+   ],
+   "stage0_cpu_static": [
+    "per-token-event Engram row error (IQ4_NL vs BF16) over census n-grams",
+    "propagated block-1 Engram write error through the near-ungated conv branch (Cartography I finding 2), per stream",
+    "decoder static error budget per component from payload relative errors"
+   ],
+   "stage1_native_measures": [
+    "answer-slot log p(correct), accepted mass, conditional accuracy (computational-assays scoring)",
+    "top-1 agreement and KL(next-token || BF16xBF16) at the answer slot",
+    "capture-only residuals at l_last-{7,19,31,39} and hc_inject-L (Cartography I s3.4) to locate divergence",
+    "ple_gate-1 / ple_conv_out-1 to measure the Engram write directly"
+   ],
+   "analysis": "per item, delta vs BF16xBF16; decompose into decoder main effect, Engram main effect and decoder x Engram interaction; paired bootstrap over minimal pairs; per family; report the run-to-run floor",
+   "prespecified_expectations": [
+    "the decoder effect exceeds the Engram effect on answer metrics",
+    "the Engram effect is non-zero at block 1 (conv-branch write ~ token-embedding magnitude, IQ4_NL row relerr 0.076)"
+   ],
+   "optional_extension": "Engram dose curve BF16 > Q8_0 > Q5_0 > IQ4_NL / Q4_0. These tables can be regenerated locally from our BF16 table with the runtime quantizer and accepted only on SHA-256 equality with the published LFS oids 537fac73 / 2f7bee06 / 864fccf9 (shown exact in 64 windows each). IQ4_NL vs Q4_0 is a same-size codebook contrast.",
+   "not_included": "DavidAU or DASLab decoder files: not authorized as replacements; DavidAU's Q4_K_M decoder equals a no-imatrix requantization of our BF16 and adds nothing a local requantization would not."
+  },
+  "P8_neutral_conditioning_assay": {
+   "status": "proposal only; dev panels for piloting and plan-freezing; confirmatory panels to be generated fresh by the computational-assays owner under the salt ledger; no sealed populations; no inference in this addendum",
+   "question": "Does neutral computational instruction text, as DavidAU's template inserts it, change relational-state accuracy with the weights held fixed, beyond the effect of inserting the same number of tokens?",
+   "weights": "stock UD-Q4_K_M only (DavidAU's weights carry no change: finding W4); optional replication of A0/A1/A3 on BF16 for a conditioning x precision interaction",
+   "channel": "chat_nothink (official encoder, effort off), which is exactly DavidAU's i-mode rendering minus the inserted turn",
+   "families": [
+    "list_state (aliasing preset: b = a vs b = a.copy())",
+    "variable_tracing (reassignment, distractors)"
+   ],
+   "arms": {
+    "A0": "baseline chat_nothink",
+    "A1": "logic text (140 tokens) as an inserted user turn before the item (byte-identical to DavidAU's {REASON:ilogic} render)",
+    "A2": "logic text in the system turn after 'Reasoning effort is set to off.' (placement control)",
+    "A3": "length-matched neutral passage (+-2 tokens, non-instructional, fixed text) in the A1 position (insertion control)",
+    "A4": "socrates text (112 tokens) in the A1 position (second content, replication)"
+   },
+   "excluded_arms": "deeptree/hyper/omni/ultra/einstein: they demand structured or multi-candidate output and in-text sampler settings, which would test answer-format compliance rather than state tracking; kv_lookup-budget: inserted tokens move items across the QSA budget",
+   "invariants": [
+    "effort off in every arm (no {REASON:<mode>} without i-prefix)",
+    "max tape length <= 284 + 160 + 20 tokens: QSA identity regime in all arms",
+    "every arm tape rendered by the official encoder plus the inserted segment and checked once against DavidAU's template render via the sandboxed engine",
+    "answer slot, terminator and generation prefix identical across arms"
+   ],
+   "gate": "measurement qualification per family x arm: mean accepted mass >= 0.90 in every counterbalance cell; failing cells are reported, not interpreted",
+   "primary_metric": "per-item p(correct) conditional on accepted mass; minimal-pair accuracy (both members correct)",
+   "secondary_metrics": [
+    "accepted mass",
+    "log-odds margin correct vs foil",
+    "aliasing-vs-copy flip accuracy (list_state)"
+   ],
+   "contrasts": {
+    "total": "A1 - A0",
+    "content_beyond_insertion": "A1 - A3 (primary)",
+    "placement": "A1 - A2",
+    "replication": "A4 - A3"
+   },
+   "analysis": "paired by item; paired bootstrap over minimal pairs; Holm over 4 contrasts x 2 families; equivalence (TOST) bound +-3 percentage points to claim no effect",
+   "power_note": "576 list_state-aliasing items (288 pairs): with ~8% discordant items the minimum detectable paired difference is ~3.3 points at alpha 0.05, power 0.8 (approximate)",
+   "size": "5 arms x (576 + 240) dev items = 4,080 single-position scorings for the pilot"
+  }
+ },
+ "fetch_accounting": {
+  "requests": 3942,
+  "bytes": 104945136,
+  "largest_read": 4194304,
+  "by_repo": {
+   "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF": {
+    "requests": 3015,
+    "bytes": 85994673
+   },
+   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": {
+    "requests": 927,
+    "bytes": 18950463
+   }
+  },
+  "note": "range reads only, except whole small text files (README, allocation, MTP manifest, patch script read as text)"
+ }
+}

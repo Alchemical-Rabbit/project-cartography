@@ -1,0 +1,799 @@
+{
+ "provenance": {
+  "script": "external_checkpoint/scripts/xc_headers.py",
+  "script_sha256": "faf4becaa2c0304ed9280b1416228a961a7bbda0b2c4fcb8828acb35db91269b",
+  "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+  "utc": "2026-12-12T04:38:39.121175+00:00",
+  "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+  "numpy": "2.5.5",
+  "python": "3.13.12",
+  "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+  "gpu_used": false,
+  "model_inference_used": false,
+  "xc_version": "external-checkpoint/1.0",
+  "pinned_revisions": {
+   "davidau": [
+    "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+    "09af7728e89bf8479988fccb07bf40f27277b4dd"
+   ],
+   "daslab": [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "5ad37d0645bfce69cab202c1077fad1243e25bed"
+   ]
+  },
+  "implementation_sha256": {
+   "render_sandboxed.py": "6c2fa0db87b1d5b8f86426dc7d19cd236f40bb2bf01130082314f41aadd483fb",
+   "xc_common.py": "fc5a21e01d7c36af4ac4f26b21242bcbfbf0de8e09cd7662fa7b76bbe62e9d1d",
+   "xc_daslab.py": "f94642a4cccaaa07553b8d960d45c32553bf7cd67b1ad4b860f9578cc06e8d87",
+   "xc_engram.py": "0663dbb548027e98b87805dc5859d6df61342855e495c8973be0abc6f4bf6b68",
+   "xc_engram_fullhash.py": "70bb48b1618b618530869fbc1097401673bbe63a46b418017a959be0b90a1f02",
+   "xc_findings.py": "f783ef20dc0d06ec7caa2e4770757372275db6d9ede5e11327fe14024f3ee19a",
+   "xc_hc_precision.py": "44c798f6c7e5862e90f46109ae24cbafe15bebad6e3741206b4c34ad530862de",
+   "xc_headers.py": "faf4becaa2c0304ed9280b1416228a961a7bbda0b2c4fcb8828acb35db91269b",
+   "xc_payloads.py": "ff4e16e7530f23e3fd470009f3adcadcc9e5be805f3a3d87b343aed543678419",
+   "xc_template.py": "b0732f87d98f8694bb2634a75c62e0a8bbe796eaed23b230515a4b042f68c5ae",
+   "engram_census/scripts/gguf_head.py": "a9a163f6fe061031ca36b595ab94125b38bfeac0f32fc68e44451298103773b7"
+  }
+ },
+ "files": {
+  "stock_main": {
+   "source": [
+    "local",
+    "stock_main"
+   ],
+   "version": 3,
+   "n_tensors": 911,
+   "n_kv": 70,
+   "header_bytes": 11006548,
+   "data_start": 11006560,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044
+   },
+   "split": {
+    "split.no": 0,
+    "split.tensors.count": 912,
+    "split.count": 2
+   },
+   "quantize": {
+    "quantize.imatrix.file": "Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf",
+    "quantize.imatrix.dataset": "unsloth_calibration_Qwen4-35B-A3B.txt",
+    "quantize.imatrix.entries_count": 632,
+    "quantize.imatrix.chunks_count": 93
+   },
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.name": "Qwen4-35B-A3B",
+    "general.size_label": "256x23B",
+    "general.license": "apache-2.0",
+    "general.quantized_by": "Unsloth",
+    "general.repo_url": "https://huggingface.co/unsloth",
+    "general.tags": [
+     "unsloth"
+    ],
+    "general.quantization_version": 2,
+    "general.file_type": 15
+   },
+   "chat_template": {
+    "file": "external/templates/stock_main.jinja",
+    "chars": 11373,
+    "bytes": 11373,
+    "lines": 221,
+    "sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+   },
+   "other_templates": []
+  },
+  "stock_engram": {
+   "source": [
+    "local",
+    "stock_engram"
+   ],
+   "version": 3,
+   "n_tensors": 1,
+   "n_kv": 3,
+   "header_bytes": 173,
+   "data_start": 192,
+   "alignment": 32,
+   "tokenizer_hashes": {},
+   "special_ids": {},
+   "split": {
+    "split.no": 1,
+    "split.count": 2,
+    "split.tensors.count": 912
+   },
+   "quantize": {},
+   "general": {},
+   "other_templates": []
+  },
+  "stock_bf16": {
+   "source": [
+    "local",
+    "stock_bf16"
+   ],
+   "version": 3,
+   "n_tensors": 912,
+   "n_kv": 61,
+   "header_bytes": 11006796,
+   "data_start": 11006816,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044
+   },
+   "split": {},
+   "quantize": {},
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.name": "Stock",
+    "general.size_label": "256x23B",
+    "general.license": "apache-2.0",
+    "general.tags": [
+     "image-text-to-text"
+    ],
+    "general.file_type": 32,
+    "general.quantization_version": 2
+   },
+   "chat_template": {
+    "file": "external/templates/stock_bf16.jinja",
+    "chars": 11670,
+    "bytes": 11670,
+    "lines": 228,
+    "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+   },
+   "other_templates": []
+  },
+  "davidau_q4km": {
+   "source": [
+    "davidau",
+    "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00001-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 911,
+   "n_kv": 66,
+   "header_bytes": 11248032,
+   "data_start": 11248032,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044,
+    "tokenizer.ggml.bos_token_id": 248044
+   },
+   "split": {
+    "split.tensors.count": 912,
+    "split.no": 0,
+    "split.count": 2
+   },
+   "quantize": {},
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.name": "Qwen4 35B A3B",
+    "general.basename": "Qwen4",
+    "general.size_label": "35B-A3B",
+    "general.license": "apache-2.0",
+    "general.tags": [
+     "image-text-to-text"
+    ],
+    "general.quantization_version": 2,
+    "general.file_type": 15
+   },
+   "chat_template": {
+    "file": "external/templates/davidau_q4km.jinja",
+    "chars": 248169,
+    "bytes": 253127,
+    "lines": 3642,
+    "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+   },
+   "other_templates": []
+  },
+  "davidau_q8_0": {
+   "source": [
+    "davidau",
+    "Qwen4-35B-A3B-TBrill-2.0-200x-Q8_0-00001-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 911,
+   "n_kv": 66,
+   "header_bytes": 11248032,
+   "data_start": 11248032,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044,
+    "tokenizer.ggml.bos_token_id": 248044
+   },
+   "split": {
+    "split.no": 0,
+    "split.tensors.count": 912,
+    "split.count": 2
+   },
+   "quantize": {},
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.name": "Qwen4 35B A3B",
+    "general.basename": "Qwen4",
+    "general.size_label": "35B-A3B",
+    "general.license": "apache-2.0",
+    "general.tags": [
+     "image-text-to-text"
+    ],
+    "general.quantization_version": 2,
+    "general.file_type": 7
+   },
+   "chat_template": {
+    "file": "external/templates/davidau_q8_0.jinja",
+    "chars": 248169,
+    "bytes": 253127,
+    "lines": 3642,
+    "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+   },
+   "other_templates": []
+  },
+  "davidau_q4km_single": {
+   "source": [
+    "davidau",
+    "Qwen4-35B-A3B-TBrill-Q4_K_M.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 912,
+   "n_kv": 63,
+   "header_bytes": 11248017,
+   "data_start": 11248032,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044,
+    "tokenizer.ggml.bos_token_id": 248044
+   },
+   "split": {},
+   "quantize": {},
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.name": "Qwen4 35B A3B",
+    "general.basename": "Qwen4",
+    "general.size_label": "35B-A3B",
+    "general.license": "apache-2.0",
+    "general.tags": [
+     "image-text-to-text"
+    ],
+    "general.quantization_version": 2,
+    "general.file_type": 15
+   },
+   "chat_template": {
+    "file": "external/templates/davidau_q4km_single.jinja",
+    "chars": 248169,
+    "bytes": 253127,
+    "lines": 3642,
+    "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+   },
+   "other_templates": []
+  },
+  "davidau_gsq_iq2s": {
+   "source": [
+    "davidau",
+    "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ2_S-00001-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 911,
+   "n_kv": 68,
+   "header_bytes": 11248205,
+   "data_start": 11248224,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044
+   },
+   "split": {
+    "split.no": 0,
+    "split.count": 2,
+    "split.tensors.count": 912
+   },
+   "quantize": {
+    "quantize.imatrix.file": "imatrix.gguf",
+    "quantize.imatrix.dataset": "calib_qwen4-35b-a3b.tokids",
+    "quantize.imatrix.entries_count": 632,
+    "quantize.imatrix.chunks_count": 1000
+   },
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.size_label": "256x23B",
+    "general.license": "apache-2.0",
+    "general.tags": [
+     "image-text-to-text"
+    ],
+    "general.quantization_version": 2,
+    "general.name": "Qwen4 35B A3B GSQ-RCO-Turbo-Brilliance-2.0-200x",
+    "general.basename": "Qwen4-35B-A3B",
+    "general.file_type": 28
+   },
+   "chat_template": {
+    "file": "external/templates/davidau_gsq_iq2s.jinja",
+    "chars": 248169,
+    "bytes": 253127,
+    "lines": 3642,
+    "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+   },
+   "other_templates": []
+  },
+  "daslab_gsq_iq2s": {
+   "source": [
+    "daslab",
+    "Qwen4-35B-A3B-GSQ-RCO-IQ2_S-00001-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 911,
+   "n_kv": 68,
+   "header_bytes": 11006722,
+   "data_start": 11006752,
+   "alignment": 32,
+   "tokenizer_hashes": {
+    "tokenizer.ggml.tokens": "6d8afc30d32560a9bf5c707343ae4c419eff86da69b0fbed7fd2519b73abee1f",
+    "tokenizer.ggml.token_type": "39e0a506ff6f3a62269875ea731f098f4570587ba4d7ee2ceb269001fab60aff",
+    "tokenizer.ggml.merges": "b645cd089105aa7f632cb4c39659a11dc34b7b0700d80f1f318c22134ea016f0"
+   },
+   "special_ids": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044
+   },
+   "split": {
+    "split.no": 0,
+    "split.count": 2,
+    "split.tensors.count": 912
+   },
+   "quantize": {
+    "quantize.imatrix.file": "imatrix.gguf",
+    "quantize.imatrix.dataset": "calib_qwen4-35b-a3b.tokids",
+    "quantize.imatrix.entries_count": 632,
+    "quantize.imatrix.chunks_count": 1000
+   },
+   "general": {
+    "general.architecture": "qwen4exp",
+    "general.type": "model",
+    "general.sampling.top_k": 20,
+    "general.sampling.top_p": 0.949999988079071,
+    "general.sampling.temp": 1.0,
+    "general.size_label": "256x23B",
+    "general.license": "apache-2.0",
+    "general.tags": [
+     "image-text-to-text"
+    ],
+    "general.quantization_version": 2,
+    "general.name": "Qwen4 35B A3B GSQ-RCO",
+    "general.basename": "Qwen4-35B-A3B",
+    "general.file_type": 28
+   },
+   "chat_template": {
+    "file": "external/templates/daslab_gsq_iq2s.jinja",
+    "chars": 11670,
+    "bytes": 11670,
+    "lines": 228,
+    "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+   },
+   "other_templates": []
+  },
+  "davidau_q4km_engram(Q5_0)": {
+   "source": [
+    "davidau",
+    "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00002-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 1,
+   "n_kv": 3,
+   "header_bytes": 173,
+   "data_start": 192,
+   "alignment": 32,
+   "tokenizer_hashes": {},
+   "special_ids": {},
+   "split": {
+    "split.no": 1,
+    "split.tensors.count": 912,
+    "split.count": 2
+   },
+   "quantize": {},
+   "general": {},
+   "other_templates": []
+  },
+  "davidau_hotswap_q4_0": {
+   "source": [
+    "davidau",
+    "ngram-hotswap/Qwen4-35B-A3B-ngramQ--4_0-00002-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 1,
+   "n_kv": 3,
+   "header_bytes": 173,
+   "data_start": 192,
+   "alignment": 32,
+   "tokenizer_hashes": {},
+   "special_ids": {},
+   "split": {
+    "split.no": 1,
+    "split.tensors.count": 912,
+    "split.count": 2
+   },
+   "quantize": {},
+   "general": {},
+   "other_templates": []
+  },
+  "davidau_hotswap_q8_0": {
+   "source": [
+    "davidau",
+    "ngram-hotswap/Qwen4-35B-A3B-ngram-Q--8_0-00002-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 1,
+   "n_kv": 3,
+   "header_bytes": 173,
+   "data_start": 192,
+   "alignment": 32,
+   "tokenizer_hashes": {},
+   "special_ids": {},
+   "split": {
+    "split.no": 1,
+    "split.count": 2,
+    "split.tensors.count": 912
+   },
+   "quantize": {},
+   "general": {},
+   "other_templates": []
+  },
+  "davidau_hotswap_bf16": {
+   "source": [
+    "davidau",
+    "ngram-hotswap/Qwen4-35B-A3B-ngramBF--16-00002-of-00002.gguf"
+   ],
+   "version": 3,
+   "n_tensors": 1,
+   "n_kv": 3,
+   "header_bytes": 173,
+   "data_start": 192,
+   "alignment": 32,
+   "tokenizer_hashes": {},
+   "special_ids": {},
+   "split": {
+    "split.no": 1,
+    "split.count": 2,
+    "split.tensors.count": 912
+   },
+   "quantize": {},
+   "general": {},
+   "other_templates": []
+  },
+  "official_compat_template": {
+   "source": [
+    "local",
+    "official_compat_template"
+   ],
+   "chat_template": {
+    "file": "external/templates/official_compat.jinja",
+    "chars": 11670,
+    "bytes": 11670,
+    "lines": 228,
+    "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+   }
+  }
+ },
+ "release_template_identity": {
+  "davidau_iq4xs": {
+   "found": true,
+   "window": [
+    10870687,
+    11254886
+   ],
+   "field_offset": 10936223,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  },
+  "davidau_q5km": {
+   "found": true,
+   "window": [
+    10870687,
+    11254886
+   ],
+   "field_offset": 10936223,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  },
+  "davidau_q6k": {
+   "found": true,
+   "window": [
+    10870687,
+    11254886
+   ],
+   "field_offset": 10936223,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  },
+  "davidau_gsq_iq3s": {
+   "found": true,
+   "window": [
+    10870687,
+    11254886
+   ],
+   "field_offset": 10935691,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  },
+  "davidau_gsq_iq3xxs": {
+   "found": true,
+   "window": [
+    10870687,
+    11254886
+   ],
+   "field_offset": 10935691,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  },
+  "davidau_gsq_q2kxl": {
+   "found": true,
+   "window": [
+    10870687,
+    11254886
+   ],
+   "field_offset": 10935691,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  },
+  "davidau_q4km": {
+   "found": true,
+   "field_offset": 10936223,
+   "bytes": 253127,
+   "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+  }
+ },
+ "kv_diffs": {
+  "stock_main__vs__davidau_q4km": {
+   "only_a": {
+    "general.quantized_by": "Unsloth",
+    "general.repo_url": "https://huggingface.co/unsloth",
+    "quantize.imatrix.chunks_count": 93,
+    "quantize.imatrix.dataset": "unsloth_calibration_Qwen4-35B-A3B.txt",
+    "quantize.imatrix.entries_count": 632,
+    "quantize.imatrix.file": "Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf"
+   },
+   "only_b": {
+    "general.basename": "Qwen4",
+    "tokenizer.ggml.bos_token_id": 248044
+   },
+   "changed": {
+    "general.name": {
+     "a": "Qwen4-35B-A3B",
+     "b": "Qwen4 35B A3B"
+    },
+    "general.size_label": {
+     "a": "256x23B",
+     "b": "35B-A3B"
+    },
+    "general.tags": {
+     "a": [
+      "unsloth"
+     ],
+     "b": [
+      "image-text-to-text"
+     ]
+    },
+    "tokenizer.chat_template": {
+     "a": {
+      "chars": 11373,
+      "bytes": 11373,
+      "sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+     },
+     "b": {
+      "chars": 248169,
+      "bytes": 253127,
+      "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+     }
+    }
+   },
+   "identical_keys": 60
+  },
+  "davidau_q4km__vs__davidau_q8_0": {
+   "only_a": {},
+   "only_b": {},
+   "changed": {
+    "general.file_type": {
+     "a": 15,
+     "b": 7
+    }
+   },
+   "identical_keys": 65
+  },
+  "davidau_q4km__vs__davidau_q4km_single": {
+   "only_a": {
+    "split.count": 2,
+    "split.no": 0,
+    "split.tensors.count": 912
+   },
+   "only_b": {},
+   "changed": {},
+   "identical_keys": 63
+  },
+  "daslab_gsq_iq2s__vs__davidau_gsq_iq2s": {
+   "only_a": {},
+   "only_b": {},
+   "changed": {
+    "general.name": {
+     "a": "Qwen4 35B A3B GSQ-RCO",
+     "b": "Qwen4 35B A3B GSQ-RCO-Turbo-Brilliance-2.0-200x"
+    },
+    "tokenizer.chat_template": {
+     "a": {
+      "chars": 11670,
+      "bytes": 11670,
+      "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+     },
+     "b": {
+      "chars": 248169,
+      "bytes": 253127,
+      "sha256": "b07a499bb7903def97ef4a90aedc1f0e7f5f93c8d51422261862ebb4fea96653"
+     }
+    }
+   },
+   "identical_keys": 66
+  },
+  "stock_main__vs__daslab_gsq_iq2s": {
+   "only_a": {
+    "general.quantized_by": "Unsloth",
+    "general.repo_url": "https://huggingface.co/unsloth",
+    "tokenizer.ggml.clean_spaces": false
+   },
+   "only_b": {
+    "general.basename": "Qwen4-35B-A3B"
+   },
+   "changed": {
+    "general.file_type": {
+     "a": 15,
+     "b": 28
+    },
+    "general.name": {
+     "a": "Qwen4-35B-A3B",
+     "b": "Qwen4 35B A3B GSQ-RCO"
+    },
+    "general.tags": {
+     "a": [
+      "unsloth"
+     ],
+     "b": [
+      "image-text-to-text"
+     ]
+    },
+    "quantize.imatrix.chunks_count": {
+     "a": 93,
+     "b": 1000
+    },
+    "quantize.imatrix.dataset": {
+     "a": "unsloth_calibration_Qwen4-35B-A3B.txt",
+     "b": "calib_qwen4-35b-a3b.tokids"
+    },
+    "quantize.imatrix.file": {
+     "a": "Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf",
+     "b": "imatrix.gguf"
+    },
+    "tokenizer.chat_template": {
+     "a": {
+      "chars": 11373,
+      "bytes": 11373,
+      "sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+     },
+     "b": {
+      "chars": 11670,
+      "bytes": 11670,
+      "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+     }
+    }
+   },
+   "identical_keys": 60
+  },
+  "stock_main__vs__stock_bf16": {
+   "only_a": {
+    "general.quantized_by": "Unsloth",
+    "general.repo_url": "https://huggingface.co/unsloth",
+    "quantize.imatrix.chunks_count": 93,
+    "quantize.imatrix.dataset": "unsloth_calibration_Qwen4-35B-A3B.txt",
+    "quantize.imatrix.entries_count": 632,
+    "quantize.imatrix.file": "Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf",
+    "split.count": 2,
+    "split.no": 0,
+    "split.tensors.count": 912
+   },
+   "only_b": {},
+   "changed": {
+    "general.file_type": {
+     "a": 15,
+     "b": 32
+    },
+    "general.name": {
+     "a": "Qwen4-35B-A3B",
+     "b": "Stock"
+    },
+    "general.tags": {
+     "a": [
+      "unsloth"
+     ],
+     "b": [
+      "image-text-to-text"
+     ]
+    },
+    "tokenizer.chat_template": {
+     "a": {
+      "chars": 11373,
+      "bytes": 11373,
+      "sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+     },
+     "b": {
+      "chars": 11670,
+      "bytes": 11670,
+      "sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f"
+     }
+    }
+   },
+   "identical_keys": 57
+  },
+  "stock_engram__vs__davidau_q4km_engram": {
+   "only_a": {},
+   "only_b": {},
+   "changed": {},
+   "identical_keys": 3
+  },
+  "stock_engram__vs__davidau_hotswap_q8_0": {
+   "only_a": {},
+   "only_b": {},
+   "changed": {},
+   "identical_keys": 3
+  }
+ }
+}

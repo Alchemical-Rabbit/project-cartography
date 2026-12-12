@@ -1,0 +1,10 @@
+davidau_q4_0 {'type': 'Q4_0', 'windows': 64, 'rows': 768, 'windows_exact': '64/64', 'min_rows_exact_fraction': 1.0, 'median_row_relerr': 0.08497415110468864, 'padding_rows_zero_in_ref_and_shard': False}
+davidau_q5_0 {'type': 'Q5_0', 'windows': 64, 'rows': 768, 'windows_exact': '64/64', 'min_rows_exact_fraction': 1.0, 'median_row_relerr': 0.04240349680185318, 'padding_rows_zero_in_ref_and_shard': False}
+q8_0_daslab_copy {'type': 'Q8_0', 'windows': 64, 'rows': 768, 'windows_exact': '64/64', 'min_rows_exact_fraction': 1.0, 'median_row_relerr': 0.005267268046736717, 'padding_rows_zero_in_ref_and_shard': False}
+bf16_daslab_copy {'type': 'BF16', 'windows': 64, 'rows': 768, 'windows_exact': '64/64', 'min_rows_exact_fraction': 1.0, 'median_row_relerr': 0.0, 'padding_rows_zero_in_ref_and_shard': False}
+stock_iq4_nl {'type': 'IQ4_NL', 'windows': 64, 'rows': 768, 'windows_exact': '64/64', 'min_rows_exact_fraction': 1.0, 'median_row_relerr': 0.07566196471452713, 'padding_rows_zero_in_ref_and_shard': False}
+davidau_q4_0 {'type': 'Q4_0', 'name_ok': True, 'rows_cover_hash_range': True, 'split_ok': True, 'cpu_get_rows_supported': True, 'bytes_per_row': 72, 'data_start': 192}
+davidau_q5_0 {'type': 'Q5_0', 'name_ok': True, 'rows_cover_hash_range': True, 'split_ok': True, 'cpu_get_rows_supported': True, 'bytes_per_row': 88, 'data_start': 192}
+q8_0_daslab_copy {'type': 'Q8_0', 'name_ok': True, 'rows_cover_hash_range': True, 'split_ok': True, 'cpu_get_rows_supported': True, 'bytes_per_row': 136, 'data_start': 192}
+bf16_daslab_copy {'type': 'BF16', 'name_ok': True, 'rows_cover_hash_range': True, 'split_ok': True, 'cpu_get_rows_supported': True, 'bytes_per_row': 256, 'data_start': 192}
+stock_iq4_nl {'type': 'IQ4_NL', 'name_ok': True, 'rows_cover_hash_range': True, 'split_ok': True, 'cpu_get_rows_supported': True, 'bytes_per_row': 72, 'data_start': 192}

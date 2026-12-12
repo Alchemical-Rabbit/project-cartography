@@ -1,0 +1,130 @@
+{
+"IQ2_S": {
+"allocation_entries": 911,
+"gguf_tensors": 911,
+"mismatches": [],
+"declared_target_bpw": "2.75 (measured: 2.7505)",
+"recomputed_bpw_excl_embd_mtp": 2.7505
+},
+"Q2_K_XL": {
+"allocation_entries": 911,
+"gguf_tensors": 911,
+"mismatches": [],
+"declared_target_bpw": "3.00 (measured: 2.9999)",
+"recomputed_bpw_excl_embd_mtp": 2.9999
+},
+"IQ3_XXS": {
+"allocation_entries": 911,
+"gguf_tensors": 911,
+"mismatches": [],
+"declared_target_bpw": "3.25 (measured: 3.2490)",
+"recomputed_bpw_excl_embd_mtp": 3.249
+},
+"IQ3_S": {
+"allocation_entries": 911,
+"gguf_tensors": 911,
+"mismatches": [],
+"declared_target_bpw": "3.50 (measured: 3.4983)",
+"recomputed_bpw_excl_embd_mtp": 3.4983
+}
+}
+fixed 747 searched 164 {'unembedding': 1, 'gated_deltanet': 46, 'routed_experts': 102, 'gated_full_attention': 15}
+{
+"IQ2_S": {
+"gdn_bits_vs_median_static_halflife_spearman": 0.14532019704433494,
+"expert_bits_vs_depth_spearman": 0.6692307692307693,
+"down_minus_gate_up_bits_mean": 0.5015625,
+"layers_with_min_expert_bits": [
+1,
+5
+],
+"layers_with_max_expert_bits": [
+20,
+33,
+39
+],
+"expert_bits_vs_stock_ud_q4km_expert_bits_spearman": 0.6692307692307693
+},
+"Q2_K_XL": {
+"gdn_bits_vs_median_static_halflife_spearman": 0.28226600985221667,
+"expert_bits_vs_depth_spearman": 0.6093808630393998,
+"down_minus_gate_up_bits_mean": 0.4375,
+"layers_with_min_expert_bits": [
+1
+],
+"layers_with_max_expert_bits": [
+15,
+16,
+19,
+30,
+32,
+33,
+39
+],
+"expert_bits_vs_stock_ud_q4km_expert_bits_spearman": 0.6093808630393998
+},
+"IQ3_XXS": {
+"gdn_bits_vs_median_static_halflife_spearman": 0.22463054187192114,
+"expert_bits_vs_depth_spearman": 0.6988742964352722,
+"down_minus_gate_up_bits_mean": 0.3640625,
+"layers_with_min_expert_bits": [
+1
+],
+"layers_with_max_expert_bits": [
+7,
+15,
+16,
+19,
+20,
+21,
+23,
+24,
+25,
+27,
+29,
+30,
+31,
+32,
+36,
+38,
+39
+],
+"expert_bits_vs_stock_ud_q4km_expert_bits_spearman": 0.6988742964352722
+},
+"IQ3_S": {
+"gdn_bits_vs_median_static_halflife_spearman": 0.18472906403940884,
+"expert_bits_vs_depth_spearman": 0.730206378986867,
+"down_minus_gate_up_bits_mean": 0.2078125,
+"layers_with_min_expert_bits": [
+2
+],
+"layers_with_max_expert_bits": [
+5,
+6,
+7,
+10,
+14,
+16,
+17,
+19,
+20,
+21,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+31,
+32,
+33,
+34,
+36,
+38,
+39
+],
+"expert_bits_vs_stock_ud_q4km_expert_bits_spearman": 0.730206378986867
+}
+}

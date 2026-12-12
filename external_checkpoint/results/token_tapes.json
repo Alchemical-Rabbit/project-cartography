@@ -1,0 +1,3684 @@
+{
+ "provenance": {
+  "script": "external_checkpoint/scripts/xc_template.py",
+  "script_sha256": "b0732f87d98f8694bb2634a75c62e0a8bbe796eaed23b230515a4b042f68c5ae",
+  "common_sha256": "5fd60cee419f131079dcd630cb4a1fff01eb86203ef3630e16e0873ff74d9724",
+  "utc": "2026-12-12T04:39:47.558092+00:00",
+  "llama_cpp_commit": "f7c9e791ea1695e3c3ae5912e387d707d37284d3",
+  "numpy": "2.5.5",
+  "python": "3.13.12",
+  "checkpoint_record": "/data/repos/qwen4-research/project-vivisection/runs/checkpoint.json",
+  "gpu_used": false,
+  "model_inference_used": false,
+  "xc_version": "external-checkpoint/1.0",
+  "pinned_revisions": {
+   "davidau": [
+    "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+    "09af7728e89bf8479988fccb07bf40f27277b4dd"
+   ],
+   "daslab": [
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "5ad37d0645bfce69cab202c1077fad1243e25bed"
+   ]
+  },
+  "implementation_sha256": {
+   "render_sandboxed.py": "6c2fa0db87b1d5b8f86426dc7d19cd236f40bb2bf01130082314f41aadd483fb",
+   "xc_common.py": "fc5a21e01d7c36af4ac4f26b21242bcbfbf0de8e09cd7662fa7b76bbe62e9d1d",
+   "xc_daslab.py": "f94642a4cccaaa07553b8d960d45c32553bf7cd67b1ad4b860f9578cc06e8d87",
+   "xc_engram.py": "0663dbb548027e98b87805dc5859d6df61342855e495c8973be0abc6f4bf6b68",
+   "xc_engram_fullhash.py": "70bb48b1618b618530869fbc1097401673bbe63a46b418017a959be0b90a1f02",
+   "xc_findings.py": "f783ef20dc0d06ec7caa2e4770757372275db6d9ede5e11327fe14024f3ee19a",
+   "xc_hc_precision.py": "44c798f6c7e5862e90f46109ae24cbafe15bebad6e3741206b4c34ad530862de",
+   "xc_headers.py": "faf4becaa2c0304ed9280b1416228a961a7bbda0b2c4fcb8828acb35db91269b",
+   "xc_payloads.py": "ff4e16e7530f23e3fd470009f3adcadcc9e5be805f3a3d87b343aed543678419",
+   "xc_template.py": "b0732f87d98f8694bb2634a75c62e0a8bbe796eaed23b230515a4b042f68c5ae",
+   "engram_census/scripts/gguf_head.py": "a9a163f6fe061031ca36b595ab94125b38bfeac0f32fc68e44451298103773b7"
+  }
+ },
+ "scenario_material": {
+  "P1": "Three boxes are labelled A, B and C. A coin starts in box A. Move the coin from A to C. Then swap the contents of boxes C and B. Which box holds the coin? Answer with a single letter.",
+  "P2": "Now move the coin from that box to box A. Which box holds the coin? Answer with a single letter.",
+  "R1": "The coin goes from A to C. Swapping C and B moves it to B.",
+  "A1": "B",
+  "SYS": "You are a careful assistant.",
+  "TOOLS": [
+   {
+    "type": "function",
+    "function": {
+     "name": "lookup_box",
+     "description": "Return the contents of one box.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "box": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "box"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "tokenizer": {
+  "binary": "llama-tokenize (llama.cpp f7c9e791), vocab of the stock GGUF",
+  "round_trip_checked": true,
+  "calls": 199
+ },
+ "scenarios": [
+  {
+   "id": "ordinary_user",
+   "class": "ordinary",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 69,
+    "got_len": 69,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 69,
+    "stock_template": 69,
+    "official_template": 69
+   }
+  },
+  {
+   "id": "ordinary_user_enable_thinking_true",
+   "class": "ordinary",
+   "kwargs": {
+    "enable_thinking": true
+   },
+   "note": "llama-server passes enable_thinking=true by default",
+   "ref_kwargs": {
+    "enable_thinking": true
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 69,
+    "got_len": 69,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 69,
+    "stock_template": 69,
+    "official_template": 69
+   }
+  },
+  {
+   "id": "ordinary_system_user",
+   "class": "ordinary",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 360,
+     "sha256": "1f62613854b920759eff7c066fc0e091aae6714a27c4426ec0f564f588442938",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 360,
+     "sha256": "1f62613854b920759eff7c066fc0e091aae6714a27c4426ec0f564f588442938",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 360,
+     "sha256": "1f62613854b920759eff7c066fc0e091aae6714a27c4426ec0f564f588442938",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 80,
+    "got_len": 80,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "system",
+      11,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "system",
+      11,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 24,
+     "davidau": 24
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 80,
+    "davidau_template": 80,
+    "stock_template": 80,
+    "official_template": 80
+   }
+  },
+  {
+   "id": "ordinary_multiturn",
+   "class": "ordinary",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 533,
+     "sha256": "b8a2f536a6c09c24ba33912c04d3939b7fa978df46d076a3be5de52196891b4f",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 533,
+     "sha256": "b8a2f536a6c09c24ba33912c04d3939b7fa978df46d076a3be5de52196891b4f",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 533,
+     "sha256": "b8a2f536a6c09c24ba33912c04d3939b7fa978df46d076a3be5de52196891b4f",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 123,
+    "got_len": 123,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      26,
+      true
+     ],
+     [
+      "user",
+      28,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      26,
+      true
+     ],
+     [
+      "user",
+      28,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 91,
+     "davidau": 91
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 123,
+    "davidau_template": 123,
+    "stock_template": 123,
+    "official_template": 123
+   }
+  },
+  {
+   "id": "ordinary_tools",
+   "class": "ordinary",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 860,
+     "sha256": "c0e71c1e1f2416a37e05607ccb7f94535ca4885728c24c12f729bdb5443517da",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 860,
+     "sha256": "c0e71c1e1f2416a37e05607ccb7f94535ca4885728c24c12f729bdb5443517da",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 860,
+     "sha256": "c0e71c1e1f2416a37e05607ccb7f94535ca4885728c24c12f729bdb5443517da",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 213,
+    "got_len": 213,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      157,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      157,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 157,
+     "davidau": 157
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 213,
+    "davidau_template": 213,
+    "stock_template": 213,
+    "official_template": 213
+   }
+  },
+  {
+   "id": "ordinary_effort_low",
+   "class": "ordinary",
+   "kwargs": {
+    "reasoning_effort": "low"
+   },
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "low"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 301,
+     "sha256": "c4a8722666b3814bcb8a6d48cc12184c64ae396322a92ffd98b4e2ed9d631a29",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 301,
+     "sha256": "c4a8722666b3814bcb8a6d48cc12184c64ae396322a92ffd98b4e2ed9d631a29",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 301,
+     "sha256": "c4a8722666b3814bcb8a6d48cc12184c64ae396322a92ffd98b4e2ed9d631a29",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 69,
+    "got_len": 69,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 69,
+    "stock_template": 69,
+    "official_template": 69
+   }
+  },
+  {
+   "id": "ordinary_effort_xhigh",
+   "class": "ordinary",
+   "kwargs": {
+    "reasoning_effort": "xhigh"
+   },
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "xhigh"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 303,
+     "sha256": "8c42db3d4e0d0abff681bed44e6b4a1912136ed55b885b5ab96f1b72801dd4c4",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 303,
+     "sha256": "8c42db3d4e0d0abff681bed44e6b4a1912136ed55b885b5ab96f1b72801dd4c4",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 303,
+     "sha256": "8c42db3d4e0d0abff681bed44e6b4a1912136ed55b885b5ab96f1b72801dd4c4",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 70,
+    "got_len": 70,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 14,
+     "davidau": 14
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 70,
+    "stock_template": 70,
+    "official_template": 70
+   }
+  },
+  {
+   "id": "ordinary_effort_off",
+   "class": "ordinary",
+   "kwargs": {
+    "reasoning_effort": "off"
+   },
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "off"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 309,
+     "sha256": "88863d83f887be1b2a7e23b6abe09eb1cdfe0e3f4307ba10d8df86c6bf849d0a",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 309,
+     "sha256": "88863d83f887be1b2a7e23b6abe09eb1cdfe0e3f4307ba10d8df86c6bf849d0a",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 309,
+     "sha256": "88863d83f887be1b2a7e23b6abe09eb1cdfe0e3f4307ba10d8df86c6bf849d0a",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 70,
+    "got_len": 70,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think></think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 70,
+    "stock_template": 70,
+    "official_template": 70
+   }
+  },
+  {
+   "id": "ordinary_thinking_false",
+   "class": "ordinary",
+   "kwargs": {
+    "enable_thinking": false
+   },
+   "note": "",
+   "ref_kwargs": {
+    "enable_thinking": false
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 309,
+     "sha256": "88863d83f887be1b2a7e23b6abe09eb1cdfe0e3f4307ba10d8df86c6bf849d0a",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 309,
+     "sha256": "88863d83f887be1b2a7e23b6abe09eb1cdfe0e3f4307ba10d8df86c6bf849d0a",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 309,
+     "sha256": "88863d83f887be1b2a7e23b6abe09eb1cdfe0e3f4307ba10d8df86c6bf849d0a",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 70,
+    "got_len": 70,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think></think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 70,
+    "stock_template": 70,
+    "official_template": 70
+   }
+  },
+  {
+   "id": "trigger_help_word",
+   "class": "edge",
+   "kwargs": {},
+   "note": "exact user text 'help'/'menu'/... is rewritten and the help prompt injected",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 13822,
+     "sha256": "fd80ee0ad48e6e5126ed1cfa7acdc2318ec8acb2c51d903552526c528d988fc5",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 123,
+     "sha256": "623080bc29687652cb95aeb12adc19b634c64b81992ee91a6fa7b5f5fc630680",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 123,
+     "sha256": "623080bc29687652cb95aeb12adc19b634c64b81992ee91a6fa7b5f5fc630680",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 29,
+    "got_len": 3619,
+    "net_added_tokens": 3590,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       3601
+      ],
+      "ref_len": 0,
+      "got_len": 3590,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\nThis is a simple help file (accessed by \"{REASON:help}\" in a prompt) ; display this to the u",
+      "got_text_sha256": "502a0efc88936ca0dd54498604aaf215e77bc33b36ae819c1f3ca247752554dd",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      12,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      3590,
+      false
+     ],
+     [
+      "user",
+      12,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 3603
+    },
+    "engram_rows_addressed_by_added_tokens": 37119,
+    "engram_rows_addressed_by_official_tape": 416
+   },
+   "tape_lengths": {
+    "official_intended": 29,
+    "davidau_template": 3619,
+    "stock_template": 23,
+    "official_template": 23
+   }
+  },
+  {
+   "id": "trigger_incidental_tag_i",
+   "class": "edge",
+   "kwargs": {},
+   "note": "'{REASON:i' anywhere in a user message forces thinking off even for an unknown mode",
+   "ref_kwargs": {
+    "reasoning_effort": "off"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 340,
+     "sha256": "89055e2d19d03280e55c24e00e6ec2ea6c7c0e2bb6d6ccd64af67fc8989e8f41",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 333,
+     "sha256": "75545e6215b0cf2a61b1e1e70edf6e0132f15a9b321e8d2838e61a874cfbcac7",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 333,
+     "sha256": "75545e6215b0cf2a61b1e1e70edf6e0132f15a9b321e8d2838e61a874cfbcac7",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 80,
+    "got_len": 80,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      62,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      62,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think></think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 80,
+    "davidau_template": 80,
+    "stock_template": 79,
+    "official_template": 79
+   }
+  },
+  {
+   "id": "trigger_incidental_tag_x",
+   "class": "edge",
+   "kwargs": {},
+   "note": "'{REASON:x' anywhere in a user message forces xhigh even for an unknown mode",
+   "ref_kwargs": {
+    "reasoning_effort": "xhigh"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 330,
+     "sha256": "244a840c16b914a392e60792cc812e1f9300ddc658c700a957cedd32ec2191b6",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 329,
+     "sha256": "f570aafddd6f10ee630e72eb41bfb1f7b962c7b647a79c70bf9817f8695eecf2",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 329,
+     "sha256": "f570aafddd6f10ee630e72eb41bfb1f7b962c7b647a79c70bf9817f8695eecf2",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": true
+   },
+   "davidau_vs_official_intended": {
+    "identical": true,
+    "ref_len": 80,
+    "got_len": 80,
+    "net_added_tokens": 0,
+    "first_divergence": null,
+    "ops": [],
+    "turns_official": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      62,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      62,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 14,
+     "davidau": 14
+    }
+   },
+   "tape_lengths": {
+    "official_intended": 80,
+    "davidau_template": 80,
+    "stock_template": 79,
+    "official_template": 79
+   }
+  },
+  {
+   "id": "trigger_documented_xhigh_tag",
+   "class": "edge",
+   "kwargs": {},
+   "note": "the help text documents {REASON:xhigh}; reference = the intended xhigh effort",
+   "ref_kwargs": {
+    "reasoning_effort": "xhigh"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "070ad185d0254ba572237aa5c29214fd7acc756b8dcde5e4886db033d5c14f64",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "070ad185d0254ba572237aa5c29214fd7acc756b8dcde5e4886db033d5c14f64",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 70,
+    "got_len": 69,
+    "net_added_tokens": -1,
+    "first_divergence": 9,
+    "ops": [
+     {
+      "op": "replace",
+      "ref_span": [
+       9,
+       11
+      ],
+      "got_span": [
+       9,
+       10
+      ],
+      "ref_len": 2,
+      "got_len": 1,
+      "got_special_tokens": 0,
+      "got_text_head": " high",
+      "got_text_sha256": "92f271755b13d0c0f2a69c1b663f73088ff0eb24607a83fa9e5a094effe2f0cb",
+      "ref_text": " xhigh"
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 14,
+     "davidau": 13
+    },
+    "engram_rows_addressed_by_added_tokens": 16,
+    "engram_rows_addressed_by_official_tape": 1040
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 69,
+    "stock_template": 75,
+    "official_template": 75
+   }
+  },
+  {
+   "id": "trigger_documented_007_tag",
+   "class": "edge",
+   "kwargs": {},
+   "note": "mode '007' collides with the '0' (low) prefix; reference = the intended default-effort input",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 314,
+     "sha256": "12d56055d6edefcbc91b29e403728e337eb65495435afd92fea0ee18bcc85774",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 315,
+     "sha256": "67b29cb9c8118b5eda4d7884f93312203257a9f12793676636adfcce049247bf",
+     "jinja2_sandbox_identical": true
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 315,
+     "sha256": "67b29cb9c8118b5eda4d7884f93312203257a9f12793676636adfcce049247bf",
+     "jinja2_sandbox_identical": true
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 77,
+    "net_added_tokens": 8,
+    "first_divergence": 9,
+    "ops": [
+     {
+      "op": "replace",
+      "ref_span": [
+       9,
+       10
+      ],
+      "got_span": [
+       9,
+       10
+      ],
+      "ref_len": 1,
+      "got_len": 1,
+      "got_special_tokens": 0,
+      "got_text_head": " low",
+      "got_text_sha256": "4d6a7bfe19aba59602bf693c8a51ce948a4fe193e0fecbf83c2a9fe913c197b2",
+      "ref_text": " high"
+     },
+     {
+      "op": "replace",
+      "ref_span": [
+       16,
+       17
+      ],
+      "got_span": [
+       16,
+       25
+      ],
+      "ref_len": 1,
+      "got_len": 9,
+      "got_special_tokens": 0,
+      "got_text_head": "{REASON:007} Three",
+      "got_text_sha256": "1413edc9ef2bc81ee8ce243dad5ed62615cc43563db8f10f5e2c27d4bbcec7e7",
+      "ref_text": "Three"
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      60,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 13
+    },
+    "engram_rows_addressed_by_added_tokens": 160,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 77,
+    "stock_template": 77,
+    "official_template": 77
+   }
+  },
+  {
+   "id": "api_default_effort_override",
+   "class": "mode",
+   "kwargs": {
+    "default_effort_override": "deeptree"
+   },
+   "note": "template kwarg selects a mode without any tag in the messages",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 3592,
+     "sha256": "0eee4858a15faf0086ef610da432c5e5ca000670eb02cf5d9775aba596a0ffcf",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 302,
+     "sha256": "18127d5c1c5548af3faa4887dec2d4a38b9c99cfc47fc0f0b54f29a2878ceb58"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 807,
+    "net_added_tokens": 738,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       749
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 751
+    },
+    "engram_rows_addressed_by_added_tokens": 10159,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 807,
+    "stock_template": 69,
+    "official_template": 69
+   }
+  },
+  {
+   "id": "mode_omni",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 4836,
+     "sha256": "bf0f7f46b6e1025bef6cee8529043f7e43316602b15c5f27950ea2baf6b17d08",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 316,
+     "sha256": "d231d33848fd4792453f0a740e98089847594fbcbf3c3131a2c2e883eadae465"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 316,
+     "sha256": "d231d33848fd4792453f0a740e98089847594fbcbf3c3131a2c2e883eadae465"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 1018,
+    "net_added_tokens": 949,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       960
+      ],
+      "ref_len": 0,
+      "got_len": 949,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: OMNI-DIMENSIONAL QUANTUM FRAMEWORK v5.0]\n\nROLE AND EXECUTION POLIC",
+      "got_text_sha256": "a0773e96b2635882d011932500ffe9e889451013d70217b0fccae9dd6417a0a1",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      949,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 962
+    },
+    "engram_rows_addressed_by_added_tokens": 13039,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 1018,
+    "stock_template": 76,
+    "official_template": 76
+   }
+  },
+  {
+   "id": "mode_deeptree",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 3592,
+     "sha256": "0eee4858a15faf0086ef610da432c5e5ca000670eb02cf5d9775aba596a0ffcf",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 320,
+     "sha256": "5ff1d5381a06d23b1f88e54b984e7987826dd9ca7112cd5c335b4ec59fc5e7ea"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 320,
+     "sha256": "5ff1d5381a06d23b1f88e54b984e7987826dd9ca7112cd5c335b4ec59fc5e7ea"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 807,
+    "net_added_tokens": 738,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       749
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 751
+    },
+    "engram_rows_addressed_by_added_tokens": 10159,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 807,
+    "stock_template": 77,
+    "official_template": 77
+   }
+  },
+  {
+   "id": "mode_hyper",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 3496,
+     "sha256": "9aec48bdb9a47485727d1c807c85b4d2c58d9fdd88da6da3ec4b63d66ca5e660",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "0cd2f7fb3ba7b0729ebfd0105c0388f1ecbdf6d9d8e7a29c4c24089a1d2d66e8"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "0cd2f7fb3ba7b0729ebfd0105c0388f1ecbdf6d9d8e7a29c4c24089a1d2d66e8"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 774,
+    "net_added_tokens": 705,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       716
+      ],
+      "ref_len": 0,
+      "got_len": 705,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: MECE HYPER-STRUCTURE DECONSTRUCTOR v3.0]\n\nROLE AND EXECUTION POLIC",
+      "got_text_sha256": "ab02bc85962d1001ca39c6529907290f2505d8028e0741590de85d7d081da2b5",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      705,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 718
+    },
+    "engram_rows_addressed_by_added_tokens": 9376,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 774,
+    "stock_template": 75,
+    "official_template": 75
+   }
+  },
+  {
+   "id": "mode_socrates",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 915,
+     "sha256": "00f31515ef9a53ab84b187078f29ab304e5024aa0b2337ecb7816f45f8dfd252",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 320,
+     "sha256": "00a1bd90a658a33c2a8800f70fe240971981d7cf8162a63d1c47fe6b65254a41"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 320,
+     "sha256": "00a1bd90a658a33c2a8800f70fe240971981d7cf8162a63d1c47fe6b65254a41"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 187,
+    "net_added_tokens": 118,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       129
+      ],
+      "ref_len": 0,
+      "got_len": 118,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\nBefore you answer, you must interrogate the premise of the user's request using basic Socrat",
+      "got_text_sha256": "a217570318c54750acf6f2bff3c1da96aa09a46a389fffa6cf06df4d27458ad2",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      118,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 131
+    },
+    "engram_rows_addressed_by_added_tokens": 1824,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 187,
+    "stock_template": 75,
+    "official_template": 75
+   }
+  },
+  {
+   "id": "mode_logic",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 951,
+     "sha256": "a9a4c70abd1d7b837b5384218c57442119a74d5a2e007d8278aa05d8c1d0a76d",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "72ed1cada84da69c8bd39fbbd05cfff6f2c6da1f6779d2b8189f62dc2d2b8f35"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "72ed1cada84da69c8bd39fbbd05cfff6f2c6da1f6779d2b8189f62dc2d2b8f35"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 215,
+    "net_added_tokens": 146,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       157
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\nYou reason strictly from foundational First Principles. Do not rely on analogies, trends, or",
+      "got_text_sha256": "f95feb02ef0f827d2d23e95f115fd9e16e49777b3264b236ffedb1a1cfd49d47",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      146,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 159
+    },
+    "engram_rows_addressed_by_added_tokens": 2304,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 215,
+    "stock_template": 75,
+    "official_template": 75
+   }
+  },
+  {
+   "id": "mode_einstein",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 1339,
+     "sha256": "d6ee5988cfd0d8ef94976a450286de1cb2d3a9adbb04465759e251eea7cd4665",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 320,
+     "sha256": "40184baac96f210d90a2ef90d6f191351d8025e100cd77f9668a0557876992a6"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 320,
+     "sha256": "40184baac96f210d90a2ef90d6f191351d8025e100cd77f9668a0557876992a6"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 356,
+    "net_added_tokens": 287,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       298
+      ],
+      "ref_len": 0,
+      "got_len": 287,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM]\n[Temperature: 1.25]\n[TopP: .2]\n[PERSONA]Brainstormer takes in a notion, applies a b",
+      "got_text_sha256": "4146dc6c1bfd7da69fd197c6bbe5d982552db6475f7f41f6284a00e716f49dee",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      287,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 300
+    },
+    "engram_rows_addressed_by_added_tokens": 4048,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 356,
+    "stock_template": 75,
+    "official_template": 75
+   }
+  },
+  {
+   "id": "mode_ultra",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 4307,
+     "sha256": "747306841f3195751de4602a40e3d9aa6995edfc7e04781f67ab9c68e35fbc20",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "139d5f637a16929fde8221582e40edbfa66e61ffd6a534cca12f14d8ecea902d"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 317,
+     "sha256": "139d5f637a16929fde8221582e40edbfa66e61ffd6a534cca12f14d8ecea902d"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 971,
+    "net_added_tokens": 902,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       913
+      ],
+      "ref_len": 0,
+      "got_len": 902,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n# SYSTEM PROMPT: xULTRA (Omni-Cognitive Engine)\n\n**ROLE:** You are the xULTRA Engine, a hype",
+      "got_text_sha256": "51e8fc496ec4535e1de1a461c8fc65e6e3e7604fa27bea74de547d47cd634c21",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      902,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 915
+    },
+    "engram_rows_addressed_by_added_tokens": 11312,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 971,
+    "stock_template": 76,
+    "official_template": 76
+   }
+  },
+  {
+   "id": "mode_xdeeptree",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "xhigh"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 3593,
+     "sha256": "f94fcf7376b66a6fa951ed706a4d98dee19d5b2ef2f3f276cdafbb3a1ac38c14",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 321,
+     "sha256": "7e9ca754fcde3f2cf84c1b1b63116d81f1ab8f06dbe648dd90f00e1afca00244"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 321,
+     "sha256": "7e9ca754fcde3f2cf84c1b1b63116d81f1ab8f06dbe648dd90f00e1afca00244"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 70,
+    "got_len": 808,
+    "net_added_tokens": 738,
+    "first_divergence": 17,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       12,
+       12
+      ],
+      "got_span": [
+       12,
+       750
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 14,
+     "davidau": 752
+    },
+    "engram_rows_addressed_by_added_tokens": 10159,
+    "engram_rows_addressed_by_official_tape": 1040
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 808,
+    "stock_template": 77,
+    "official_template": 77
+   }
+  },
+  {
+   "id": "mode_xlogic",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "xhigh"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 952,
+     "sha256": "4be1a0ceb0d0625c5b2b476df3fde85ee9df30a85e0274648f0e56617eb983b2",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 318,
+     "sha256": "ee0fec9d363d37ffd9c69cb3df4f154251f430c0d4bab700427395842305e920"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 318,
+     "sha256": "ee0fec9d363d37ffd9c69cb3df4f154251f430c0d4bab700427395842305e920"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 70,
+    "got_len": 216,
+    "net_added_tokens": 146,
+    "first_divergence": 17,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       12,
+       12
+      ],
+      "got_span": [
+       12,
+       158
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\nYou reason strictly from foundational First Principles. Do not rely on analogies, trends, or",
+      "got_text_sha256": "f95feb02ef0f827d2d23e95f115fd9e16e49777b3264b236ffedb1a1cfd49d47",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      14,
+      false
+     ],
+     [
+      "user",
+      146,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 14,
+     "davidau": 160
+    },
+    "engram_rows_addressed_by_added_tokens": 2304,
+    "engram_rows_addressed_by_official_tape": 1040
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 216,
+    "stock_template": 75,
+    "official_template": 75
+   }
+  },
+  {
+   "id": "mode_0deeptree",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "low"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 3591,
+     "sha256": "b41861d65f4056e19a907f56d885e29c03f466dced718ef117317181a57c70fa",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 321,
+     "sha256": "ce1a0e5ef4a953d780d060b686160f3738cd7eba4052e39c9b1ac18d22ec501d"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 321,
+     "sha256": "ce1a0e5ef4a953d780d060b686160f3738cd7eba4052e39c9b1ac18d22ec501d"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 807,
+    "net_added_tokens": 738,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       749
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 751
+    },
+    "engram_rows_addressed_by_added_tokens": 10159,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 807,
+    "stock_template": 78,
+    "official_template": 78
+   }
+  },
+  {
+   "id": "mode_0logic",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "low"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 950,
+     "sha256": "35d1c8e5b76e7b24bbf89ec686109c84268f96de05b0a9002624c8a1370b4907",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 318,
+     "sha256": "2442b8bd4641b4e8ca8526c808270df8eb030a18ed93db22a5720bbb070cc155"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 318,
+     "sha256": "2442b8bd4641b4e8ca8526c808270df8eb030a18ed93db22a5720bbb070cc155"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 69,
+    "got_len": 215,
+    "net_added_tokens": 146,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       157
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\nYou reason strictly from foundational First Principles. Do not rely on analogies, trends, or",
+      "got_text_sha256": "f95feb02ef0f827d2d23e95f115fd9e16e49777b3264b236ffedb1a1cfd49d47",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      146,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 159
+    },
+    "engram_rows_addressed_by_added_tokens": 2304,
+    "engram_rows_addressed_by_official_tape": 1024
+   },
+   "tape_lengths": {
+    "official_intended": 69,
+    "davidau_template": 215,
+    "stock_template": 76,
+    "official_template": 76
+   }
+  },
+  {
+   "id": "mode_ideeptree",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "off"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 3599,
+     "sha256": "5f1ed131568cdbf649f14e9bea63089925cea61d9026dc1cfe1202301c16dac0",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 321,
+     "sha256": "cbc1d244951d8e60477aa908531932f9b4d698f97c4db1ec19bfc2bc4223713b"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 321,
+     "sha256": "cbc1d244951d8e60477aa908531932f9b4d698f97c4db1ec19bfc2bc4223713b"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 70,
+    "got_len": 808,
+    "net_added_tokens": 738,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       749
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think></think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 751
+    },
+    "engram_rows_addressed_by_added_tokens": 10159,
+    "engram_rows_addressed_by_official_tape": 1040
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 808,
+    "stock_template": 77,
+    "official_template": 77
+   }
+  },
+  {
+   "id": "mode_ilogic",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {
+    "reasoning_effort": "off"
+   },
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 958,
+     "sha256": "7fb96732088e8035f1916a6f73e0688e89a36809c17c81d0400b1cfb828fc31a",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 318,
+     "sha256": "d58ccf954d277cd6812e32d52b82e614d4af5380289a0396e91ffcc24fba2fca"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 318,
+     "sha256": "d58ccf954d277cd6812e32d52b82e614d4af5380289a0396e91ffcc24fba2fca"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 70,
+    "got_len": 216,
+    "net_added_tokens": 146,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       157
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\nYou reason strictly from foundational First Principles. Do not rely on analogies, trends, or",
+      "got_text_sha256": "f95feb02ef0f827d2d23e95f115fd9e16e49777b3264b236ffedb1a1cfd49d47",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      146,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      5,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think></think>",
+    "last_user_turn_start": {
+     "official": 13,
+     "davidau": 159
+    },
+    "engram_rows_addressed_by_added_tokens": 2304,
+    "engram_rows_addressed_by_official_tape": 1040
+   },
+   "tape_lengths": {
+    "official_intended": 70,
+    "davidau_template": 216,
+    "stock_template": 76,
+    "official_template": 76
+   }
+  },
+  {
+   "id": "mode_deeptree_system_user",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 6913,
+     "sha256": "41381671ad01f3090c18e98b49e469601e9f85327415c9d7a7c4ec8797a2bbfd",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 378,
+     "sha256": "cf102986d73f303cb0835b761f66daa162df3b899a148cbff83daf71c1e6577c"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 378,
+     "sha256": "cf102986d73f303cb0835b761f66daa162df3b899a148cbff83daf71c1e6577c"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 80,
+    "got_len": 1552,
+    "net_added_tokens": 1472,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       16,
+       16
+      ],
+      "got_span": [
+       16,
+       749
+      ],
+      "ref_len": 0,
+      "got_len": 733,
+      "got_special_tokens": 0,
+      "got_text_head": "[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY:\nYou are an advanced combin",
+      "got_text_sha256": "029d35fd4a44063fd39f9c7830170ce15d6b4498d4924029991bd600dba0c369",
+      "ref_text": ""
+     },
+     {
+      "op": "insert",
+      "ref_span": [
+       22,
+       22
+      ],
+      "got_span": [
+       755,
+       1494
+      ],
+      "ref_len": 0,
+      "got_len": 739,
+      "got_special_tokens": 2,
+      "got_text_head": "\n<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLIC",
+      "got_text_sha256": "92ddcc9dd03c2ac676b13480a5dcf9bad5a6713dbd7c6c5a66cb25e4b1a0389d",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "system",
+      11,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "system",
+      745,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 0,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 24,
+     "davidau": 1496
+    },
+    "engram_rows_addressed_by_added_tokens": 10159,
+    "engram_rows_addressed_by_official_tape": 1120
+   },
+   "tape_lengths": {
+    "official_intended": 80,
+    "davidau_template": 1552,
+    "stock_template": 88,
+    "official_template": 88
+   }
+  },
+  {
+   "id": "mode_deeptree_multiturn",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 10408,
+     "sha256": "c24946bc1c590a47e4f32dfe9ab5cdd5be38dbf28f51301c36af7ef10e4500e0",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 551,
+     "sha256": "5b72f832ea62b98b5ba6f815bdc446335804d2add819998865429ad8a6eacda3"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 551,
+     "sha256": "5b72f832ea62b98b5ba6f815bdc446335804d2add819998865429ad8a6eacda3"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 123,
+    "got_len": 2337,
+    "net_added_tokens": 2214,
+    "first_divergence": 16,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       11,
+       11
+      ],
+      "got_span": [
+       11,
+       749
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     },
+     {
+      "op": "insert",
+      "ref_span": [
+       68,
+       68
+      ],
+      "got_span": [
+       806,
+       1544
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY:\nYou are an advanced combin",
+      "got_text_sha256": "055fa774b6e9d1a27b09dc998679dfbb72451362334a4c607811470bfd7ecbe8",
+      "ref_text": ""
+     },
+     {
+      "op": "insert",
+      "ref_span": [
+       89,
+       89
+      ],
+      "got_span": [
+       1565,
+       2303
+      ],
+      "ref_len": 0,
+      "got_len": 738,
+      "got_special_tokens": 2,
+      "got_text_head": "<|im_end|>\n<|im_start|>user\n[SYSTEM OPERATING SYSTEM: DEEP TREE-OF-THOUGHT HYPER-MATRIX v4.0]\n\nROLE AND EXECUTION POLICY",
+      "got_text_sha256": "9df15d130380d5623c1a308efb4472ba9498f58a74eb8b1cec3d5608da990908",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      26,
+      true
+     ],
+     [
+      "user",
+      28,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      13,
+      false
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      738,
+      false
+     ],
+     [
+      "assistant",
+      26,
+      true
+     ],
+     [
+      "user",
+      738,
+      false
+     ],
+     [
+      "user",
+      28,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 1,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 91,
+     "davidau": 2305
+    },
+    "engram_rows_addressed_by_added_tokens": 10223,
+    "engram_rows_addressed_by_official_tape": 1360
+   },
+   "tape_lengths": {
+    "official_intended": 123,
+    "davidau_template": 2337,
+    "stock_template": 131,
+    "official_template": 131
+   }
+  },
+  {
+   "id": "mode_logic_tools_multiturn",
+   "class": "mode",
+   "kwargs": {},
+   "note": "",
+   "ref_kwargs": {},
+   "renders": {
+    "davidau": {
+     "ok": true,
+     "error": "",
+     "chars": 2982,
+     "sha256": "ad13747f54cff0c8120a3be3db718126bca629372d7765f81da9e96984673814",
+     "jinja2_sandbox_identical": true
+    },
+    "stock": {
+     "ok": true,
+     "error": "",
+     "chars": 1045,
+     "sha256": "9b9dcda95bddc4b4211213a5e0e6308af0a552d459532a5431cf8594558bc459"
+    },
+    "official": {
+     "ok": true,
+     "error": "",
+     "chars": 1045,
+     "sha256": "9b9dcda95bddc4b4211213a5e0e6308af0a552d459532a5431cf8594558bc459"
+    }
+   },
+   "string_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "official_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "tape_equal": {
+    "stock_template==official_encoder(raw)": true,
+    "davidau_template==official_encoder(intended)": false
+   },
+   "davidau_vs_official_intended": {
+    "identical": false,
+    "ref_len": 253,
+    "got_len": 691,
+    "net_added_tokens": 438,
+    "first_divergence": 160,
+    "ops": [
+     {
+      "op": "insert",
+      "ref_span": [
+       160,
+       160
+      ],
+      "got_span": [
+       160,
+       306
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "You reason strictly from foundational First Principles. Do not rely on analogies, trends, or \"how things are normally do",
+      "got_text_sha256": "0b3252815f41d97432dd63d94c8feaed0007895018ffcfcf2da93843242f77ac",
+      "ref_text": ""
+     },
+     {
+      "op": "insert",
+      "ref_span": [
+       212,
+       212
+      ],
+      "got_span": [
+       358,
+       504
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "You reason strictly from foundational First Principles. Do not rely on analogies, trends, or \"how things are normally do",
+      "got_text_sha256": "e1c38dc6b3e786969372b6f4e8d3d57f7539ae85cc7fb4a036aca35ec6e83139",
+      "ref_text": ""
+     },
+     {
+      "op": "insert",
+      "ref_span": [
+       245,
+       245
+      ],
+      "got_span": [
+       537,
+       683
+      ],
+      "ref_len": 0,
+      "got_len": 146,
+      "got_special_tokens": 2,
+      "got_text_head": "You reason strictly from foundational First Principles. Do not rely on analogies, trends, or \"how things are normally do",
+      "got_text_sha256": "b72eac7e3cbc9517b2bbe179b8900531c8368d2515ce551376cf8cc114d63992",
+      "ref_text": ""
+     }
+    ],
+    "turns_official": [
+     [
+      "system",
+      157,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      33,
+      true
+     ],
+     [
+      "tool",
+      7,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "turns_davidau": [
+     [
+      "system",
+      157,
+      false
+     ],
+     [
+      "user",
+      146,
+      false
+     ],
+     [
+      "user",
+      52,
+      false
+     ],
+     [
+      "assistant",
+      146,
+      false
+     ],
+     [
+      "assistant",
+      33,
+      true
+     ],
+     [
+      "tool",
+      146,
+      false
+     ],
+     [
+      "tool",
+      7,
+      false
+     ],
+     [
+      "assistant",
+      4,
+      true
+     ]
+    ],
+    "assistant_turns_without_think_davidau": 1,
+    "generation_prefix_identical": true,
+    "generation_prefix": "<|im_start|>assistant\n<think>",
+    "last_user_turn_start": {
+     "official": 157,
+     "davidau": 303
+    },
+    "engram_rows_addressed_by_added_tokens": 2368,
+    "engram_rows_addressed_by_official_tape": 3136
+   },
+   "tape_lengths": {
+    "official_intended": 253,
+    "davidau_template": 691,
+    "stock_template": 259,
+    "official_template": 259
+   }
+  }
+ ]
+}
