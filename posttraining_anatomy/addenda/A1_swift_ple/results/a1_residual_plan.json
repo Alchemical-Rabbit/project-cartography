@@ -1,0 +1,8155 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/addenda/A1_swift_ple/scripts/verify_swift_ple.py",
+  "script_sha256": "78515f32a55a1c4ace12b9983529eb0b82330aeaf1510732639231aba0ecb803",
+  "repos": {
+   "project-cartography": "048390869f8d456b17ab04f0b003b58b84b3e986",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T18:11:59+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 0.62,
+   "cpu_user_seconds": 1.5,
+   "cpu_system_seconds": 0.2,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.145,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V Addendum A1 (swift_ple)",
+  "cartography_v_protocol": {
+   "file": "posttraining_anatomy/PROTOCOL.md",
+   "frozen_prefix_bytes": 20472,
+   "frozen_prefix_sha256": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+   "frozen_prefix_ok": true,
+   "whole_file_sha256": "e07f1ca56e762f3ef1cd0fc0553e9a95009688ee410d3a0750158c1b21c1276e"
+  },
+  "protocol_addendum": {
+   "sha256": "c9c271a6edbe84112afd30cbf54830cfd77c3e1a1031d10433acb0e7190eb357",
+   "bytes": 10462,
+   "frozen_prefix_ok": true
+  },
+  "payload_bytes": {
+   "a1_to_date": 0,
+   "cartography_v": 12616512673,
+   "cumulative": 12616512673
+  }
+ },
+ "identity_map_source": {
+  "path": "posttraining_anatomy/results/identity_map_swift.json",
+  "sha256": "7aad31e966d1485b99866e6ffda1671b1f80fdc5987cbad3b76c5a4126cf0d3c"
+ },
+ "window_max_bytes": 33554432,
+ "parts": [
+  {
+   "part": 0,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_0.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    1936,
+    320009104
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    1936,
+    320009104
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 1,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_1.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    320009104,
+    640016272
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    320009104,
+    640016272
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 2,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_2.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    1280030608,
+    1600037776
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    1280030608,
+    1600037776
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 3,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_3.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    1600037776,
+    1920044944
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    1600037776,
+    1920044944
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 4,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_4.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    1920044944,
+    2240052112
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    1920044944,
+    2240052112
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 5,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_5.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    2240052112,
+    2560059280
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    2240052112,
+    2560059280
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 6,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_6.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    2560059280,
+    2880066448
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    2560059280,
+    2880066448
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 7,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_7.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    2880066448,
+    3200073616
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    2880066448,
+    3200073616
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 8,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_8.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    3200073616,
+    3520080784
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    3200073616,
+    3520080784
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 9,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_9.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    3520080784,
+    3840087952
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    3520080784,
+    3840087952
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 10,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_10.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    640016272,
+    960023440
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    640016272,
+    960023440
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 11,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_11.weight",
+   "swift_file": "model-00001-of-00033.safetensors",
+   "swift_range": [
+    960023440,
+    1280030608
+   ],
+   "stock_file": "model-00001-of-00033.safetensors",
+   "stock_range": [
+    960023440,
+    1280030608
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 12,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_12.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 13,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_13.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 14,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_14.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 15,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_15.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 16,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_16.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 17,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_17.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 18,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_18.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 19,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_19.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 20,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_20.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 21,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_21.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 22,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_22.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 23,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_23.weight",
+   "swift_file": "model-00002-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00002-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 24,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_24.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 25,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_25.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 26,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_26.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 27,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_27.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 28,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_28.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 29,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_29.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 30,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_30.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 31,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_31.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 32,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_32.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 33,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_33.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 34,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_34.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 35,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_35.weight",
+   "swift_file": "model-00003-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00003-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 36,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_36.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 37,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_37.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 38,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_38.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 39,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_39.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 40,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_40.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 41,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_41.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 42,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_42.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 43,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_43.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 44,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_44.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 45,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_45.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 46,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_46.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 47,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_47.weight",
+   "swift_file": "model-00004-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00004-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 48,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_48.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 49,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_49.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 50,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_50.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 51,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_51.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 52,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_52.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 53,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_53.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 54,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_54.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 55,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_55.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 56,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_56.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 57,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_57.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 58,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_58.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 59,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_59.weight",
+   "swift_file": "model-00005-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00005-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 60,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_60.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 61,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_61.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 62,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_62.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 63,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_63.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 64,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_64.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 65,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_65.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 66,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_66.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 67,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_67.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 68,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_68.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 69,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_69.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 70,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_70.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 71,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_71.weight",
+   "swift_file": "model-00006-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00006-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 72,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_72.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 73,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_73.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 74,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_74.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 75,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_75.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 76,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_76.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 77,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_77.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 78,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_78.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 79,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_79.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 80,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_80.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 81,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_81.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 82,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_82.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 83,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_83.weight",
+   "swift_file": "model-00007-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00007-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 84,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_84.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    1952,
+    320009120
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    1952,
+    320009120
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 85,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_85.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    320009120,
+    640016288
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    320009120,
+    640016288
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 86,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_86.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    640016288,
+    960023456
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    640016288,
+    960023456
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 87,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_87.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    960023456,
+    1280030624
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    960023456,
+    1280030624
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 88,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_88.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    1280030624,
+    1600037792
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    1280030624,
+    1600037792
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 89,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_89.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    1600037792,
+    1920044960
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    1600037792,
+    1920044960
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 90,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_90.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    1920044960,
+    2240052128
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    1920044960,
+    2240052128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 91,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_91.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    2240052128,
+    2560059296
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    2240052128,
+    2560059296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 92,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_92.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    2560059296,
+    2880066464
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    2560059296,
+    2880066464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 93,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_93.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    2880066464,
+    3200073632
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    2880066464,
+    3200073632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 94,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_94.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    3200073632,
+    3520080800
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    3200073632,
+    3520080800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 95,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_95.weight",
+   "swift_file": "model-00008-of-00033.safetensors",
+   "swift_range": [
+    3520080800,
+    3840087968
+   ],
+   "stock_file": "model-00008-of-00033.safetensors",
+   "stock_range": [
+    3520080800,
+    3840087968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 96,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_96.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    2560059304,
+    2880066472
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    2560059304,
+    2880066472
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 97,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_97.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    2880066472,
+    3200073640
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    2880066472,
+    3200073640
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 98,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_98.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    3200073640,
+    3520080808
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    3200073640,
+    3520080808
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 99,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_99.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    3520080808,
+    3840087976
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    3520080808,
+    3840087976
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 100,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_100.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    1960,
+    320009128
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    1960,
+    320009128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 101,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_101.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    320009128,
+    640016296
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    320009128,
+    640016296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 102,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_102.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    640016296,
+    960023464
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    640016296,
+    960023464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 103,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_103.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    960023464,
+    1280030632
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    960023464,
+    1280030632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 104,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_104.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    1280030632,
+    1600037800
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    1280030632,
+    1600037800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 105,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_105.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    1600037800,
+    1920044968
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    1600037800,
+    1920044968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 106,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_106.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    1920044968,
+    2240052136
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    1920044968,
+    2240052136
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 107,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_107.weight",
+   "swift_file": "model-00009-of-00033.safetensors",
+   "swift_range": [
+    2240052136,
+    2560059304
+   ],
+   "stock_file": "model-00009-of-00033.safetensors",
+   "stock_range": [
+    2240052136,
+    2560059304
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 108,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_108.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    1960,
+    320009128
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    1960,
+    320009128
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 109,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_109.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    320009128,
+    640016296
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    320009128,
+    640016296
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 110,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_110.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    640016296,
+    960023464
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    640016296,
+    960023464
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 111,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_111.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    960023464,
+    1280030632
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    960023464,
+    1280030632
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 112,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_112.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    1280030632,
+    1600037800
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    1280030632,
+    1600037800
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 113,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_113.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    1600037800,
+    1920044968
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    1600037800,
+    1920044968
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 114,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_114.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    1920044968,
+    2240052136
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    1920044968,
+    2240052136
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 115,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_115.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    2240052136,
+    2560059304
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    2240052136,
+    2560059304
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 116,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_116.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    2560059304,
+    2880066472
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    2560059304,
+    2880066472
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 117,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_117.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    2880066472,
+    3200073640
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    2880066472,
+    3200073640
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 118,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_118.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    3200073640,
+    3520080808
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    3200073640,
+    3520080808
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 119,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_119.weight",
+   "swift_file": "model-00010-of-00033.safetensors",
+   "swift_range": [
+    3520080808,
+    3840087976
+   ],
+   "stock_file": "model-00010-of-00033.safetensors",
+   "stock_range": [
+    3520080808,
+    3840087976
+   ],
+   "cv_meta_method": "lfs_sha256_whole_file",
+   "cv_proven_bytes": 320007168,
+   "proof": "lfs_sha256_whole_file",
+   "residual": []
+  },
+  {
+   "part": 120,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_120.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    1320,
+    320008488
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    1077955056,
+    1397962224
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     1320,
+     404640
+    ],
+    [
+     408736,
+     5446462
+    ],
+    [
+     5450558,
+     7673434
+    ],
+    [
+     7677530,
+     8714986
+    ],
+    [
+     8719082,
+     10436748
+    ],
+    [
+     10440844,
+     20726896
+    ],
+    [
+     20730992,
+     27518684
+    ],
+    [
+     27522780,
+     35345316
+    ],
+    [
+     35349412,
+     41932712
+    ],
+    [
+     41936808,
+     43736212
+    ],
+    [
+     43740308,
+     55706058
+    ],
+    [
+     55710154,
+     56872588
+    ],
+    [
+     56876684,
+     57138634
+    ],
+    [
+     57142730,
+     58956850
+    ],
+    [
+     58960946,
+     61748326
+    ],
+    [
+     61752422,
+     74866410
+    ],
+    [
+     74870506,
+     83475318
+    ],
+    [
+     83479414,
+     108996558
+    ],
+    [
+     109000654,
+     114170716
+    ],
+    [
+     114174812,
+     117515554
+    ],
+    [
+     117519650,
+     121566102
+    ],
+    [
+     121570198,
+     132556054
+    ],
+    [
+     132560150,
+     136717640
+    ],
+    [
+     136721736,
+     136823854
+    ],
+    [
+     136827950,
+     146627866
+    ],
+    [
+     146631962,
+     157923000
+    ],
+    [
+     157927096,
+     163422984
+    ],
+    [
+     163427080,
+     166378086
+    ],
+    [
+     166382182,
+     172070842
+    ],
+    [
+     172074938,
+     173479302
+    ],
+    [
+     173483398,
+     195417376
+    ],
+    [
+     195421472,
+     198602238
+    ],
+    [
+     198606334,
+     202820140
+    ],
+    [
+     202824236,
+     203526854
+    ],
+    [
+     203530950,
+     206103778
+    ],
+    [
+     206107874,
+     212162226
+    ],
+    [
+     212166322,
+     212645098
+    ],
+    [
+     212649194,
+     212658774
+    ],
+    [
+     212662870,
+     213617860
+    ],
+    [
+     213621956,
+     219658926
+    ],
+    [
+     219663022,
+     219852094
+    ],
+    [
+     219856190,
+     222921940
+    ],
+    [
+     222926036,
+     223878670
+    ],
+    [
+     223882766,
+     229329850
+    ],
+    [
+     229333946,
+     229779110
+    ],
+    [
+     229783206,
+     231960554
+    ],
+    [
+     231964650,
+     235324858
+    ],
+    [
+     235328954,
+     238639022
+    ],
+    [
+     238643118,
+     238769186
+    ],
+    [
+     238773282,
+     239436388
+    ],
+    [
+     239440484,
+     249242544
+    ],
+    [
+     249246640,
+     260228310
+    ],
+    [
+     260232406,
+     274756192
+    ],
+    [
+     274760288,
+     277786218
+    ],
+    [
+     277790314,
+     278871976
+    ],
+    [
+     278876072,
+     282123742
+    ],
+    [
+     282127838,
+     282536480
+    ],
+    [
+     282540576,
+     283056774
+    ],
+    [
+     283060870,
+     291284802
+    ],
+    [
+     291288898,
+     296150988
+    ],
+    [
+     296155084,
+     297815856
+    ],
+    [
+     297819952,
+     314029878
+    ],
+    [
+     314033974,
+     315326636
+    ],
+    [
+     315330732,
+     316311648
+    ],
+    [
+     316315744,
+     320008488
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 121,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_121.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    320008488,
+    640015656
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    1397962224,
+    1717969392
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     320008488,
+     324950420
+    ],
+    [
+     324954516,
+     330074282
+    ],
+    [
+     330078378,
+     341845036
+    ],
+    [
+     341849132,
+     346611522
+    ],
+    [
+     346615618,
+     352428908
+    ],
+    [
+     352433004,
+     357763684
+    ],
+    [
+     357767780,
+     360901652
+    ],
+    [
+     360905748,
+     366985586
+    ],
+    [
+     366989682,
+     369315778
+    ],
+    [
+     369319874,
+     371463208
+    ],
+    [
+     371467304,
+     376502660
+    ],
+    [
+     376506756,
+     380484582
+    ],
+    [
+     380488678,
+     384319828
+    ],
+    [
+     384323924,
+     394003070
+    ],
+    [
+     394007166,
+     397550544
+    ],
+    [
+     397554640,
+     402545004
+    ],
+    [
+     402549100,
+     406162284
+    ],
+    [
+     406166380,
+     409073674
+    ],
+    [
+     409077770,
+     409171060
+    ],
+    [
+     409175156,
+     412918596
+    ],
+    [
+     412922692,
+     413098028
+    ],
+    [
+     413102124,
+     418110408
+    ],
+    [
+     418114504,
+     421036666
+    ],
+    [
+     421040762,
+     423697410
+    ],
+    [
+     423701506,
+     429617016
+    ],
+    [
+     429621112,
+     431742294
+    ],
+    [
+     431746390,
+     438822930
+    ],
+    [
+     438827026,
+     446993668
+    ],
+    [
+     446997764,
+     448470412
+    ],
+    [
+     448474508,
+     453003618
+    ],
+    [
+     453007714,
+     456852474
+    ],
+    [
+     456856570,
+     463338422
+    ],
+    [
+     463342518,
+     463973612
+    ],
+    [
+     463977708,
+     467772062
+    ],
+    [
+     467776158,
+     477913744
+    ],
+    [
+     477917840,
+     479162286
+    ],
+    [
+     479166382,
+     482947202
+    ],
+    [
+     482951298,
+     483575448
+    ],
+    [
+     483579544,
+     489577058
+    ],
+    [
+     489581154,
+     491065460
+    ],
+    [
+     491069556,
+     492704672
+    ],
+    [
+     492708768,
+     493707100
+    ],
+    [
+     493711196,
+     495089274
+    ],
+    [
+     495093370,
+     498162104
+    ],
+    [
+     498166200,
+     499601302
+    ],
+    [
+     499605398,
+     513939894
+    ],
+    [
+     513943990,
+     525022392
+    ],
+    [
+     525026488,
+     556405124
+    ],
+    [
+     556409220,
+     556981102
+    ],
+    [
+     556985198,
+     566665806
+    ],
+    [
+     566669902,
+     569497200
+    ],
+    [
+     569501296,
+     575238314
+    ],
+    [
+     575242410,
+     579386606
+    ],
+    [
+     579390702,
+     582028188
+    ],
+    [
+     582032284,
+     595077948
+    ],
+    [
+     595082044,
+     596231312
+    ],
+    [
+     596235408,
+     598643722
+    ],
+    [
+     598647818,
+     599763988
+    ],
+    [
+     599768084,
+     610334740
+    ],
+    [
+     610338836,
+     610684888
+    ],
+    [
+     610688984,
+     615874828
+    ],
+    [
+     615878924,
+     629629554
+    ],
+    [
+     629633650,
+     636077296
+    ],
+    [
+     636081392,
+     638316238
+    ],
+    [
+     638320334,
+     640015656
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 122,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_122.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    640015656,
+    960022824
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    1717969392,
+    2037976560
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     640015656,
+     649181710
+    ],
+    [
+     649185806,
+     650187188
+    ],
+    [
+     650191284,
+     653393534
+    ],
+    [
+     653397630,
+     659604308
+    ],
+    [
+     659608404,
+     669925286
+    ],
+    [
+     669929382,
+     670427898
+    ],
+    [
+     670431994,
+     687416652
+    ],
+    [
+     687420748,
+     687869108
+    ],
+    [
+     687873204,
+     689947964
+    ],
+    [
+     689952060,
+     690042944
+    ],
+    [
+     690047040,
+     696422292
+    ],
+    [
+     696426388,
+     696862386
+    ],
+    [
+     696866482,
+     701580942
+    ],
+    [
+     701585038,
+     705047944
+    ],
+    [
+     705052040,
+     706590642
+    ],
+    [
+     706594738,
+     711155770
+    ],
+    [
+     711159866,
+     714001390
+    ],
+    [
+     714005486,
+     718901220
+    ],
+    [
+     718905316,
+     718932270
+    ],
+    [
+     718936366,
+     722179540
+    ],
+    [
+     722183636,
+     730845520
+    ],
+    [
+     730849616,
+     733361792
+    ],
+    [
+     733365888,
+     736042088
+    ],
+    [
+     736046184,
+     744856822
+    ],
+    [
+     744860918,
+     746278028
+    ],
+    [
+     746282124,
+     746465264
+    ],
+    [
+     746469360,
+     751951364
+    ],
+    [
+     751955460,
+     756278296
+    ],
+    [
+     756282392,
+     767173056
+    ],
+    [
+     767177152,
+     778521746
+    ],
+    [
+     778525842,
+     779469496
+    ],
+    [
+     779473592,
+     793471490
+    ],
+    [
+     793475586,
+     795360798
+    ],
+    [
+     795364894,
+     803387162
+    ],
+    [
+     803391258,
+     803742908
+    ],
+    [
+     803747004,
+     810040672
+    ],
+    [
+     810044768,
+     811243194
+    ],
+    [
+     811247290,
+     816053484
+    ],
+    [
+     816057580,
+     816287444
+    ],
+    [
+     816291540,
+     820355816
+    ],
+    [
+     820359912,
+     828173502
+    ],
+    [
+     828177598,
+     837382090
+    ],
+    [
+     837386186,
+     837435638
+    ],
+    [
+     837439734,
+     840455026
+    ],
+    [
+     840459122,
+     853491652
+    ],
+    [
+     853495748,
+     857298986
+    ],
+    [
+     857303082,
+     861994054
+    ],
+    [
+     861998150,
+     863480922
+    ],
+    [
+     863485018,
+     865565930
+    ],
+    [
+     865570026,
+     873168076
+    ],
+    [
+     873172172,
+     881258274
+    ],
+    [
+     881262370,
+     883149582
+    ],
+    [
+     883153678,
+     893985910
+    ],
+    [
+     893990006,
+     898665120
+    ],
+    [
+     898669216,
+     906542052
+    ],
+    [
+     906546148,
+     921915770
+    ],
+    [
+     921919866,
+     923789024
+    ],
+    [
+     923793120,
+     928196568
+    ],
+    [
+     928200664,
+     929960660
+    ],
+    [
+     929964756,
+     934329836
+    ],
+    [
+     934333932,
+     935850920
+    ],
+    [
+     935855016,
+     939167454
+    ],
+    [
+     939171550,
+     950753826
+    ],
+    [
+     950757922,
+     955442464
+    ],
+    [
+     955446560,
+     960022824
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 123,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_123.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    960022824,
+    1280029992
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    2037976560,
+    2357983728
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     960022824,
+     965645300
+    ],
+    [
+     965649396,
+     967840926
+    ],
+    [
+     967845022,
+     972469388
+    ],
+    [
+     972473484,
+     973274962
+    ],
+    [
+     973279058,
+     976328868
+    ],
+    [
+     976332964,
+     993935272
+    ],
+    [
+     993939368,
+     997165378
+    ],
+    [
+     997169474,
+     1000098072
+    ],
+    [
+     1000102168,
+     1001785460
+    ],
+    [
+     1001789556,
+     1004383816
+    ],
+    [
+     1004387912,
+     1015748582
+    ],
+    [
+     1015752678,
+     1016545290
+    ],
+    [
+     1016549386,
+     1016952690
+    ],
+    [
+     1016956786,
+     1032160666
+    ],
+    [
+     1032164762,
+     1047589534
+    ],
+    [
+     1047593630,
+     1057691208
+    ],
+    [
+     1057695304,
+     1061741284
+    ],
+    [
+     1061745380,
+     1063818372
+    ],
+    [
+     1063822468,
+     1065654384
+    ],
+    [
+     1065658480,
+     1067441848
+    ],
+    [
+     1067445944,
+     1070997800
+    ],
+    [
+     1071001896,
+     1072112294
+    ],
+    [
+     1072116390,
+     1077122436
+    ],
+    [
+     1077126532,
+     1079100064
+    ],
+    [
+     1079104160,
+     1082342632
+    ],
+    [
+     1082346728,
+     1084240792
+    ],
+    [
+     1084244888,
+     1086247486
+    ],
+    [
+     1086251582,
+     1091375536
+    ],
+    [
+     1091379632,
+     1094020192
+    ],
+    [
+     1094024288,
+     1098226636
+    ],
+    [
+     1098230732,
+     1099173524
+    ],
+    [
+     1099177620,
+     1101758002
+    ],
+    [
+     1101762098,
+     1109247450
+    ],
+    [
+     1109251546,
+     1116775526
+    ],
+    [
+     1116779622,
+     1121042626
+    ],
+    [
+     1121046722,
+     1126785978
+    ],
+    [
+     1126790074,
+     1127048672
+    ],
+    [
+     1127052768,
+     1128528336
+    ],
+    [
+     1128532432,
+     1129945234
+    ],
+    [
+     1129949330,
+     1131338942
+    ],
+    [
+     1131343038,
+     1135911832
+    ],
+    [
+     1135915928,
+     1136696158
+    ],
+    [
+     1136700254,
+     1140588798
+    ],
+    [
+     1140592894,
+     1141100874
+    ],
+    [
+     1141104970,
+     1143627566
+    ],
+    [
+     1143631662,
+     1146328178
+    ],
+    [
+     1146332274,
+     1149727978
+    ],
+    [
+     1149732074,
+     1152191092
+    ],
+    [
+     1152195188,
+     1160805380
+    ],
+    [
+     1160809476,
+     1164750672
+    ],
+    [
+     1164754768,
+     1166801486
+    ],
+    [
+     1166805582,
+     1185709156
+    ],
+    [
+     1185713252,
+     1191922808
+    ],
+    [
+     1191926904,
+     1209341974
+    ],
+    [
+     1209346070,
+     1211347076
+    ],
+    [
+     1211351172,
+     1214406640
+    ],
+    [
+     1214410736,
+     1220300184
+    ],
+    [
+     1220304280,
+     1242703228
+    ],
+    [
+     1242707324,
+     1246016754
+    ],
+    [
+     1246020850,
+     1246254034
+    ],
+    [
+     1246258130,
+     1247320858
+    ],
+    [
+     1247324954,
+     1254309508
+    ],
+    [
+     1254313604,
+     1265227698
+    ],
+    [
+     1265231794,
+     1276487030
+    ],
+    [
+     1276491126,
+     1280029992
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 124,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_124.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    1280029992,
+    1600037160
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    2357983728,
+    2677990896
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     1280029992,
+     1297659842
+    ],
+    [
+     1297663938,
+     1301709752
+    ],
+    [
+     1301713848,
+     1302175156
+    ],
+    [
+     1302179252,
+     1311844310
+    ],
+    [
+     1311848406,
+     1318018966
+    ],
+    [
+     1318023062,
+     1319239232
+    ],
+    [
+     1319243328,
+     1321304966
+    ],
+    [
+     1321309062,
+     1325506390
+    ],
+    [
+     1325510486,
+     1328452372
+    ],
+    [
+     1328456468,
+     1337575466
+    ],
+    [
+     1337579562,
+     1340273274
+    ],
+    [
+     1340277370,
+     1340622934
+    ],
+    [
+     1340627030,
+     1344142674
+    ],
+    [
+     1344146770,
+     1345072548
+    ],
+    [
+     1345076644,
+     1345808712
+    ],
+    [
+     1345812808,
+     1348860586
+    ],
+    [
+     1348864682,
+     1350313224
+    ],
+    [
+     1350317320,
+     1350383452
+    ],
+    [
+     1350387548,
+     1355739034
+    ],
+    [
+     1355743130,
+     1369126492
+    ],
+    [
+     1369130588,
+     1400484454
+    ],
+    [
+     1400488550,
+     1402411150
+    ],
+    [
+     1402415246,
+     1407303266
+    ],
+    [
+     1407307362,
+     1414625614
+    ],
+    [
+     1414629710,
+     1416465900
+    ],
+    [
+     1416469996,
+     1420242738
+    ],
+    [
+     1420246834,
+     1420570728
+    ],
+    [
+     1420574824,
+     1423850016
+    ],
+    [
+     1423854112,
+     1427639900
+    ],
+    [
+     1427643996,
+     1433623584
+    ],
+    [
+     1433627680,
+     1450911910
+    ],
+    [
+     1450916006,
+     1454390172
+    ],
+    [
+     1454394268,
+     1459509380
+    ],
+    [
+     1459513476,
+     1467199812
+    ],
+    [
+     1467203908,
+     1471811096
+    ],
+    [
+     1471815192,
+     1472306548
+    ],
+    [
+     1472310644,
+     1476879714
+    ],
+    [
+     1476883810,
+     1482295990
+    ],
+    [
+     1482300086,
+     1488447118
+    ],
+    [
+     1488451214,
+     1492073576
+    ],
+    [
+     1492077672,
+     1497039954
+    ],
+    [
+     1497044050,
+     1497746024
+    ],
+    [
+     1497750120,
+     1502714078
+    ],
+    [
+     1502718174,
+     1503839010
+    ],
+    [
+     1503843106,
+     1511723262
+    ],
+    [
+     1511727358,
+     1512788168
+    ],
+    [
+     1512792264,
+     1514367086
+    ],
+    [
+     1514371182,
+     1514548542
+    ],
+    [
+     1514552638,
+     1520688482
+    ],
+    [
+     1520692578,
+     1525240604
+    ],
+    [
+     1525244700,
+     1525538164
+    ],
+    [
+     1525542260,
+     1525742170
+    ],
+    [
+     1525746266,
+     1529960740
+    ],
+    [
+     1529964836,
+     1530651380
+    ],
+    [
+     1530655476,
+     1535189976
+    ],
+    [
+     1535194072,
+     1560439136
+    ],
+    [
+     1560443232,
+     1568695080
+    ],
+    [
+     1568699176,
+     1571899220
+    ],
+    [
+     1571903316,
+     1574327022
+    ],
+    [
+     1574331118,
+     1577366506
+    ],
+    [
+     1577370602,
+     1583429598
+    ],
+    [
+     1583433694,
+     1583434890
+    ],
+    [
+     1583438986,
+     1588648190
+    ],
+    [
+     1588652286,
+     1591121166
+    ],
+    [
+     1591125262,
+     1600037160
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 125,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_125.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    1600037160,
+    1920044328
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    2677990896,
+    2997998064
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     1600037160,
+     1611629374
+    ],
+    [
+     1611633470,
+     1614986490
+    ],
+    [
+     1614990586,
+     1617360508
+    ],
+    [
+     1617364604,
+     1625206902
+    ],
+    [
+     1625210998,
+     1626604308
+    ],
+    [
+     1626608404,
+     1626803198
+    ],
+    [
+     1626807294,
+     1629083924
+    ],
+    [
+     1629088020,
+     1630295626
+    ],
+    [
+     1630299722,
+     1631136048
+    ],
+    [
+     1631140144,
+     1633367122
+    ],
+    [
+     1633371218,
+     1638092354
+    ],
+    [
+     1638096450,
+     1638190462
+    ],
+    [
+     1638194558,
+     1639008306
+    ],
+    [
+     1639012402,
+     1641070332
+    ],
+    [
+     1641074428,
+     1645427364
+    ],
+    [
+     1645431460,
+     1655680980
+    ],
+    [
+     1655685076,
+     1658280644
+    ],
+    [
+     1658284740,
+     1669826918
+    ],
+    [
+     1669831014,
+     1679528524
+    ],
+    [
+     1679532620,
+     1682124964
+    ],
+    [
+     1682129060,
+     1682302158
+    ],
+    [
+     1682306254,
+     1684809460
+    ],
+    [
+     1684813556,
+     1687067624
+    ],
+    [
+     1687071720,
+     1690957338
+    ],
+    [
+     1690961434,
+     1696873256
+    ],
+    [
+     1696877352,
+     1700357458
+    ],
+    [
+     1700361554,
+     1717244168
+    ],
+    [
+     1717248264,
+     1731603406
+    ],
+    [
+     1731607502,
+     1733677870
+    ],
+    [
+     1733681966,
+     1736204778
+    ],
+    [
+     1736208874,
+     1739041068
+    ],
+    [
+     1739045164,
+     1739176494
+    ],
+    [
+     1739180590,
+     1750777580
+    ],
+    [
+     1750781676,
+     1754511746
+    ],
+    [
+     1754515842,
+     1757018108
+    ],
+    [
+     1757022204,
+     1762597368
+    ],
+    [
+     1762601464,
+     1765791196
+    ],
+    [
+     1765795292,
+     1769466034
+    ],
+    [
+     1769470130,
+     1779782306
+    ],
+    [
+     1779786402,
+     1780214034
+    ],
+    [
+     1780218130,
+     1782631680
+    ],
+    [
+     1782635776,
+     1788936354
+    ],
+    [
+     1788940450,
+     1806379342
+    ],
+    [
+     1806383438,
+     1817806958
+    ],
+    [
+     1817811054,
+     1818798204
+    ],
+    [
+     1818802300,
+     1824887028
+    ],
+    [
+     1824891124,
+     1826030560
+    ],
+    [
+     1826034656,
+     1837829972
+    ],
+    [
+     1837834068,
+     1840074938
+    ],
+    [
+     1840079034,
+     1846351854
+    ],
+    [
+     1846355950,
+     1846868102
+    ],
+    [
+     1846872198,
+     1851051118
+    ],
+    [
+     1851055214,
+     1854766756
+    ],
+    [
+     1854770852,
+     1866393950
+    ],
+    [
+     1866398046,
+     1870629020
+    ],
+    [
+     1870633116,
+     1881810794
+    ],
+    [
+     1881814890,
+     1890106726
+    ],
+    [
+     1890110822,
+     1897095124
+    ],
+    [
+     1897099220,
+     1903447012
+    ],
+    [
+     1903451108,
+     1907259698
+    ],
+    [
+     1907263794,
+     1912549090
+    ],
+    [
+     1912553186,
+     1914721454
+    ],
+    [
+     1914725550,
+     1915270716
+    ],
+    [
+     1915274812,
+     1919323658
+    ],
+    [
+     1919327754,
+     1920044328
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 126,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_126.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    1920044328,
+    2240051496
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    2997998064,
+    3318005232
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 0,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [],
+   "xet_proven_bytes": 0,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 262144,
+   "cv_compared_bytes_outside_xet": 262144,
+   "residual": [
+    [
+     1920044328,
+     1920117986
+    ],
+    [
+     1920122082,
+     1938823718
+    ],
+    [
+     1938827814,
+     1939071780
+    ],
+    [
+     1939075876,
+     1941135540
+    ],
+    [
+     1941139636,
+     1946256040
+    ],
+    [
+     1946260136,
+     1954728044
+    ],
+    [
+     1954732140,
+     1957816344
+    ],
+    [
+     1957820440,
+     1958859794
+    ],
+    [
+     1958863890,
+     1960090228
+    ],
+    [
+     1960094324,
+     1964486420
+    ],
+    [
+     1964490516,
+     1967551736
+    ],
+    [
+     1967555832,
+     1975230840
+    ],
+    [
+     1975234936,
+     1982035806
+    ],
+    [
+     1982039902,
+     1984416222
+    ],
+    [
+     1984420318,
+     1984861440
+    ],
+    [
+     1984865536,
+     1987922330
+    ],
+    [
+     1987926426,
+     1991330968
+    ],
+    [
+     1991335064,
+     1995139848
+    ],
+    [
+     1995143944,
+     2001607726
+    ],
+    [
+     2001611822,
+     2002609786
+    ],
+    [
+     2002613882,
+     2006030538
+    ],
+    [
+     2006034634,
+     2013991414
+    ],
+    [
+     2013995510,
+     2027789216
+    ],
+    [
+     2027793312,
+     2029160758
+    ],
+    [
+     2029164854,
+     2030717796
+    ],
+    [
+     2030721892,
+     2031869086
+    ],
+    [
+     2031873182,
+     2052360632
+    ],
+    [
+     2052364728,
+     2053019870
+    ],
+    [
+     2053023966,
+     2055719384
+    ],
+    [
+     2055723480,
+     2058966482
+    ],
+    [
+     2058970578,
+     2059441610
+    ],
+    [
+     2059445706,
+     2063705366
+    ],
+    [
+     2063709462,
+     2069811372
+    ],
+    [
+     2069815468,
+     2077143946
+    ],
+    [
+     2077148042,
+     2080321504
+    ],
+    [
+     2080325600,
+     2091744042
+    ],
+    [
+     2091748138,
+     2093471016
+    ],
+    [
+     2093475112,
+     2101635022
+    ],
+    [
+     2101639118,
+     2107198574
+    ],
+    [
+     2107202670,
+     2111658790
+    ],
+    [
+     2111662886,
+     2115318590
+    ],
+    [
+     2115322686,
+     2116297568
+    ],
+    [
+     2116301664,
+     2116801318
+    ],
+    [
+     2116805414,
+     2118996546
+    ],
+    [
+     2119000642,
+     2136514030
+    ],
+    [
+     2136518126,
+     2137091710
+    ],
+    [
+     2137095806,
+     2141106714
+    ],
+    [
+     2141110810,
+     2145200874
+    ],
+    [
+     2145204970,
+     2163431726
+    ],
+    [
+     2163435822,
+     2164586120
+    ],
+    [
+     2164590216,
+     2166584154
+    ],
+    [
+     2166588250,
+     2177236544
+    ],
+    [
+     2177240640,
+     2181714594
+    ],
+    [
+     2181718690,
+     2191043234
+    ],
+    [
+     2191047330,
+     2191806762
+    ],
+    [
+     2191810858,
+     2200656932
+    ],
+    [
+     2200661028,
+     2207941172
+    ],
+    [
+     2207945268,
+     2209757298
+    ],
+    [
+     2209761394,
+     2210213748
+    ],
+    [
+     2210217844,
+     2217985800
+    ],
+    [
+     2217989896,
+     2233374618
+    ],
+    [
+     2233378714,
+     2233437132
+    ],
+    [
+     2233441228,
+     2237567074
+    ],
+    [
+     2237571170,
+     2238356248
+    ],
+    [
+     2238360344,
+     2240051496
+    ]
+   ],
+   "residual_bytes": 319745024
+  },
+  {
+   "part": 127,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_127.weight",
+   "swift_file": "model-00011-of-00033.safetensors",
+   "swift_range": [
+    2240051496,
+    2560058664
+   ],
+   "stock_file": "model-00011-of-00033.safetensors",
+   "stock_range": [
+    3318005232,
+    3638012400
+   ],
+   "cv_meta_method": "xet_chunk_identity",
+   "cv_proven_bytes": 150959275,
+   "proof": "xet_partial+direct",
+   "xet_proven_intervals": [
+    [
+     2409093831,
+     2560053106
+    ]
+   ],
+   "xet_proven_bytes": 150959275,
+   "xet_recomputed_from_cached_plans": true,
+   "cv_compared_windows": 64,
+   "cv_compared_bytes": 325216,
+   "cv_compared_bytes_outside_xet": 259680,
+   "residual": [
+    [
+     2240051496,
+     2243615308
+    ],
+    [
+     2243619404,
+     2244418580
+    ],
+    [
+     2244422676,
+     2252166032
+    ],
+    [
+     2252170128,
+     2252564982
+    ],
+    [
+     2252569078,
+     2253562530
+    ],
+    [
+     2253566626,
+     2257950614
+    ],
+    [
+     2257954710,
+     2264544824
+    ],
+    [
+     2264548920,
+     2267667528
+    ],
+    [
+     2267671624,
+     2268613028
+    ],
+    [
+     2268617124,
+     2269363216
+    ],
+    [
+     2269367312,
+     2272025352
+    ],
+    [
+     2272029448,
+     2279647390
+    ],
+    [
+     2279651486,
+     2289130544
+    ],
+    [
+     2289134640,
+     2298031634
+    ],
+    [
+     2298035730,
+     2304417600
+    ],
+    [
+     2304421696,
+     2305085054
+    ],
+    [
+     2305089150,
+     2308902722
+    ],
+    [
+     2308906818,
+     2311918834
+    ],
+    [
+     2311922930,
+     2311944402
+    ],
+    [
+     2311948498,
+     2313111662
+    ],
+    [
+     2313115758,
+     2314987754
+    ],
+    [
+     2314991850,
+     2318330180
+    ],
+    [
+     2318334276,
+     2318958422
+    ],
+    [
+     2318962518,
+     2321333274
+    ],
+    [
+     2321337370,
+     2321493292
+    ],
+    [
+     2321497388,
+     2321646804
+    ],
+    [
+     2321650900,
+     2322152042
+    ],
+    [
+     2322156138,
+     2326029106
+    ],
+    [
+     2326033202,
+     2327565634
+    ],
+    [
+     2327569730,
+     2331313530
+    ],
+    [
+     2331317626,
+     2331592442
+    ],
+    [
+     2331596538,
+     2332080378
+    ],
+    [
+     2332084474,
+     2334032272
+    ],
+    [
+     2334036368,
+     2335242002
+    ],
+    [
+     2335246098,
+     2337894678
+    ],
+    [
+     2337898774,
+     2338485774
+    ],
+    [
+     2338489870,
+     2339590124
+    ],
+    [
+     2339594220,
+     2340197914
+    ],
+    [
+     2340202010,
+     2342408848
+    ],
+    [
+     2342414576,
+     2343207394
+    ],
+    [
+     2343211490,
+     2346359884
+    ],
+    [
+     2346363980,
+     2348013642
+    ],
+    [
+     2348017738,
+     2348238482
+    ],
+    [
+     2348242578,
+     2351263812
+    ],
+    [
+     2351267908,
+     2351678066
+    ],
+    [
+     2351682162,
+     2353814796
+    ],
+    [
+     2353818892,
+     2357429970
+    ],
+    [
+     2357434066,
+     2359746464
+    ],
+    [
+     2359750560,
+     2359926636
+    ],
+    [
+     2359930732,
+     2360971454
+    ],
+    [
+     2360975550,
+     2362089402
+    ],
+    [
+     2362093498,
+     2371684100
+    ],
+    [
+     2371688196,
+     2376909852
+    ],
+    [
+     2376913948,
+     2380024182
+    ],
+    [
+     2380028278,
+     2385920604
+    ],
+    [
+     2385924700,
+     2391315424
+    ],
+    [
+     2391319520,
+     2395621102
+    ],
+    [
+     2395625198,
+     2396850248
+    ],
+    [
+     2396854344,
+     2398831324
+    ],
+    [
+     2398835420,
+     2401211428
+    ],
+    [
+     2401215524,
+     2403160664
+    ],
+    [
+     2403164760,
+     2403970806
+    ],
+    [
+     2403974902,
+     2405851002
+    ],
+    [
+     2405855098,
+     2409093831
+    ],
+    [
+     2560053106,
+     2560058664
+    ]
+   ],
+   "residual_bytes": 168788213
+  }
+ ],
+ "windows": [
+  {
+   "part": 120,
+   "range": [
+    1320,
+    404639
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    408736,
+    5446461
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    5450558,
+    7673433
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    7677530,
+    8714985
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    8719082,
+    10436747
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    10440844,
+    20726895
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    20730992,
+    27518683
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    27522780,
+    35345315
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    35349412,
+    41932711
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    41936808,
+    43736211
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    43740308,
+    55706057
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    55710154,
+    56872587
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    56876684,
+    57138633
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    57142730,
+    58956849
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    58960946,
+    61748325
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    61752422,
+    74866409
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    74870506,
+    83475317
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    83479414,
+    108996557
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    109000654,
+    114170715
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    114174812,
+    117515553
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    117519650,
+    121566101
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    121570198,
+    132556053
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    132560150,
+    136717639
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    136721736,
+    136823853
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    136827950,
+    146627865
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    146631962,
+    157922999
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    157927096,
+    163422983
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    163427080,
+    166378085
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    166382182,
+    172070841
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    172074938,
+    173479301
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    173483398,
+    195417375
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    195421472,
+    198602237
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    198606334,
+    202820139
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    202824236,
+    203526853
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    203530950,
+    206103777
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    206107874,
+    212162225
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    212166322,
+    212645097
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    212649194,
+    212658773
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    212662870,
+    213617859
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    213621956,
+    219658925
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    219663022,
+    219852093
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    219856190,
+    222921939
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    222926036,
+    223878669
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    223882766,
+    229329849
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    229333946,
+    229779109
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    229783206,
+    231960553
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    231964650,
+    235324857
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    235328954,
+    238639021
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    238643118,
+    238769185
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    238773282,
+    239436387
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    239440484,
+    249242543
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    249246640,
+    260228309
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    260232406,
+    274756191
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    274760288,
+    277786217
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    277790314,
+    278871975
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    278876072,
+    282123741
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    282127838,
+    282536479
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    282540576,
+    283056773
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    283060870,
+    291284801
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    291288898,
+    296150987
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    296155084,
+    297815855
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    297819952,
+    314029877
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    314033974,
+    315326635
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    315330732,
+    316311647
+   ]
+  },
+  {
+   "part": 120,
+   "range": [
+    316315744,
+    320008487
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    320008488,
+    324950419
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    324954516,
+    330074281
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    330078378,
+    341845035
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    341849132,
+    346611521
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    346615618,
+    352428907
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    352433004,
+    357763683
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    357767780,
+    360901651
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    360905748,
+    366985585
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    366989682,
+    369315777
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    369319874,
+    371463207
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    371467304,
+    376502659
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    376506756,
+    380484581
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    380488678,
+    384319827
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    384323924,
+    394003069
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    394007166,
+    397550543
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    397554640,
+    402545003
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    402549100,
+    406162283
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    406166380,
+    409073673
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    409077770,
+    409171059
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    409175156,
+    412918595
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    412922692,
+    413098027
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    413102124,
+    418110407
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    418114504,
+    421036665
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    421040762,
+    423697409
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    423701506,
+    429617015
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    429621112,
+    431742293
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    431746390,
+    438822929
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    438827026,
+    446993667
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    446997764,
+    448470411
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    448474508,
+    453003617
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    453007714,
+    456852473
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    456856570,
+    463338421
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    463342518,
+    463973611
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    463977708,
+    467772061
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    467776158,
+    477913743
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    477917840,
+    479162285
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    479166382,
+    482947201
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    482951298,
+    483575447
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    483579544,
+    489577057
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    489581154,
+    491065459
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    491069556,
+    492704671
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    492708768,
+    493707099
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    493711196,
+    495089273
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    495093370,
+    498162103
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    498166200,
+    499601301
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    499605398,
+    513939893
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    513943990,
+    525022391
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    525026488,
+    556405123
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    556409220,
+    556981101
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    556985198,
+    566665805
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    566669902,
+    569497199
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    569501296,
+    575238313
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    575242410,
+    579386605
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    579390702,
+    582028187
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    582032284,
+    595077947
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    595082044,
+    596231311
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    596235408,
+    598643721
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    598647818,
+    599763987
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    599768084,
+    610334739
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    610338836,
+    610684887
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    610688984,
+    615874827
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    615878924,
+    629629553
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    629633650,
+    636077295
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    636081392,
+    638316237
+   ]
+  },
+  {
+   "part": 121,
+   "range": [
+    638320334,
+    640015655
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    640015656,
+    649181709
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    649185806,
+    650187187
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    650191284,
+    653393533
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    653397630,
+    659604307
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    659608404,
+    669925285
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    669929382,
+    670427897
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    670431994,
+    687416651
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    687420748,
+    687869107
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    687873204,
+    689947963
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    689952060,
+    690042943
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    690047040,
+    696422291
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    696426388,
+    696862385
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    696866482,
+    701580941
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    701585038,
+    705047943
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    705052040,
+    706590641
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    706594738,
+    711155769
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    711159866,
+    714001389
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    714005486,
+    718901219
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    718905316,
+    718932269
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    718936366,
+    722179539
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    722183636,
+    730845519
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    730849616,
+    733361791
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    733365888,
+    736042087
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    736046184,
+    744856821
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    744860918,
+    746278027
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    746282124,
+    746465263
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    746469360,
+    751951363
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    751955460,
+    756278295
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    756282392,
+    767173055
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    767177152,
+    778521745
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    778525842,
+    779469495
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    779473592,
+    793471489
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    793475586,
+    795360797
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    795364894,
+    803387161
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    803391258,
+    803742907
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    803747004,
+    810040671
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    810044768,
+    811243193
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    811247290,
+    816053483
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    816057580,
+    816287443
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    816291540,
+    820355815
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    820359912,
+    828173501
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    828177598,
+    837382089
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    837386186,
+    837435637
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    837439734,
+    840455025
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    840459122,
+    853491651
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    853495748,
+    857298985
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    857303082,
+    861994053
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    861998150,
+    863480921
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    863485018,
+    865565929
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    865570026,
+    873168075
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    873172172,
+    881258273
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    881262370,
+    883149581
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    883153678,
+    893985909
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    893990006,
+    898665119
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    898669216,
+    906542051
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    906546148,
+    921915769
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    921919866,
+    923789023
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    923793120,
+    928196567
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    928200664,
+    929960659
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    929964756,
+    934329835
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    934333932,
+    935850919
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    935855016,
+    939167453
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    939171550,
+    950753825
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    950757922,
+    955442463
+   ]
+  },
+  {
+   "part": 122,
+   "range": [
+    955446560,
+    960022823
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    960022824,
+    965645299
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    965649396,
+    967840925
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    967845022,
+    972469387
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    972473484,
+    973274961
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    973279058,
+    976328867
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    976332964,
+    993935271
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    993939368,
+    997165377
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    997169474,
+    1000098071
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1000102168,
+    1001785459
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1001789556,
+    1004383815
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1004387912,
+    1015748581
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1015752678,
+    1016545289
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1016549386,
+    1016952689
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1016956786,
+    1032160665
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1032164762,
+    1047589533
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1047593630,
+    1057691207
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1057695304,
+    1061741283
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1061745380,
+    1063818371
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1063822468,
+    1065654383
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1065658480,
+    1067441847
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1067445944,
+    1070997799
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1071001896,
+    1072112293
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1072116390,
+    1077122435
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1077126532,
+    1079100063
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1079104160,
+    1082342631
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1082346728,
+    1084240791
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1084244888,
+    1086247485
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1086251582,
+    1091375535
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1091379632,
+    1094020191
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1094024288,
+    1098226635
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1098230732,
+    1099173523
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1099177620,
+    1101758001
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1101762098,
+    1109247449
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1109251546,
+    1116775525
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1116779622,
+    1121042625
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1121046722,
+    1126785977
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1126790074,
+    1127048671
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1127052768,
+    1128528335
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1128532432,
+    1129945233
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1129949330,
+    1131338941
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1131343038,
+    1135911831
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1135915928,
+    1136696157
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1136700254,
+    1140588797
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1140592894,
+    1141100873
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1141104970,
+    1143627565
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1143631662,
+    1146328177
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1146332274,
+    1149727977
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1149732074,
+    1152191091
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1152195188,
+    1160805379
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1160809476,
+    1164750671
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1164754768,
+    1166801485
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1166805582,
+    1185709155
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1185713252,
+    1191922807
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1191926904,
+    1209341973
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1209346070,
+    1211347075
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1211351172,
+    1214406639
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1214410736,
+    1220300183
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1220304280,
+    1242703227
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1242707324,
+    1246016753
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1246020850,
+    1246254033
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1246258130,
+    1247320857
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1247324954,
+    1254309507
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1254313604,
+    1265227697
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1265231794,
+    1276487029
+   ]
+  },
+  {
+   "part": 123,
+   "range": [
+    1276491126,
+    1280029991
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1280029992,
+    1297659841
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1297663938,
+    1301709751
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1301713848,
+    1302175155
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1302179252,
+    1311844309
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1311848406,
+    1318018965
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1318023062,
+    1319239231
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1319243328,
+    1321304965
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1321309062,
+    1325506389
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1325510486,
+    1328452371
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1328456468,
+    1337575465
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1337579562,
+    1340273273
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1340277370,
+    1340622933
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1340627030,
+    1344142673
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1344146770,
+    1345072547
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1345076644,
+    1345808711
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1345812808,
+    1348860585
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1348864682,
+    1350313223
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1350317320,
+    1350383451
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1350387548,
+    1355739033
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1355743130,
+    1369126491
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1369130588,
+    1400484453
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1400488550,
+    1402411149
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1402415246,
+    1407303265
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1407307362,
+    1414625613
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1414629710,
+    1416465899
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1416469996,
+    1420242737
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1420246834,
+    1420570727
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1420574824,
+    1423850015
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1423854112,
+    1427639899
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1427643996,
+    1433623583
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1433627680,
+    1450911909
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1450916006,
+    1454390171
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1454394268,
+    1459509379
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1459513476,
+    1467199811
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1467203908,
+    1471811095
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1471815192,
+    1472306547
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1472310644,
+    1476879713
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1476883810,
+    1482295989
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1482300086,
+    1488447117
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1488451214,
+    1492073575
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1492077672,
+    1497039953
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1497044050,
+    1497746023
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1497750120,
+    1502714077
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1502718174,
+    1503839009
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1503843106,
+    1511723261
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1511727358,
+    1512788167
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1512792264,
+    1514367085
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1514371182,
+    1514548541
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1514552638,
+    1520688481
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1520692578,
+    1525240603
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1525244700,
+    1525538163
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1525542260,
+    1525742169
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1525746266,
+    1529960739
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1529964836,
+    1530651379
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1530655476,
+    1535189975
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1535194072,
+    1560439135
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1560443232,
+    1568695079
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1568699176,
+    1571899219
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1571903316,
+    1574327021
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1574331118,
+    1577366505
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1577370602,
+    1583429597
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1583433694,
+    1583434889
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1583438986,
+    1588648189
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1588652286,
+    1591121165
+   ]
+  },
+  {
+   "part": 124,
+   "range": [
+    1591125262,
+    1600037159
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1600037160,
+    1611629373
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1611633470,
+    1614986489
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1614990586,
+    1617360507
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1617364604,
+    1625206901
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1625210998,
+    1626604307
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1626608404,
+    1626803197
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1626807294,
+    1629083923
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1629088020,
+    1630295625
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1630299722,
+    1631136047
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1631140144,
+    1633367121
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1633371218,
+    1638092353
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1638096450,
+    1638190461
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1638194558,
+    1639008305
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1639012402,
+    1641070331
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1641074428,
+    1645427363
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1645431460,
+    1655680979
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1655685076,
+    1658280643
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1658284740,
+    1669826917
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1669831014,
+    1679528523
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1679532620,
+    1682124963
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1682129060,
+    1682302157
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1682306254,
+    1684809459
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1684813556,
+    1687067623
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1687071720,
+    1690957337
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1690961434,
+    1696873255
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1696877352,
+    1700357457
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1700361554,
+    1717244167
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1717248264,
+    1731603405
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1731607502,
+    1733677869
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1733681966,
+    1736204777
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1736208874,
+    1739041067
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1739045164,
+    1739176493
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1739180590,
+    1750777579
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1750781676,
+    1754511745
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1754515842,
+    1757018107
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1757022204,
+    1762597367
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1762601464,
+    1765791195
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1765795292,
+    1769466033
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1769470130,
+    1779782305
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1779786402,
+    1780214033
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1780218130,
+    1782631679
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1782635776,
+    1788936353
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1788940450,
+    1806379341
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1806383438,
+    1817806957
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1817811054,
+    1818798203
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1818802300,
+    1824887027
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1824891124,
+    1826030559
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1826034656,
+    1837829971
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1837834068,
+    1840074937
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1840079034,
+    1846351853
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1846355950,
+    1846868101
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1846872198,
+    1851051117
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1851055214,
+    1854766755
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1854770852,
+    1866393949
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1866398046,
+    1870629019
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1870633116,
+    1881810793
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1881814890,
+    1890106725
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1890110822,
+    1897095123
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1897099220,
+    1903447011
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1903451108,
+    1907259697
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1907263794,
+    1912549089
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1912553186,
+    1914721453
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1914725550,
+    1915270715
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1915274812,
+    1919323657
+   ]
+  },
+  {
+   "part": 125,
+   "range": [
+    1919327754,
+    1920044327
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1920044328,
+    1920117985
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1920122082,
+    1938823717
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1938827814,
+    1939071779
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1939075876,
+    1941135539
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1941139636,
+    1946256039
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1946260136,
+    1954728043
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1954732140,
+    1957816343
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1957820440,
+    1958859793
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1958863890,
+    1960090227
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1960094324,
+    1964486419
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1964490516,
+    1967551735
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1967555832,
+    1975230839
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1975234936,
+    1982035805
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1982039902,
+    1984416221
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1984420318,
+    1984861439
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1984865536,
+    1987922329
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1987926426,
+    1991330967
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1991335064,
+    1995139847
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    1995143944,
+    2001607725
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2001611822,
+    2002609785
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2002613882,
+    2006030537
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2006034634,
+    2013991413
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2013995510,
+    2027789215
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2027793312,
+    2029160757
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2029164854,
+    2030717795
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2030721892,
+    2031869085
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2031873182,
+    2052360631
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2052364728,
+    2053019869
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2053023966,
+    2055719383
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2055723480,
+    2058966481
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2058970578,
+    2059441609
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2059445706,
+    2063705365
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2063709462,
+    2069811371
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2069815468,
+    2077143945
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2077148042,
+    2080321503
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2080325600,
+    2091744041
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2091748138,
+    2093471015
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2093475112,
+    2101635021
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2101639118,
+    2107198573
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2107202670,
+    2111658789
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2111662886,
+    2115318589
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2115322686,
+    2116297567
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2116301664,
+    2116801317
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2116805414,
+    2118996545
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2119000642,
+    2136514029
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2136518126,
+    2137091709
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2137095806,
+    2141106713
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2141110810,
+    2145200873
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2145204970,
+    2163431725
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2163435822,
+    2164586119
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2164590216,
+    2166584153
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2166588250,
+    2177236543
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2177240640,
+    2181714593
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2181718690,
+    2191043233
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2191047330,
+    2191806761
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2191810858,
+    2200656931
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2200661028,
+    2207941171
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2207945268,
+    2209757297
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2209761394,
+    2210213747
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2210217844,
+    2217985799
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2217989896,
+    2233374617
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2233378714,
+    2233437131
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2233441228,
+    2237567073
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2237571170,
+    2238356247
+   ]
+  },
+  {
+   "part": 126,
+   "range": [
+    2238360344,
+    2240051495
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2240051496,
+    2243615307
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2243619404,
+    2244418579
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2244422676,
+    2252166031
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2252170128,
+    2252564981
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2252569078,
+    2253562529
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2253566626,
+    2257950613
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2257954710,
+    2264544823
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2264548920,
+    2267667527
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2267671624,
+    2268613027
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2268617124,
+    2269363215
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2269367312,
+    2272025351
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2272029448,
+    2279647389
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2279651486,
+    2289130543
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2289134640,
+    2298031633
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2298035730,
+    2304417599
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2304421696,
+    2305085053
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2305089150,
+    2308902721
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2308906818,
+    2311918833
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2311922930,
+    2311944401
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2311948498,
+    2313111661
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2313115758,
+    2314987753
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2314991850,
+    2318330179
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2318334276,
+    2318958421
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2318962518,
+    2321333273
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2321337370,
+    2321493291
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2321497388,
+    2321646803
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2321650900,
+    2322152041
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2322156138,
+    2326029105
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2326033202,
+    2327565633
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2327569730,
+    2331313529
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2331317626,
+    2331592441
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2331596538,
+    2332080377
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2332084474,
+    2334032271
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2334036368,
+    2335242001
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2335246098,
+    2337894677
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2337898774,
+    2338485773
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2338489870,
+    2339590123
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2339594220,
+    2340197913
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2340202010,
+    2342408847
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2342414576,
+    2343207393
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2343211490,
+    2346359883
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2346363980,
+    2348013641
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2348017738,
+    2348238481
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2348242578,
+    2351263811
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2351267908,
+    2351678065
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2351682162,
+    2353814795
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2353818892,
+    2357429969
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2357434066,
+    2359746463
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2359750560,
+    2359926635
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2359930732,
+    2360971453
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2360975550,
+    2362089401
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2362093498,
+    2371684099
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2371688196,
+    2376909851
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2376913948,
+    2380024181
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2380028278,
+    2385920603
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2385924700,
+    2391315423
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2391319520,
+    2395621101
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2395625198,
+    2396850247
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2396854344,
+    2398831323
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2398835420,
+    2401211427
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2401215524,
+    2403160663
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2403164760,
+    2403970805
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2403974902,
+    2405851001
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2405855098,
+    2409093830
+   ]
+  },
+  {
+   "part": 127,
+   "range": [
+    2560053106,
+    2560058663
+   ]
+  }
+ ],
+ "n_windows": 520,
+ "residual_bytes_total": 2407003381,
+ "residual_gib": 2.2416965859010816,
+ "allowance_bytes": 3221225472,
+ "a1_payload_before": 0,
+ "within_allowance": true
+}

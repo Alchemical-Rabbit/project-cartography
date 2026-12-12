@@ -1,0 +1,53 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/addenda/A1_swift_ple/scripts/verify_swift_ple.py",
+  "script_sha256": "78515f32a55a1c4ace12b9983529eb0b82330aeaf1510732639231aba0ecb803",
+  "repos": {
+   "project-cartography": "048390869f8d456b17ab04f0b003b58b84b3e986",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T18:13:00+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 40.94,
+   "cpu_user_seconds": 5.1,
+   "cpu_system_seconds": 2.7,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.324,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V Addendum A1 (swift_ple)",
+  "cartography_v_protocol": {
+   "file": "posttraining_anatomy/PROTOCOL.md",
+   "frozen_prefix_bytes": 20472,
+   "frozen_prefix_sha256": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+   "frozen_prefix_ok": true,
+   "whole_file_sha256": "e07f1ca56e762f3ef1cd0fc0553e9a95009688ee410d3a0750158c1b21c1276e"
+  },
+  "protocol_addendum": {
+   "sha256": "c9c271a6edbe84112afd30cbf54830cfd77c3e1a1031d10433acb0e7190eb357",
+   "bytes": 10462,
+   "frozen_prefix_ok": true
+  },
+  "payload_bytes": {
+   "a1_to_date": 2407003381,
+   "cartography_v": 12616512673,
+   "cumulative": 15023516054
+  }
+ },
+ "windows": 520,
+ "bytes": 2407003381,
+ "seconds": 40.5,
+ "a1_payload_bytes_total": 2407003381,
+ "allowance_bytes": 3221225472,
+ "all_206_exact": true
+}

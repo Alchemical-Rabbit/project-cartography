@@ -1,0 +1,515 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/addenda/A1_swift_ple/scripts/verify_swift_ple.py",
+  "script_sha256": "78515f32a55a1c4ace12b9983529eb0b82330aeaf1510732639231aba0ecb803",
+  "repos": {
+   "project-cartography": "048390869f8d456b17ab04f0b003b58b84b3e986",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T18:12:25+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 0.73,
+   "cpu_user_seconds": 1.6,
+   "cpu_system_seconds": 0.2,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.255,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V Addendum A1 (swift_ple)",
+  "cartography_v_protocol": {
+   "file": "posttraining_anatomy/PROTOCOL.md",
+   "frozen_prefix_bytes": 20472,
+   "frozen_prefix_sha256": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+   "frozen_prefix_ok": true,
+   "whole_file_sha256": "e07f1ca56e762f3ef1cd0fc0553e9a95009688ee410d3a0750158c1b21c1276e"
+  },
+  "protocol_addendum": {
+   "sha256": "c9c271a6edbe84112afd30cbf54830cfd77c3e1a1031d10433acb0e7190eb357",
+   "bytes": 10462,
+   "frozen_prefix_ok": true
+  },
+  "payload_bytes": {
+   "a1_to_date": 319745024,
+   "cartography_v": 12616512673,
+   "cumulative": 12958086053
+  }
+ },
+ "tensors": [
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.layer_multipliers",
+   "dtype": "I64",
+   "shape": [
+    3
+   ],
+   "bytes": 24,
+   "swift_file": "model-00033-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "37349930c3c77bf4927b2afb6b50f30c404f42f00f5790bda96e7d9589c26477",
+   "stock_payload_sha256": "37349930c3c77bf4927b2afb6b50f30c404f42f00f5790bda96e7d9589c26477",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_heads_offsets",
+   "dtype": "I64",
+   "shape": [
+    16
+   ],
+   "bytes": 128,
+   "swift_file": "model-00033-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "087bca59211bf15b41f5d865fa5abd10745e06943c250eaa6758ec860514cff0",
+   "stock_payload_sha256": "087bca59211bf15b41f5d865fa5abd10745e06943c250eaa6758ec860514cff0",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_heads_vocab_sizes",
+   "dtype": "I64",
+   "shape": [
+    16
+   ],
+   "bytes": 128,
+   "swift_file": "model-00033-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "491adc84e55953eca90b778d21ddab93178f75089f8584dbee91fb23b459d239",
+   "stock_payload_sha256": "491adc84e55953eca90b778d21ddab93178f75089f8584dbee91fb23b459d239",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.key_proj.weight",
+   "dtype": "BF16",
+   "shape": [
+    8192,
+    2048
+   ],
+   "bytes": 33554432,
+   "swift_file": "model-00032-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "6c536364f11760f0606ec23ac17c3fe58a4097525e2d93d7e13db127de9c5ac1",
+   "stock_payload_sha256": "6c536364f11760f0606ec23ac17c3fe58a4097525e2d93d7e13db127de9c5ac1",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.value_proj.weight",
+   "dtype": "BF16",
+   "shape": [
+    2048,
+    2048
+   ],
+   "bytes": 8388608,
+   "swift_file": "model-00032-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "e2b3a6604a5a1de502ee7daa8da2cddd9b432586f7d18a54ce8dae3acc9d9644",
+   "stock_payload_sha256": "e2b3a6604a5a1de502ee7daa8da2cddd9b432586f7d18a54ce8dae3acc9d9644",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.conv1d.weight",
+   "dtype": "BF16",
+   "shape": [
+    8192,
+    1,
+    4
+   ],
+   "bytes": 65536,
+   "swift_file": "model-00033-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "340bc9713a0a7b8e2f59faffe7ef807b99eb292f1b1f87278bf0fe36c41a6d4c",
+   "stock_payload_sha256": "340bc9713a0a7b8e2f59faffe7ef807b99eb292f1b1f87278bf0fe36c41a6d4c",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.norm_conv.weight",
+   "dtype": "BF16",
+   "shape": [
+    8192
+   ],
+   "bytes": 16384,
+   "swift_file": "model-00033-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "c53353799806d9281a8980ea1b4115fc592fc63ca27e6333db7d10483eb278be",
+   "stock_payload_sha256": "c53353799806d9281a8980ea1b4115fc592fc63ca27e6333db7d10483eb278be",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.norm_key.weight",
+   "dtype": "BF16",
+   "shape": [
+    8192
+   ],
+   "bytes": 16384,
+   "swift_file": "model-00033-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "434f8f21d633daf36d319b42d00516ef4d31c9d2a7de949b5de230f221c40145",
+   "stock_payload_sha256": "434f8f21d633daf36d319b42d00516ef4d31c9d2a7de949b5de230f221c40145",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  },
+  {
+   "name": "model.language_model.layers.1.ple.norm_query.weight",
+   "dtype": "BF16",
+   "shape": [
+    8192
+   ],
+   "bytes": 16384,
+   "swift_file": "model-00032-of-00033.safetensors",
+   "byte_identical": true,
+   "swift_payload_sha256": "b226fe13db78f2b813d17362e6d0d04faf4132271d362185f1146ecebc9a830f",
+   "stock_payload_sha256": "b226fe13db78f2b813d17362e6d0d04faf4132271d362185f1146ecebc9a830f",
+   "evidence": "Cartography V full read (cached windows, ledger SHA-256 re-verified) re-compared with local stock"
+  }
+ ],
+ "addressing": {
+  "layer_multipliers": {
+   "swift": [
+    23703573157769,
+    20109073645365,
+    8052911324071
+   ],
+   "stock": [
+    23703573157769,
+    20109073645365,
+    8052911324071
+   ]
+  },
+  "ngram_heads_offsets": {
+   "swift": [
+    0,
+    10000019,
+    20000098,
+    30000201,
+    40000322,
+    50000461,
+    60000602,
+    70000771,
+    80000960,
+    90001183,
+    100001412,
+    110001659,
+    120001912,
+    130002173,
+    140002444,
+    150002747
+   ],
+   "stock": [
+    0,
+    10000019,
+    20000098,
+    30000201,
+    40000322,
+    50000461,
+    60000602,
+    70000771,
+    80000960,
+    90001183,
+    100001412,
+    110001659,
+    120001912,
+    130002173,
+    140002444,
+    150002747
+   ]
+  },
+  "ngram_heads_vocab_sizes": {
+   "swift": [
+    10000019,
+    10000079,
+    10000103,
+    10000121,
+    10000139,
+    10000141,
+    10000169,
+    10000189,
+    10000223,
+    10000229,
+    10000247,
+    10000253,
+    10000261,
+    10000271,
+    10000303,
+    10000339
+   ],
+   "stock": [
+    10000019,
+    10000079,
+    10000103,
+    10000121,
+    10000139,
+    10000141,
+    10000169,
+    10000189,
+    10000223,
+    10000229,
+    10000247,
+    10000253,
+    10000261,
+    10000271,
+    10000303,
+    10000339
+   ]
+  }
+ },
+ "head_organisation": {
+  "heads": [
+   {
+    "head": 0,
+    "ngram_order": 2,
+    "row_offset": 0,
+    "vocab_size": 10000019,
+    "rows": [
+     0,
+     10000019
+    ],
+    "parts": [
+     0,
+     7
+    ]
+   },
+   {
+    "head": 1,
+    "ngram_order": 2,
+    "row_offset": 10000019,
+    "vocab_size": 10000079,
+    "rows": [
+     10000019,
+     20000098
+    ],
+    "parts": [
+     7,
+     15
+    ]
+   },
+   {
+    "head": 2,
+    "ngram_order": 2,
+    "row_offset": 20000098,
+    "vocab_size": 10000103,
+    "rows": [
+     20000098,
+     30000201
+    ],
+    "parts": [
+     15,
+     23
+    ]
+   },
+   {
+    "head": 3,
+    "ngram_order": 2,
+    "row_offset": 30000201,
+    "vocab_size": 10000121,
+    "rows": [
+     30000201,
+     40000322
+    ],
+    "parts": [
+     23,
+     31
+    ]
+   },
+   {
+    "head": 4,
+    "ngram_order": 2,
+    "row_offset": 40000322,
+    "vocab_size": 10000139,
+    "rows": [
+     40000322,
+     50000461
+    ],
+    "parts": [
+     31,
+     39
+    ]
+   },
+   {
+    "head": 5,
+    "ngram_order": 2,
+    "row_offset": 50000461,
+    "vocab_size": 10000141,
+    "rows": [
+     50000461,
+     60000602
+    ],
+    "parts": [
+     39,
+     47
+    ]
+   },
+   {
+    "head": 6,
+    "ngram_order": 2,
+    "row_offset": 60000602,
+    "vocab_size": 10000169,
+    "rows": [
+     60000602,
+     70000771
+    ],
+    "parts": [
+     47,
+     55
+    ]
+   },
+   {
+    "head": 7,
+    "ngram_order": 2,
+    "row_offset": 70000771,
+    "vocab_size": 10000189,
+    "rows": [
+     70000771,
+     80000960
+    ],
+    "parts": [
+     55,
+     63
+    ]
+   },
+   {
+    "head": 8,
+    "ngram_order": 3,
+    "row_offset": 80000960,
+    "vocab_size": 10000223,
+    "rows": [
+     80000960,
+     90001183
+    ],
+    "parts": [
+     63,
+     71
+    ]
+   },
+   {
+    "head": 9,
+    "ngram_order": 3,
+    "row_offset": 90001183,
+    "vocab_size": 10000229,
+    "rows": [
+     90001183,
+     100001412
+    ],
+    "parts": [
+     71,
+     79
+    ]
+   },
+   {
+    "head": 10,
+    "ngram_order": 3,
+    "row_offset": 100001412,
+    "vocab_size": 10000247,
+    "rows": [
+     100001412,
+     110001659
+    ],
+    "parts": [
+     79,
+     87
+    ]
+   },
+   {
+    "head": 11,
+    "ngram_order": 3,
+    "row_offset": 110001659,
+    "vocab_size": 10000253,
+    "rows": [
+     110001659,
+     120001912
+    ],
+    "parts": [
+     87,
+     95
+    ]
+   },
+   {
+    "head": 12,
+    "ngram_order": 3,
+    "row_offset": 120001912,
+    "vocab_size": 10000261,
+    "rows": [
+     120001912,
+     130002173
+    ],
+    "parts": [
+     95,
+     103
+    ]
+   },
+   {
+    "head": 13,
+    "ngram_order": 3,
+    "row_offset": 130002173,
+    "vocab_size": 10000271,
+    "rows": [
+     130002173,
+     140002444
+    ],
+    "parts": [
+     103,
+     111
+    ]
+   },
+   {
+    "head": 14,
+    "ngram_order": 3,
+    "row_offset": 140002444,
+    "vocab_size": 10000303,
+    "rows": [
+     140002444,
+     150002747
+    ],
+    "parts": [
+     111,
+     119
+    ]
+   },
+   {
+    "head": 15,
+    "ngram_order": 3,
+    "row_offset": 150002747,
+    "vocab_size": 10000339,
+    "rows": [
+     150002747,
+     160003086
+    ],
+    "parts": [
+     119,
+     127
+    ]
+   }
+  ],
+  "n_heads": 16,
+  "tiled_contiguously_from_row_0": true,
+  "hash_rows": 160003086,
+  "table_rows": 160003584,
+  "padding_rows": 498,
+  "heads_with_rows_in_parts_120_127": [
+   15
+  ],
+  "n_heads_check": true,
+  "ngram_order_source": "Cartography II engram_census/scripts/census_common.py: row[h] = mixed_{2 + h//8} % size[h] + offset[h] (heads 0-7 bigram, 8-15 trigram)"
+ },
+ "config": {
+  "fields": {
+   "ngram_size": 3,
+   "heads_per_ngram": 8,
+   "ngram_vocab_size_base": 10000000,
+   "make_ngram_vocab_size_divisible_by": 512,
+   "split_ngram_parts": 128,
+   "ple_embed_dim": 2048,
+   "ple_conv_kernel_size": 4,
+   "ple_layer_ids": [
+    2
+   ]
+  },
+  "whole_file_identical": true,
+  "swift_sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
+ },
+ "all_identical": true
+}

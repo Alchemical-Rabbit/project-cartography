@@ -1,0 +1,15 @@
+{
+ "schema": "mri.posttraining_anatomy.addendum_a1/1",
+ "additive_to": "posttraining_anatomy/export/posttraining_anatomy_v1/manifest.json",
+ "files": [
+  {
+   "file": "swift_ple_equality.json",
+   "section": "swift_engram_table_equality",
+   "atlas_class": "static_checkpoint_parameter",
+   "evidence_class": "static_checkpoint_parameter",
+   "evidence_status": "prespecified_descriptive",
+   "sha256": "c3f830fcde31f77845562b9e77ef2c16bf677353e4408e2a42d857617da58554",
+   "bytes": 109555
+  }
+ ]
+}

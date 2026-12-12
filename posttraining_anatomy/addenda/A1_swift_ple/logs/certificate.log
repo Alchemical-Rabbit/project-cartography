@@ -1,0 +1,9 @@
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/swift_engram_equality_ledger.v2.json  {'wall_seconds': 1.08, 'cpu_user_seconds': 1.9, 'cpu_system_seconds': 0.3, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.217, 'threads': 16}
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/a1_acquisition_receipt.json  {'wall_seconds': 1.49, 'cpu_user_seconds': 2.1, 'cpu_system_seconds': 0.4, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.344, 'threads': 16}
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/a1_resources.json  {'wall_seconds': 1.91, 'cpu_user_seconds': 2.4, 'cpu_system_seconds': 0.5, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.344, 'threads': 16}
+certificate PASS compat True -> posttraining_anatomy/addenda/A1_swift_ple/SWIFT_PLE_EQUALITY_CERTIFICATE.json
+mri export -> posttraining_anatomy/addenda/A1_swift_ple/export/mri_swift_ple_a1_v1
+
+real	0m2.156s
+user	0m2.602s
+sys	0m0.565s

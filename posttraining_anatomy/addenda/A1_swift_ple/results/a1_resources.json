@@ -1,0 +1,244 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/addenda/A1_swift_ple/scripts/a1_certificate.py",
+  "script_sha256": "e80d47396a9431c2d7e04e06c38835b2f9f5340ea184d33b1272ce8796c31a66",
+  "repos": {
+   "project-cartography": "048390869f8d456b17ab04f0b003b58b84b3e986",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T18:16:25+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 1.91,
+   "cpu_user_seconds": 2.4,
+   "cpu_system_seconds": 0.5,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.344,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V Addendum A1 (swift_ple)",
+  "cartography_v_protocol": {
+   "file": "posttraining_anatomy/PROTOCOL.md",
+   "frozen_prefix_bytes": 20472,
+   "frozen_prefix_sha256": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+   "frozen_prefix_ok": true,
+   "whole_file_sha256": "e07f1ca56e762f3ef1cd0fc0553e9a95009688ee410d3a0750158c1b21c1276e"
+  },
+  "protocol_addendum": {
+   "sha256": "c9c271a6edbe84112afd30cbf54830cfd77c3e1a1031d10433acb0e7190eb357",
+   "bytes": 10462,
+   "frozen_prefix_ok": true
+  },
+  "payload_bytes": {
+   "a1_to_date": 2407003381,
+   "cartography_v": 12616512673,
+   "cumulative": 15023516054
+  }
+ },
+ "per_step": {
+  "a1_preflight.json": {
+   "wall_seconds": 19.91,
+   "cpu_user_seconds": 3.4,
+   "cpu_system_seconds": 0.9,
+   "cpu_children_user_seconds": 37.9,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.186,
+   "threads": 16
+  },
+  "a1_residual_plan.json": {
+   "wall_seconds": 0.62,
+   "cpu_user_seconds": 1.5,
+   "cpu_system_seconds": 0.2,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.145,
+   "threads": 16
+  },
+  "a1_whole_file_test.json": {
+   "wall_seconds": 4.37,
+   "cpu_user_seconds": 3.5,
+   "cpu_system_seconds": 1.6,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 2.729,
+   "threads": 16
+  },
+  "a1_acquisition.json": {
+   "wall_seconds": 40.94,
+   "cpu_user_seconds": 5.1,
+   "cpu_system_seconds": 2.7,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.324,
+   "threads": 16
+  },
+  "a1_exhaustive_comparison.json": {
+   "wall_seconds": 2.92,
+   "cpu_user_seconds": 3.6,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 2.573,
+   "threads": 16
+  },
+  "a1_engram_context.json": {
+   "wall_seconds": 0.73,
+   "cpu_user_seconds": 1.6,
+   "cpu_system_seconds": 0.2,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.255,
+   "threads": 16
+  }
+ },
+ "per_write": [
+  {
+   "result": "a1_preflight.json",
+   "script": "verify_swift_ple.py",
+   "utc": "2026-12-12T18:10:36+00:00",
+   "wall_seconds": 20.46,
+   "cpu_user_seconds": 3.8,
+   "cpu_system_seconds": 1.0,
+   "cpu_children_user_seconds": 37.9,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.217,
+   "threads": 16
+  },
+  {
+   "result": "a1_residual_plan.json",
+   "script": "verify_swift_ple.py",
+   "utc": "2026-12-12T18:11:59+00:00",
+   "wall_seconds": 1.12,
+   "cpu_user_seconds": 1.9,
+   "cpu_system_seconds": 0.3,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.214,
+   "threads": 16
+  },
+  {
+   "result": "a1_whole_file_test.json",
+   "script": "verify_swift_ple.py",
+   "utc": "2026-12-12T18:12:03+00:00",
+   "wall_seconds": 4.37,
+   "cpu_user_seconds": 3.5,
+   "cpu_system_seconds": 1.6,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 2.729,
+   "threads": 16
+  },
+  {
+   "result": "a1_engram_context.json",
+   "script": "verify_swift_ple.py",
+   "utc": "2026-12-12T18:12:25+00:00",
+   "wall_seconds": 1.24,
+   "cpu_user_seconds": 2.0,
+   "cpu_system_seconds": 0.3,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.255,
+   "threads": 16
+  },
+  {
+   "result": "a1_acquisition.json",
+   "script": "verify_swift_ple.py",
+   "utc": "2026-12-12T18:13:00+00:00",
+   "wall_seconds": 41.4,
+   "cpu_user_seconds": 5.5,
+   "cpu_system_seconds": 2.7,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.358,
+   "threads": 16
+  },
+  {
+   "result": "a1_exhaustive_comparison.json",
+   "script": "verify_swift_ple.py",
+   "utc": "2026-12-12T18:13:29+00:00",
+   "wall_seconds": 3.38,
+   "cpu_user_seconds": 4.0,
+   "cpu_system_seconds": 0.5,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 2.598,
+   "threads": 16
+  },
+  {
+   "result": "swift_engram_equality_ledger.v2.json",
+   "script": "a1_certificate.py",
+   "utc": "2026-12-12T18:13:43+00:00",
+   "wall_seconds": 1.12,
+   "cpu_user_seconds": 1.9,
+   "cpu_system_seconds": 0.3,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.216,
+   "threads": 16
+  },
+  {
+   "result": "a1_acquisition_receipt.json",
+   "script": "a1_certificate.py",
+   "utc": "2026-12-12T18:13:44+00:00",
+   "wall_seconds": 1.52,
+   "cpu_user_seconds": 2.2,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.343,
+   "threads": 16
+  },
+  {
+   "result": "a1_resources.json",
+   "script": "a1_certificate.py",
+   "utc": "2026-12-12T18:13:44+00:00",
+   "wall_seconds": 1.96,
+   "cpu_user_seconds": 2.5,
+   "cpu_system_seconds": 0.5,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.343,
+   "threads": 16
+  },
+  {
+   "result": "swift_engram_equality_ledger.v2.json",
+   "script": "a1_certificate.py",
+   "utc": "2026-12-12T18:16:23+00:00",
+   "wall_seconds": 1.08,
+   "cpu_user_seconds": 1.9,
+   "cpu_system_seconds": 0.3,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.217,
+   "threads": 16
+  },
+  {
+   "result": "a1_acquisition_receipt.json",
+   "script": "a1_certificate.py",
+   "utc": "2026-12-12T18:16:24+00:00",
+   "wall_seconds": 1.48,
+   "cpu_user_seconds": 2.1,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.344,
+   "threads": 16
+  }
+ ],
+ "wall_seconds_total": 69.49,
+ "cpu_seconds_total": 62.599999999999994,
+ "peak_rss_gib_max": 2.729,
+ "acquisition_seconds": 40.5,
+ "gpu_used": false,
+ "subject_model_inference_used": false,
+ "note": "peak_rss counts memory-mapped read-only stock pages touched (file-backed)"
+}

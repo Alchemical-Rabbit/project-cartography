@@ -1,0 +1,3497 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/addenda/A1_swift_ple/scripts/a1_certificate.py",
+  "script_sha256": "e80d47396a9431c2d7e04e06c38835b2f9f5340ea184d33b1272ce8796c31a66",
+  "repos": {
+   "project-cartography": "048390869f8d456b17ab04f0b003b58b84b3e986",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T18:16:23+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 0.59,
+   "cpu_user_seconds": 1.5,
+   "cpu_system_seconds": 0.2,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 0.145,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V Addendum A1 (swift_ple)",
+  "cartography_v_protocol": {
+   "file": "posttraining_anatomy/PROTOCOL.md",
+   "frozen_prefix_bytes": 20472,
+   "frozen_prefix_sha256": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+   "frozen_prefix_ok": true,
+   "whole_file_sha256": "e07f1ca56e762f3ef1cd0fc0553e9a95009688ee410d3a0750158c1b21c1276e"
+  },
+  "protocol_addendum": {
+   "sha256": "c9c271a6edbe84112afd30cbf54830cfd77c3e1a1031d10433acb0e7190eb357",
+   "bytes": 10462,
+   "frozen_prefix_ok": true
+  },
+  "payload_bytes": {
+   "a1_to_date": 2407003381,
+   "cartography_v": 12616512673,
+   "cumulative": 15023516054
+  }
+ },
+ "schema": "cartography.engram_equality_ledger/2",
+ "subject": "swift",
+ "supersedes_for_engram": {
+  "v1": "posttraining_anatomy/results/scope_swift.json (Cartography V; unchanged)",
+  "v1_sha256": "565a72b292e67f435cc30f9c1a4ff64608a4529f865f10e2be4ab97c9d62eb45"
+ },
+ "rows": [
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_0.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_1.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_2.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_3.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_4.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_5.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_6.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_7.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_8.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_9.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_10.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_11.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_12.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_13.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_14.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_15.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_16.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_17.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_18.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_19.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_20.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_21.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_22.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_23.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_24.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_25.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_26.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_27.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_28.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_29.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_30.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_31.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_32.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_33.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_34.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_35.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_36.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_37.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_38.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_39.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_40.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_41.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_42.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_43.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_44.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_45.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_46.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_47.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_48.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_49.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_50.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_51.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_52.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_53.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_54.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_55.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_56.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_57.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_58.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_59.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_60.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_61.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_62.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_63.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_64.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_65.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_66.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_67.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_68.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_69.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_70.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_71.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_72.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_73.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_74.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_75.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_76.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_77.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_78.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_79.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_80.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_81.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_82.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_83.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_84.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_85.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_86.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_87.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_88.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_89.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_90.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_91.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_92.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_93.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_94.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_95.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_96.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_97.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_98.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_99.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_100.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_101.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_102.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_103.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_104.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_105.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_106.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_107.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_108.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_109.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_110.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_111.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_112.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_113.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_114.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_115.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_116.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_117.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_118.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_119.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "crypto_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 320007168,
+    "fetched_bytes": 0,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "crypto_identical",
+    "proven_bytes": 320007168,
+    "compared_bytes": 0,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "lfs_sha256_whole_file"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_120.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_121.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_122.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_123.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_124.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_125.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_126.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.0008191816503310326,
+    "proven_bytes": 0,
+    "fetched_bytes": 262144,
+    "unknown_bytes": 319745024,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 320007168,
+    "compared_bytes_a1": 319745024,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_127.weight",
+   "component": "engram_table",
+   "bytes": 320007168,
+   "v1": {
+    "class": "sampled_identical",
+    "known_fraction": 0.47254864928525603,
+    "proven_bytes": 150959275,
+    "fetched_bytes": 259680,
+    "unknown_bytes": 168788213,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 150893739,
+    "compared_bytes": 169113429,
+    "compared_bytes_a1": 168788213,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "xet_chunk_identity",
+     "direct_comparison_cartography_v_cache",
+     "direct_comparison_a1"
+    ]
+   },
+   "changed_in_v2": true
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.layer_multipliers",
+   "component": "engram_meta",
+   "bytes": 24,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 24,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 24,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_heads_offsets",
+   "component": "engram_meta",
+   "bytes": 128,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 128,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 128,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_heads_vocab_sizes",
+   "component": "engram_meta",
+   "bytes": 128,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 128,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 128,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.key_proj.weight",
+   "component": "engram_proj",
+   "bytes": 33554432,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 33554432,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 33554432,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.value_proj.weight",
+   "component": "engram_proj",
+   "bytes": 8388608,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 8388608,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 8388608,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.conv1d.weight",
+   "component": "engram_conv",
+   "bytes": 65536,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 65536,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 65536,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.norm_conv.weight",
+   "component": "engram_norm",
+   "bytes": 16384,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16384,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 16384,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.norm_key.weight",
+   "component": "engram_norm",
+   "bytes": 16384,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16384,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 16384,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  },
+  {
+   "name": "model.language_model.layers.1.ple.norm_query.weight",
+   "component": "engram_norm",
+   "bytes": 16384,
+   "v1": {
+    "class": "full_identical",
+    "known_fraction": 1.0,
+    "proven_bytes": 0,
+    "fetched_bytes": 16384,
+    "unknown_bytes": 0,
+    "differ": 0
+   },
+   "v2": {
+    "class": "full_identical",
+    "proven_bytes": 0,
+    "compared_bytes": 16384,
+    "compared_bytes_a1": 0,
+    "unresolved_bytes": 0,
+    "differing_bytes": 0,
+    "evidence": [
+     "direct_comparison_cartography_v_cache (re-verified A1)"
+    ]
+   },
+   "changed_in_v2": false
+  }
+ ],
+ "summary": {
+  "rows": 137,
+  "v2_classes": {
+   "crypto_identical": 120,
+   "full_identical": 17
+  },
+  "rows_changed_from_v1": 8
+ }
+}

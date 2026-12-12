@@ -22,3 +22,9 @@ training.
 Headline: Swift's release changes exactly the 130 QSA/GDN computational projections. ThinkingCap's changes those 130 plus
 GDN `in_proj_a/b` and the shared experts, and it carries the pre-update stock MTP. Neither changes GDN timescales, routers,
 hyper-connections or Engram. The two updates are mutually orthogonal and high-rank. See `REPORT.md` §0.
+
+## Addenda (separately authorised; Cartography V's own files above are unchanged)
+
+| Addendum | Result |
+|---|---|
+| [`addenda/A1_swift_ple/`](addenda/A1_swift_ple/REPORT.md): complete Swift Engram table equality | **PASS.** All 128 Swift Engram table parts are byte-identical to stock: 120 by whole-file LFS identity, 8 by exhaustive comparison, which used 2.24 GiB of a 3 GiB A1 allowance. Certificate `SWIFT_PLE_EQUALITY_CERTIFICATE.json`, handoff `HANDOFF_TO_GEMINI.md`. |

@@ -49,3 +49,10 @@ Stage Q uses the pinned ggml library from the external-checkpoint study (`extern
 CPU only; no subject-model inference, training, adapter construction, merging, steering, recurrent-state or Engram
 intervention; no complete quantised checkpoint; no dense F32 copy of a subject model; Theta not used; MRI and AR-Prime not
 modified; downloads only into git-ignored `external/`, never executed; every payload response verified as an exact 206 range.
+
+## Addendum A1 (2026-12-12, appended; the text above is unchanged)
+
+Open item 2 is closed for the Engram table only. Swift Engram parts 120–127 were fetched in full (2,407,003,381 B, separate 3 GiB
+A1 allowance and ledger `external/a1/fetch_log.jsonl`) and compared with stock. Every byte matches, and an independent whole-file LFS SHA-256
+test agrees. Disposition **PASS**, see `addenda/A1_swift_ple/` (certificate, report, Gemini handoff). Vision remainders and
+routed-expert bytes remain as listed above.

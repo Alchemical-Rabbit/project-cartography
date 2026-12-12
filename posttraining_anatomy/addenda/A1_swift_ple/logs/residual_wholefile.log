@@ -1,0 +1,6 @@
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/a1_residual_plan.json  {'wall_seconds': 1.12, 'cpu_user_seconds': 1.9, 'cpu_system_seconds': 0.3, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.214, 'threads': 16}
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/a1_whole_file_test.json  {'wall_seconds': 4.37, 'cpu_user_seconds': 3.5, 'cpu_system_seconds': 1.6, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 2.729, 'threads': 16}
+
+real	0m4.630s
+user	0m3.634s
+sys	0m1.597s

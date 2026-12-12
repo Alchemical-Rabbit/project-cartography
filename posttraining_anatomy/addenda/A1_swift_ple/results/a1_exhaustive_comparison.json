@@ -1,0 +1,216 @@
+{
+ "provenance": {
+  "script": "posttraining_anatomy/addenda/A1_swift_ple/scripts/verify_swift_ple.py",
+  "script_sha256": "3f14f8e87d24be60ea0252af6a2243bc14218f80cc51be3a6674e9422d3ea720",
+  "repos": {
+   "project-cartography": "048390869f8d456b17ab04f0b003b58b84b3e986",
+   "project-vivisection": "05b7f1407840d7dea655a5c841a433a59cfd928d",
+   "project-mri": "537f21d49d121665c2173c1072b01b353dec12ab",
+   "audit": "1a6f22ba3126f4b0fcde0f15d8247a39b38da2cb",
+   "computational-assays": "67bc34da2d2cbb76bb12580458aa386e786a8328"
+  },
+  "utc": "2026-12-12T18:13:29+00:00",
+  "python": "3.13.12",
+  "gpu_used": false,
+  "subject_model_inference_used": false,
+  "checkpoint_modified": false,
+  "resources": {
+   "wall_seconds": 2.92,
+   "cpu_user_seconds": 3.6,
+   "cpu_system_seconds": 0.4,
+   "cpu_children_user_seconds": 0.0,
+   "cpu_pool_workers_seconds": 0.0,
+   "peak_rss_gib": 2.573,
+   "threads": 16
+  },
+  "torch": "2.15.0+cpu",
+  "torch_threads": 16,
+  "phase": "Cartography V Addendum A1 (swift_ple)",
+  "cartography_v_protocol": {
+   "file": "posttraining_anatomy/PROTOCOL.md",
+   "frozen_prefix_bytes": 20472,
+   "frozen_prefix_sha256": "535788761946107416bb295665ee610522e452e1c85f5b934911f7f519074a92",
+   "frozen_prefix_ok": true,
+   "whole_file_sha256": "e07f1ca56e762f3ef1cd0fc0553e9a95009688ee410d3a0750158c1b21c1276e"
+  },
+  "protocol_addendum": {
+   "sha256": "c9c271a6edbe84112afd30cbf54830cfd77c3e1a1031d10433acb0e7190eb357",
+   "bytes": 10462,
+   "frozen_prefix_ok": true
+  },
+  "payload_bytes": {
+   "a1_to_date": 2407003381,
+   "cartography_v": 12616512673,
+   "cumulative": 15023516054
+  }
+ },
+ "parts": [
+  {
+   "part": 120,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_120.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "788e88f15b9c93de56c741779bbebc7566ea9a246364e751853b216febd92d6c",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "788e88f15b9c93de56c741779bbebc7566ea9a246364e751853b216febd92d6c",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 121,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_121.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "d53d4212f6d6fa2cc3d21f088b527e695a1c5486dfdf0504b7c5cc1b8b542f0c",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "d53d4212f6d6fa2cc3d21f088b527e695a1c5486dfdf0504b7c5cc1b8b542f0c",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 122,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_122.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "a8c24583022d6cc6f4d61527f18bc8a29072f8853b096c036cefa838daa259de",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "a8c24583022d6cc6f4d61527f18bc8a29072f8853b096c036cefa838daa259de",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 123,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_123.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "604ef66f04b7d2043079edcd5734408112b54b8be2e0bfb5a1cf3a16030aaa76",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "604ef66f04b7d2043079edcd5734408112b54b8be2e0bfb5a1cf3a16030aaa76",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 124,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_124.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "fbdbc54121a9e554da6d5555f0b92bfdf07488b6c44b973085f3b9aec50ccf4e",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "fbdbc54121a9e554da6d5555f0b92bfdf07488b6c44b973085f3b9aec50ccf4e",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 125,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_125.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "c5a4485cc7ec61cc680e343228c0fc0777231a18c9e772ffab8c6a799006217f",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "c5a4485cc7ec61cc680e343228c0fc0777231a18c9e772ffab8c6a799006217f",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 126,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_126.weight",
+   "bytes": 320007168,
+   "segments": 129,
+   "bytes_by_source": {
+    "a1": 319745024,
+    "cv": 262144,
+    "xet": 0,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "1068104eea8ca8cdfcbf9fc51f55f8c063048393cd07d9de700e718ec2aba723",
+   "swift_payload_sha256_basis": "served bytes only",
+   "stock_payload_sha256": "1068104eea8ca8cdfcbf9fc51f55f8c063048393cd07d9de700e718ec2aba723",
+   "payload_sha256_equal": true
+  },
+  {
+   "part": 127,
+   "name": "model.language_model.layers.1.ple.ple_embedding.ngram_embedding.shard_127.weight",
+   "bytes": 320007168,
+   "segments": 132,
+   "bytes_by_source": {
+    "a1": 168788213,
+    "cv": 325216,
+    "xet": 150893739,
+    "missing": 0
+   },
+   "cache_sha256_mismatches": [],
+   "mismatching_segments": 0,
+   "differing_bytes": 0,
+   "unresolved_bytes": 0,
+   "swift_payload_sha256": "fd1b74d9f04dfb788533a6dd13882fed3504817cf5e2cea682659aab4c3fe336",
+   "swift_payload_sha256_basis": "served bytes + 150893739 Xet-proven bytes taken from stock under the proof",
+   "stock_payload_sha256": "fd1b74d9f04dfb788533a6dd13882fed3504817cf5e2cea682659aab4c3fe336",
+   "payload_sha256_equal": true
+  }
+ ],
+ "unit": "byte equality; BF16 element bit pattern on any difference",
+ "parts_with_difference": [],
+ "parts_with_unresolved_bytes": [],
+ "compared_bytes_total": 2409163605,
+ "a1_compared_bytes": 2407003381,
+ "cv_compared_bytes": 2160224,
+ "xet_proven_bytes": 150893739
+}

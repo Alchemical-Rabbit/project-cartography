@@ -1,0 +1,5 @@
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/a1_exhaustive_comparison.json  {'wall_seconds': 3.38, 'cpu_user_seconds': 4.0, 'cpu_system_seconds': 0.5, 'cpu_children_user_seconds': 0.0, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 2.598, 'threads': 16}
+
+real	0m3.627s
+user	0m4.122s
+sys	0m0.509s

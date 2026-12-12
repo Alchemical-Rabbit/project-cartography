@@ -1,0 +1,5 @@
+wrote posttraining_anatomy/addenda/A1_swift_ple/results/a1_preflight.json  {'wall_seconds': 20.46, 'cpu_user_seconds': 3.8, 'cpu_system_seconds': 1.0, 'cpu_children_user_seconds': 37.9, 'cpu_pool_workers_seconds': 0.0, 'peak_rss_gib': 0.217, 'threads': 16}
+
+real	0m20.768s
+user	0m41.891s
+sys	0m9.117s
