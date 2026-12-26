@@ -24,26 +24,23 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path("/data/repos/qwen4-research")
-CARTO = ROOT / "project-cartography"
-VIV = ROOT / "project-vivisection"
-MRI = ROOT / "project-mri"
-SNAP = ROOT / "project-vivisection-snapshots"
-LLAMA_CPP = Path("/data/qwen4-shootout-fable/.build/llama.cpp")
+from carto_paths import ASSAYS, CARTO, HF_STOCK, LLAMA_CPP, MODELS, MRI, ROOT, SNAP, VIV
+
 LLAMA_CPP_COMMIT = "f7c9e791ea1695e3c3ae5912e387d707d37284d3"
-HF_STOCK = Path("/data/qwen4-reference/stock")
 
 Q4_SHARDS = [
-    ROOT / "models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
-    ROOT / "models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+    MODELS / "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+    MODELS / "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
 ]
-BF16_GGUF = ROOT / "models/float/Qwen4-35B-A3B-BF16.gguf"
+BF16_GGUF = MODELS / "float/Qwen4-35B-A3B-BF16.gguf"
 TOKENIZE_BIN = LLAMA_CPP / "build/bin/llama-tokenize"
 
 RESULTS = CARTO / "results"
 FIGURES = CARTO / "figures"
 INVENTORY = CARTO / "inventory"
 
+if not (LLAMA_CPP / "gguf-py" / "gguf").is_dir():
+    raise FileNotFoundError(f"Missing {LLAMA_CPP}/gguf-py/gguf. Set CARTO_LLAMA_CPP as described in REPRODUCING.md.")
 sys.path.insert(0, str(LLAMA_CPP / "gguf-py"))
 import gguf  # noqa: E402  (pinned gguf-py from the runtime's own checkout)
 
@@ -187,6 +184,7 @@ def provenance(script: str, extra: dict | None = None) -> dict:
         "script": str(sp.relative_to(CARTO)) if CARTO in sp.parents else str(sp),
         "script_sha256": sha256_file(sp),
         "common_sha256": sha256_file(Path(__file__).resolve()),
+        "paths_sha256": sha256_file(CARTO / "scripts/carto_paths.py"),
         "utc": _dt.datetime.now(_dt.timezone.utc).isoformat(),
         "llama_cpp_commit": LLAMA_CPP_COMMIT,
         "numpy": np.__version__,

@@ -46,7 +46,7 @@ CACHE.mkdir(exist_ok=True)
 PROTOCOL = PA / "PROTOCOL.md"
 LEDGER = EXTERNAL / "fetch_log.jsonl"
 
-STOCK_LOCAL = Path("/data/qwen4-reference/stock")
+STOCK_LOCAL = W.paths.HF_STOCK
 REPOS = {
     "stock": ("Qwen/Qwen4-35B-A3B", "c93e56b88723044caa5fb44d752795e41f7a0cc8"),
     "swift": ("ukisai/Swift-Qwen4-35B-A3B", "b4be5d497ee6c2ac6312aa32f88fdfead364422e"),

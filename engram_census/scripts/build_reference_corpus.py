@@ -44,7 +44,7 @@ PY_MODULES = ["textwrap.py", "difflib.py", "heapq.py", "bisect.py", "fractions.p
               "functools.py", "dataclasses.py", "csv.py", "string.py", "shlex.py", "glob.py", "fnmatch.py",
               "calendar.py", "colorsys.py", "graphlib.py", "pprint.py", "reprlib.py", "copy.py", "queue.py",
               "json/encoder.py", "json/decoder.py", "collections/__init__.py", "argparse.py"]
-NPM_LIB = Path(os.environ.get("NPM_LIB", str(Path.home() / ".local/share/pi-node/node-v22.23.2-linux-x64/lib/node_modules/npm/lib")))
+NPM_LIB = Path(os.environ.get("NPM_LIB", str(CC.C.ROOT / "npm/lib")))
 N_JS = 120
 
 
@@ -81,6 +81,8 @@ def python_files() -> tuple[list[tuple[str, str]], dict]:
 
 
 def js_files() -> tuple[list[tuple[str, str]], dict]:
+    if not NPM_LIB.is_dir():
+        raise FileNotFoundError("Set NPM_LIB to the npm CLI lib/ directory. See REPRODUCING.md.")
     files = sorted(NPM_LIB.rglob("*.js"))[:N_JS]
     docs, hashes = [], {}
     for f in files:

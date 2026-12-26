@@ -272,7 +272,7 @@ def main() -> None:
     up = gguf_head.parse((EXT / "unsloth" / "shard1_00b08184.head32M.bin").read_bytes())
     our_shard1 = C.Q4_SHARDS[0] if hasattr(C, "Q4_SHARDS") else None
     if our_shard1 is None:
-        our_shard1 = CC.C.ROOT / "models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"
+        our_shard1 = CC.C.Q4_SHARDS[0]
     with open(our_shard1, "rb") as fh:
         ourhead = gguf_head.parse(fh.read(32 << 20))
     hdr_equal = (up["data_start"] == ourhead["data_start"] and

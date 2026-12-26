@@ -6,7 +6,6 @@ direct labels + the numeric tables in REPORT.md). Sequential: single blue ramp.
 from __future__ import annotations
 
 import json
-import sys
 from pathlib import Path
 
 import matplotlib
@@ -15,8 +14,9 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 import numpy as np  # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import carto_common as C  # noqa: E402
+STUDY = Path(__file__).resolve().parents[1]
+RESULTS = STUDY / "results"
+FIGURES = STUDY / "figures"
 
 STREAM = ["#257de0", "#f47230", "#00b894", "#f2a600"]
 MARK = ["o", "s", "^", "D"]
@@ -26,7 +26,7 @@ plt.rcParams.update({"font.size": 9, "axes.edgecolor": TEXT2, "axes.labelcolor":
                      "ytick.color": TEXT2, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "figure.dpi": 150,
                      "savefig.bbox": "tight", "legend.frameon": False})
-R = lambda n: json.load(open(C.RESULTS / n))
+R = lambda n: json.load(open(RESULTS / n))
 
 
 def fig_engram():
@@ -50,7 +50,7 @@ def fig_engram():
     ax[1].set_xticks(x, [f"stream {s}" for s in range(4)]); ax[1].set_ylabel("median RMS added to residual")
     ax[1].set_title("Conv branch carries most of the Engram write\n(light = gated term, solid = conv output)", loc="left", fontsize=9, color=TEXT)
     ax[1].grid(axis="x", visible=False)
-    fig.savefig(C.FIGURES / "engram_gates.png"); plt.close(fig)
+    fig.savefig(FIGURES / "engram_gates.png"); plt.close(fig)
 
 
 def fig_stream_depth():
@@ -74,7 +74,7 @@ def fig_stream_depth():
         a.set_xticks(L)
     fig.text(0.01, -0.2, "Depths 7/19/31/39: Phase III/IV captures (775 frames). Depths 23/34: Phase VII-O discovery (12,178 frames).",
              color=TEXT2, fontsize=7.5)
-    fig.savefig(C.FIGURES / "stream_depth.png"); plt.close(fig)
+    fig.savefig(FIGURES / "stream_depth.png"); plt.close(fig)
 
 
 def fig_hc():
@@ -106,7 +106,7 @@ def fig_hc():
     ax[1].set_yticks(range(len(rows)), [""] * len(rows))
     fig.text(0.01, -0.04, "CPU F64 reconstruction from exact captured residuals (validated: final head reproduces 775/775 native top tokens). "
              "Final head has no write.", color=TEXT2, fontsize=7.5)
-    fig.savefig(C.FIGURES / "hc_read_write.png"); plt.close(fig)
+    fig.savefig(FIGURES / "hc_read_write.png"); plt.close(fig)
 
 
 def fig_timescales():
@@ -127,13 +127,13 @@ def fig_timescales():
     rho = d["realised"]["blk24_phase7o_discovery"]["spearman_static_h0_vs_realised_halflife"]
     ax[1].set_xlabel("static half-life, block 24 (tokens)"); ax[1].set_ylabel("median realised half-life")
     ax[1].set_title(f"Block 24, 32 heads, 12,178 Phase VII-O frames\nSpearman {rho:.2f}; realised ≈ 2.3× longer", loc="left", fontsize=9, color=TEXT)
-    fig.savefig(C.FIGURES / "recurrent_timescales.png"); plt.close(fig)
+    fig.savefig(FIGURES / "recurrent_timescales.png"); plt.close(fig)
 
 
 def main():
-    C.FIGURES.mkdir(exist_ok=True)
+    FIGURES.mkdir(exist_ok=True)
     fig_engram(); fig_stream_depth(); fig_hc(); fig_timescales()
-    print(sorted(p.name for p in C.FIGURES.glob("*.png")))
+    print(sorted(p.name for p in FIGURES.glob("*.png")))
 
 
 if __name__ == "__main__":

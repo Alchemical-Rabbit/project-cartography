@@ -67,7 +67,7 @@ def theta_source():
 
 def subject_bytes():
     import carto_common as C
-    ck = json.loads((W.ROOT / "project-vivisection" / "runs" / "checkpoint.json").read_text())
+    ck = json.loads((W.paths.VIV / "runs" / "checkpoint.json").read_text())
     idx = C.tensor_index("bf16")
     path0 = next(iter(idx.values()))[0]
     first = min(int(t.data_offset) for _, t in idx.values())

@@ -16,7 +16,7 @@ import tc_common as T  # noqa: E402
 import q3n_source as Q  # noqa: E402
 
 PARTS = ("in_proj_qkvz.weight", "in_proj_ba.weight", "A_log", "dt_bias")
-LLAMA = Path("/data/qwen4-shootout-fable/.build/llama.cpp")
+LLAMA = T.W.paths.LLAMA_CPP
 SOURCES = {"src/models/qwen3next.cpp": "native GDN graph (grouped V order, repeat-interleave of q/k, silu gate)",
            "src/models/qwen4exp.cpp": "Qwen4 native GDN graph (sigmoid output gate)",
            "src/models/delta-net-base.cpp": "shared gated delta-rule recurrence",

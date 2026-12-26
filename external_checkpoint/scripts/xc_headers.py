@@ -187,7 +187,7 @@ def main() -> None:
         hdrs[lab], _ = X.small_header(k, p)
 
     summ = {lab: summarize(h, lab) for lab, h in hdrs.items()}
-    official = (Path("/data/qwen4-reference/stock/tokenizer-compat/chat_template.jinja")).read_text()
+    official = (X.C.HF_STOCK / "tokenizer-compat/chat_template.jinja").read_text()
     summ["official_compat_template"] = {"chat_template": template_entry(official, "official_compat")}
 
     # template field offset in the DavidAU Q4_K_M header, then window reads for the rest of the release

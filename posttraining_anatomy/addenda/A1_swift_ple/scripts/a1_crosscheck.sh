@@ -4,10 +4,11 @@
 # Part 127 is not reassembled here (150,893,739 of its bytes are Xet-proven, not re-fetched).
 set -euo pipefail
 cd "$(dirname "$0")/../../.."          # posttraining_anatomy/
-S=/data/qwen4-reference/stock/model-00011-of-00033.safetensors
+STOCK=$(python3 -I -c 'import sys; sys.path.insert(0, "../scripts"); import carto_paths; print(carto_paths.HF_STOCK)')
+S="$STOCK/model-00011-of-00033.safetensors"
 for i in 120 121 122 123 124 125 126 127; do
   off=$((1077955056 + (i - 120) * 320007168))
-  printf 'part %s stock_dd_sha256 %s\n' "$i" "$(dd if=$S iflag=skip_bytes,count_bytes skip=$off count=320007168 bs=16M status=none | sha256sum | cut -c1-64)"
+  printf 'part %s stock_dd_sha256 %s\n' "$i" "$(dd if="$S" iflag=skip_bytes,count_bytes skip=$off count=320007168 bs=16M status=none | sha256sum | cut -c1-64)"
 done
 python3 -I - <<'PY'
 import json, hashlib

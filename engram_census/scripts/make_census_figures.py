@@ -6,7 +6,6 @@ identity is never colour-alone (direct labels / legends), sequential = single bl
 from __future__ import annotations
 
 import json
-import sys
 from pathlib import Path
 
 import matplotlib
@@ -15,9 +14,9 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 import numpy as np  # noqa: E402
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-import census_common as CC  # noqa: E402
+STUDY = Path(__file__).resolve().parents[1]
+RESULTS = STUDY / "results"
+FIGURES = STUDY / "figures"
 
 CAT = ["#257de0", "#f47230", "#00b894", "#f2a600"]
 MARK = ["o", "s", "^", "D"]
@@ -30,7 +29,7 @@ plt.rcParams.update({"font.size": 9, "axes.edgecolor": TEXT2, "axes.labelcolor":
 
 
 def R(n):
-    return json.loads((CC.RESULTS / n).read_text())
+    return json.loads((RESULTS / n).read_text())
 
 
 def title(ax, t):
@@ -57,7 +56,7 @@ def fig_concentration():
         ax[j].set_ylabel("share of lookup events")
         title(ax[j], f"{order.capitalize()} heads: cumulative lookup share (markers at top 1%)")
     ax[0].legend(loc="upper center", bbox_to_anchor=(1.1, -0.2), ncol=3, fontsize=8)
-    fig.savefig(CC.FIGURES / "concentration.png")
+    fig.savefig(FIGURES / "concentration.png")
     plt.close(fig)
 
 
@@ -89,7 +88,7 @@ def fig_ple25_regions():
     ax.plot([], [], "s", color=CAT[1], label="positions with all 16 rows retained")
     ax.legend(loc="lower right", fontsize=8)
     title(ax, "PLE25 keeps chat scaffolding and prose; assay content sits at the uniform rate")
-    fig.savefig(CC.FIGURES / "ple25_coverage.png")
+    fig.savefig(FIGURES / "ple25_coverage.png")
     plt.close(fig)
 
 
@@ -115,7 +114,7 @@ def fig_retention():
         title(ax[k], lab)
     ax[0].set_ylabel("held-out lookup events retained")
     ax[1].legend(loc="upper center", bbox_to_anchor=(0.5, -0.22), ncol=4, fontsize=8)
-    fig.savefig(CC.FIGURES / "retention.png")
+    fig.savefig(FIGURES / "retention.png")
     plt.close(fig)
 
 
@@ -139,12 +138,12 @@ def fig_surface():
     ax.set_xlabel("share of the variant's lookups on rows absent from the original")
     ax.legend(loc="upper right", fontsize=8)
     title(ax, "Answer-preserving surface edits move more addresses than answer-changing edits")
-    fig.savefig(CC.FIGURES / "surface_forms.png")
+    fig.savefig(FIGURES / "surface_forms.png")
     plt.close(fig)
 
 
 def fig_overlap():
-    p = CC.RESULTS / "overlap.json"
+    p = RESULTS / "overlap.json"
     if not p.exists():
         return
     ov = json.loads(p.read_text())["matched"]["content_only"]["1000"]["trigram"]
@@ -170,18 +169,18 @@ def fig_overlap():
     title(ax, "Trigram-row overlap between task categories, content tokens only\n"
               "1,000-position samples of whole independent origins, mean of 24 draws;\n"
               "boxed diagonal = two samples from disjoint origins of the same category")
-    fig.savefig(CC.FIGURES / "overlap.png")
+    fig.savefig(FIGURES / "overlap.png")
     plt.close(fig)
 
 
 def main():
-    CC.FIGURES.mkdir(exist_ok=True)
+    FIGURES.mkdir(exist_ok=True)
     fig_concentration()
     fig_ple25_regions()
     fig_retention()
     fig_surface()
     fig_overlap()
-    print(sorted(p.name for p in CC.FIGURES.glob("*.png")))
+    print(sorted(p.name for p in FIGURES.glob("*.png")))
 
 
 if __name__ == "__main__":

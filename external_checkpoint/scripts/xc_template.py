@@ -9,7 +9,7 @@ Templates are treated as untrusted data. They are
     (4 GiB address space, 60 s CPU) and a wall-clock timeout.
 
 Token tapes:
-  official  the official encoder (/data/qwen4-reference/stock/encoding_qwen4.py): segment-wise,
+  official  the official encoder (encoding_qwen4.py under CARTO_HF_STOCK): segment-wise,
             control segments with special-token parsing, data segments without;
   template  the rendered string tokenized as one string with special parsing, as llama-server does.
 Tokenization uses the runtime's llama-tokenize on the stock GGUF vocab (vocab only; the
@@ -42,11 +42,11 @@ import engram as E  # noqa: E402
 
 BIN = X.C.LLAMA_CPP / "build/bin"
 # an interpreter with jinja2 (the project venv has none); always run with -I
-PY_SANDBOX = Path(os.environ.get("XC_SANDBOX_PYTHON", str(Path.home() / "miniconda3/bin/python3")))
+PY_SANDBOX = Path(os.environ.get("XC_SANDBOX_PYTHON", sys.executable))
 TDIR = X.EXT / "templates"
 RDIR = X.EXT / "renders"
 SCRATCH = X.EXT / "render_ctx"
-OFFICIAL_ENCODER = Path("/data/qwen4-reference/stock/encoding_qwen4.py")
+OFFICIAL_ENCODER = X.C.HF_STOCK / "encoding_qwen4.py"
 TEMPLATES = {"davidau": TDIR / "davidau_q4km.jinja", "stock": TDIR / "stock_main.jinja",
              "official": TDIR / "official_compat.jinja"}
 LIMIT = ["prlimit", "--as=4294967296", "--cpu=60"]

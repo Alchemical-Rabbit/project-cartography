@@ -41,7 +41,7 @@ RESULTS = CENSUS / "results"
 FIGURES = CENSUS / "figures"
 EXPORT = CENSUS / "export"
 MANIFEST = CENSUS / "manifest"
-ASSAYS = C.ROOT / "computational-assays"
+ASSAYS = C.ASSAYS
 
 CENSUS_VERSION = "engram-census/1.0"
 

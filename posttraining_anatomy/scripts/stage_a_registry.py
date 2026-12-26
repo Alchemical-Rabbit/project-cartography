@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pa_common as P  # noqa: E402
 import xet_identity as X  # noqa: E402
 
-TEMPERANCE = P.CARTO.parent / "project-temperance"
+TEMPERANCE = P.W.paths.TEMPERANCE
 SUPPORT_DOWNLOAD = ["config.json", "generation_config.json", "tokenizer_config.json", "preprocessor_config.json",
                     "processor_config.json", "video_preprocessor_config.json", "README.md", "model.safetensors.index.json"]
 GGUF_EXPORTS = {"swift_gsq_gguf": ("ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF", "e7d39139c8de44ba535ae9b10c56bfa34870f160")}
@@ -95,7 +95,7 @@ def verify_local_stock(stock_tree: list[dict]) -> dict:
         if r["type"] == "file" and not r.get("lfs_sha256") and p.exists():
             small[r["path"]] = git_blob_sha1(p.read_bytes()) == r["oid"]
     idx = P.STOCK_LOCAL / "model.safetensors.index.json"
-    return {"local_path": "/data/qwen4-reference/stock (read-only)",
+    return {"local_path": f"{P.STOCK_LOCAL} (read-only)",
             "safetensors_sha256_match": {k: got.get(k) == v for k, v in sorted(ref.items())},
             "all_33_shards_match_pinned_lfs_sha256": all(got.get(k) == v for k, v in ref.items()) and len(ref) == 33,
             "non_lfs_files_git_blob_match": small,

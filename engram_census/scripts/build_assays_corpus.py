@@ -285,7 +285,7 @@ def main() -> None:
     commit = subprocess.run(["git", "-C", str(CC.ASSAYS), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     info = CC.save_store("assays", arrays, recs, {
         "population": "computational-assays dev panels",
-        "source_repo": "malzzz/computational-assays", "source_commit": commit,
+        "source_repo": "Alchemical-Rabbit/computational-assays", "source_commit": commit,
         "tokenizer": "native llama.cpp vocab (realizations' prompt_ids, unchanged)",
         "panels": src})
     CC.write_json(CC.RESULTS / "assays_corpus_checks.json", {"store": info, "per_panel": checks, "total": dict(tot),

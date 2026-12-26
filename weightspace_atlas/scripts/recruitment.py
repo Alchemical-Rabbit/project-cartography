@@ -17,7 +17,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import wsa_common as W  # noqa: E402
 
-VIV = W.ROOT / "project-vivisection"
+VIV = W.paths.VIV
 LAYERS = (28, 34)
 PHASES_PRIMARY = ("phase3", "phase4")
 PHASES_SENSITIVITY = ("phase5",)          # released, completed; recorded as a deviation (PROTOCOL.md §10)
@@ -87,7 +87,7 @@ def _gini(x):
 
 def mri_temporal():
     """Released MRI temporal captures (tier1: expert_ids for all 40 layers). Descriptive only: one group per trajectory."""
-    MRI = W.ROOT / "project-mri" / "data" / "temporal"
+    MRI = W.paths.MRI / "data" / "temporal"
     traj = {}
     for d in sorted(MRI.iterdir()):
         f = d / "tier1.npz"

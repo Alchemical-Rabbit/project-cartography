@@ -1,54 +1,51 @@
-# project-cartography
+# Project Cartography
 
-This is a bounded, CPU-only architectural investigation of stock Qwen4-35B-A3B (qwen4exp): what is physically in the checkpoint, what the native runtime actually executes, and how the Engram, the four hyper-connection streams and the Gated DeltaNet timescales behave in existing native observations. It runs independently of project-vivisection (Astra) and project-mri (Neon). It reads their artifacts and modifies neither.
+[Alchemical Rabbit](https://alchemicalrabbit.ai) · Mechanistic interpretability · Qwen4-35B-A3B
 
-- **Findings:** [REPORT.md](REPORT.md)
-- **Prioritized next experiments:** [HYPOTHESES.md](HYPOTHESES.md)
-- **Cartography II, the Engram address census** (distribution, redundancy, PLE25 coverage, retention simulation, LoGebo addendum): [engram_census/REPORT.md](engram_census/REPORT.md), handoff [engram_census/HANDOFF.md](engram_census/HANDOFF.md)
-- **Cartography V, comparative post-training anatomy** (Swift and ThinkingCap vs stock: exact modification scope, delta atlas, update alignment, low-rank feasibility, GDN timescale co-adaptation, quantisation controls; CPU only, ranged reads): [posttraining_anatomy/REPORT.md](posttraining_anatomy/REPORT.md), handoff [posttraining_anatomy/HANDOFF.md](posttraining_anatomy/HANDOFF.md); Addendum A1 (Swift Engram table equality, PASS): [posttraining_anatomy/addenda/A1_swift_ple/REPORT.md](posttraining_anatomy/addenda/A1_swift_ple/REPORT.md)
-- **External-checkpoint addendum** (DavidAU Turbo Brilliance and ISTA-DASLab GSQ-RCO GGUFs vs our stock: template, tapes, payloads, Engram shards, allocation; exploratory, CPU only): [external_checkpoint/REPORT.md](external_checkpoint/REPORT.md), findings [external_checkpoint/results/findings.json](external_checkpoint/results/findings.json)
-- **Machine-readable inventory:** [`inventory/tensor_inventory.json`](inventory/tensor_inventory.json) (all 912 tensors: component, layer, Q4/BF16 type, shape, offset), [`inventory/components.json`](inventory/components.json) (present / loaded / executed, with source citations), [`inventory/gguf_metadata.json`](inventory/gguf_metadata.json), [`inventory/hf_checkpoint_summary.json`](inventory/hf_checkpoint_summary.json)
+**Which parts of a language model carry a signal, and which parts use it?** We traced four residual streams through Qwen4, counted the memory addresses its tokens select, and tested how much a recurrent head’s weights reveal about its timescale. Five studies connect checkpoint structure to observations from the native runtime.
 
-## Restrictions honoured
-- No model loaded for inference. No GPU: every binary runs with `CUDA_VISIBLE_DEVICES=''`. The only native binary used is `llama-tokenize`, with a vocab-only load.
-- Read-only access to project-vivisection, project-mri, the audit, the snapshot store and the checkpoints. The Q4 shard sha256s were re-verified against `project-vivisection/runs/checkpoint.json`.
-- No causal surgery. No population-level recurrent-state probe on the eight sentinel paths: sentinel records are compared per head, descriptively. No per-stream cardinality regression (already covered in audit PHASE7O_REVIEW §5.3).
+[Verify the results](#check-the-evidence) · [Reproduction guide](REPRODUCING.md) · [Tensor inventory](inventory/tensor_inventory.json) · [Open questions](HYPOTHESES.md)
 
-## Inputs (resolved in `scripts/carto_common.py`)
-| input | path |
-|---|---|
-| stock Q4 GGUF (2 shards) | `/data/repos/qwen4-research/models/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-0000{1,2}-of-00002.gguf` |
-| BF16 GGUF | `/data/repos/qwen4-research/models/float/Qwen4-35B-A3B-BF16.gguf` |
-| HF stock reference | `/data/qwen4-reference/stock` |
-| pinned llama.cpp (+ gguf-py) | `/data/qwen4-shootout-fable/.build/llama.cpp` @ `f7c9e791ea1695e3c3ae5912e387d707d37284d3` |
-| native state snapshots | `/data/repos/qwen4-research/project-vivisection-snapshots/{phase4,phase5,phase6}` |
-| Phase VII-O frames | `project-vivisection/phase7o/native/{discovery,validation}/rows.jsonl` → blobs in `project-vivisection-snapshots/phase7o/sha256/` (per `phase7o/mri/manifest.json`) |
-| Phase III/IV captures | `project-vivisection/phase{3,4}/**/*.npz` |
+![Across four residual streams, stream 1 grows fastest and holds most of the variance at intermediate depths.](figures/stream_depth.png)
 
-## Reproduce
+**I · Where does the signal go?** Stream 1 accounted for 80–85% of the variance across captured frames at layers 23–34. Its share of the final logit margin between the top two tokens was only 8%. We reconstructed the final mixer on CPU and recovered the native top token on all 775 frames. Those shares describe the readout. A causal test would require intervening on the streams.
+
+[Read Study I](REPORT.md) · [Stream measurements](results/streams_structure.json) · [Mixer reconstruction](results/hc_pathways.json)
+
+## Which memory addresses do different workloads use?
+
+**II · Engram address census.** Qwen4 maps short token sequences to rows in a 160-million-row embedding table. Across 13.56 million tokens from [Computational Assays](https://github.com/Alchemical-Rabbit/computational-assays), the model addressed just **564,417 distinct rows**. The busiest 1% of those rows accounted for 67% of lookups. In the reference sample of prose and code, the corresponding share was 29%. A pruning policy calibrated on one workload could therefore look very different on another.
+
+![Cumulative lookup coverage for bigram and trigram rows across computational assays, archived trajectories and reference text.](engram_census/figures/concentration.png)
+
+[Read Study II](engram_census/REPORT.md) · [Coverage curves](engram_census/results/coverage_curves.json) · [Pruned-table checks](engram_census/results/ple25_verification.json)
+
+## Can the weights predict how long a signal lasts?
+
+**III · Learned weight representations.** We compared a learned encoder, Theta, with conventional weight statistics and random projections. Adding Theta to the conventional features improved held-out R² from 0.20 to 0.27 when predicting static half-life from recurrent projections. It gave no detectable improvement on a separate task, predicting expert depth. [Read Study III](weightspace_atlas/REPORT.md) · [Protocol](weightspace_atlas/PROTOCOL.md) · [Head-level predictions](weightspace_atlas/results/gdn_heads.json)
+
+**IV · Transfer across architectures.** We froze a predictor trained on Qwen4 and tested it on 1,152 Qwen3-Next heads. Conventional features gave a pooled within-layer Spearman correlation of **0.568**, with positive correlations in all 36 recurrent layers. Adding Theta reduced transfer performance. The target here is a decay parameter at a fixed input setting. Actual retention depends on the input, as the comparison below shows.
+
+![Static half-lives vary widely even within a layer. Input-dependent measurements in block 24 preserve much of the ordering but shift the timescale.](figures/recurrent_timescales.png)
+
+[Read Study IV](temporal_coadaptation/REPORT.md) · [Protocol](temporal_coadaptation/PROTOCOL.md) · [Transfer results](temporal_coadaptation/results/stage_f_transfer.json)
+
+## What changed after post-training?
+
+**V · Comparative anatomy.** Swift and ThinkingCap both differed from stock in the same 130 attention and recurrent projections. ThinkingCap also changed the input-dependent decay and write-gate projections and the shared experts. A separate check established equality across all 128 parts of Swift’s Engram table. Some routed-expert bytes remain unexamined. The comparisons establish where released weights differ and leave their behavioral effects open.
+
+[Read Study V](posttraining_anatomy/REPORT.md) · [Swift](posttraining_anatomy/SWIFT_MODIFICATION_SCOPE.md) · [ThinkingCap](posttraining_anatomy/THINKINGCAP_MODIFICATION_SCOPE.md) · [Engram addendum](posttraining_anatomy/addenda/A1_swift_ple/REPORT.md)
+
+## Check the evidence
+
+With Python 3.12 or newer, run this from the repository root. It uses the standard library and the checked-in evidence. No model download, GPU or network access is needed.
+
 ```sh
-./run_all.sh          # uv sync, then every script in order; logs in results/*.log
+python3 scripts/verify_release.py
 ```
-The full run takes a few minutes on CPU and uses fixed seeds. Each `results/*.json` carries a `provenance` block: script sha256, `carto_common.py` sha256, UTC time, llama.cpp commit, numpy/python versions, `gpu_used: false`, `model_inference_used: false`.
 
-## Scripts
-| script | priority | output |
-|---|---|---|
-| `carto_common.py` | — | paths; GGUF/HF readers; row-wise dequantization; provenance |
-| `inventory.py` | P1 | `inventory/*.json` |
-| `native_state.py` | P1/P5 | library: exact parser for `llama_state_get_data` blobs (attention KV + cell ext, GDN conv + state, Engram conv history, QSA indexer), plus a seek-based light reader |
-| `state_anatomy.py` | P1/P5 | `results/state_anatomy.json` |
-| `engram.py` | P2 | library: exact port of the native n-gram hash, tokenizer wrapper, static Engram projections |
-| `engram_verify_native.py` | P2 | `results/engram_native_verification.json`: addressing vs native conv history, with controls |
-| `engram_gates_population.py` | P2 | `results/engram_gates_population.json`: native context gates recovered at 6,445 positions |
-| `engram_static.py` | P2 | `results/engram_static.json`: probes, collisions, row norms, IQ4_NL error, geometry |
-| `streams_structure.py` | P3 | `results/streams_structure.json`: magnitude, variance, redundancy, rank, boundaries |
-| `hc_pathways.py` | P3 | `results/hc_pathways.json`: static HC weights; read/write reconstruction; final-readout verification and per-stream decomposition |
-| `recurrent_timescales.py` | P4 | `results/recurrent_timescales.json`: static A/dt, realised gates, sentinel comparison, state norms |
-| `make_figures.py` | — | `figures/*.png` (drawn only from `results/*.json`) |
+The check covers the tensor inventory, Engram coverage, two held-out R² scores, the cross-model rank correlation, the Swift certificate and all 66 files listed in five MRI export manifests. It reads saved predictions and records. It does not refit models or compare the original checkpoint bytes.
 
-## Conventions
-- GGUF `ne = [n_in, n_out]` maps to the numpy shape `(n_out, n_in)`. Per-stream vectors are stream-major: stream s occupies `[s·2048, (s+1)·2048)`.
-- Layers are 0-based as in llama.cpp. The Engram sits at block 1 (HF `ple_layer_ids=[2]` is 1-based).
-- `l_last-L` is the four-stream residual after block L's FFN write, i.e. the exact input of block L+1.
-- "Reconstruction" means a CPU F64 recomputation of a deterministic native sub-computation from exact captured inputs using the stock Q4 weights. It is not bitwise native, and REPORT.md states where and how each one was validated.
+[Redraw all nine figures](REPRODUCING.md#redraw-the-figures) or [see which inputs each study needs](REPRODUCING.md#full-study-runs). Some experiments rely on private native captures. The reports distinguish direct observations, reconstructed quantities, static measurements and proposed experiments.
+
+Further reading includes an [exploratory comparison of two GGUF releases](external_checkpoint/REPORT.md), the [runtime component inventory](inventory/components.json) and the [vendored Theta source and MIT notice](weightspace_atlas/vendor/VENDORED.md).

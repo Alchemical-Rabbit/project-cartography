@@ -39,7 +39,6 @@ _BLAS_CAP = _tpl(limits=THREADS)                     # covers BLAS/OpenMP pools 
 
 WSA = Path(__file__).resolve().parent.parent
 CARTO = WSA.parent
-ROOT = CARTO.parent
 EXTERNAL = WSA / "external"
 RESULTS = WSA / "results"
 RESULTS.mkdir(exist_ok=True)
@@ -51,12 +50,15 @@ sys.path.insert(0, str(CARTO / "scripts"))
 sys.path.insert(0, str(CARTO / "external_checkpoint" / "scripts"))
 
 
+import carto_paths as paths  # noqa: E402
+
+ROOT = paths.ROOT
 REPOS = {
     "project-cartography": CARTO,
-    "project-vivisection": ROOT / "project-vivisection",
-    "project-mri": ROOT / "project-mri",
-    "audit": ROOT / "audit",
-    "computational-assays": ROOT / "computational-assays",
+    "project-vivisection": paths.VIV,
+    "project-mri": paths.MRI,
+    "audit": paths.AUDIT,
+    "computational-assays": paths.ASSAYS,
 }
 
 _T0 = time.time()

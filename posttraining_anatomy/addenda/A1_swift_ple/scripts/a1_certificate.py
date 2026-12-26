@@ -22,7 +22,7 @@ import a1_common as C  # noqa: E402
 P, W = C.P, C.W
 CERT = C.A1 / "SWIFT_PLE_EQUALITY_CERTIFICATE.json"
 LEDGER_V2 = "swift_engram_equality_ledger.v2.json"
-TEMPERANCE = P.CARTO.parent / "project-temperance"
+TEMPERANCE = P.W.paths.TEMPERANCE
 TEMPERANCE_CONTRACT = "engineering/checkpoint_qualification/configs/conversion_contract.json"
 MRI_OUT = C.A1 / "export" / "mri_swift_ple_a1_v1"
 MRI_SCHEMA = "mri.posttraining_anatomy.addendum_a1/1"
@@ -195,7 +195,7 @@ def build() -> dict:
         "schema": "cartography.swift_ple_equality/1",
         "certificate_id": "cartography-v-a1-swift-ple-" + _dt.date.today().isoformat(),
         "issued_utc": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
-        "issuer": {"project": "Project Cartography V — Addendum A1", "repository": "malzzz/project-cartography",
+        "issuer": {"project": "Project Cartography V — Addendum A1", "repository": "Alchemical-Rabbit/project-cartography",
                    "branch": "posttraining-anatomy", "cartography_v_commit": CV_BASE_COMMIT,
                    "addendum_path": "posttraining_anatomy/addenda/A1_swift_ple"},
         "disposition": disp,
